@@ -25,3 +25,13 @@ These bridge smokes used immutable binaries from the previous package pair; they
 ## Controlled evidence
 
 Receipts and original failure ledgers are private under `$FABRIC_DATA/results/production-soak-full-control-01`, `production-access-controls-11`, `console-bridge-refresh-smoke-01` and `console-bridge-readiness-smoke-01`. No raw telemetry, credentials or private keys are uploaded. Local controlled evidence is unavailable in a fresh checkout.
+
+## Successor trial stopped for candidate replacement
+
+The next exact pair was Debian `bcbf90976a16daf65186c89b37e32b6f14dff29122ad40670c9fc6447e1a1c42` / RPM `692984872fb6734773122d5db6b170868a71e7b993eb98400477f8a3e0ace030`, with cache-repaired native source and the existing UI08 assets. `production-soak-full-02` used fresh immutable freeze `bab4e84e62d8e2ac189f58babf2d94267a5ede1d99ad1efe226de7b24d761534`.
+
+Its independent read-only browser witness crossed a real passkey refresh: at 273–286 seconds the console was visible and connected, cumulative body completions increased from 51 to 53, and status/transport failures remained zero. This supports the early harness repair, not full soak acceptance.
+
+Hosted CI run `38071282547` then confirmed a distinct UI defect: the standalone Next snapshot page button overflowed a 390-pixel viewport at 200% zoom. The owner required corrected assets and a new package. Accordingly the soak was interrupted orderly after 562.893 seconds, before a measured ten-minute window completed. The harness exited −2, outer invocation exited 1, and peak memory was 1 GiB under 6 GiB. Both freeze verifications exited 0. Cleanup confirmed empty owned processes, removed browser scratch and one hundred hashed credential mirrors; original raw ledgers and private failed state remain preserved. No gate was relaxed and no outage cell was started on that superseded asset set.
+
+The exact interruption and read-only witnesses are private in `$FABRIC_DATA/results/production-soak-full-control-02/`. The corrected candidate still requires a fresh full R2 trial and three outage cells.
