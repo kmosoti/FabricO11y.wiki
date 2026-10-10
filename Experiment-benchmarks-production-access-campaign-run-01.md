@@ -35,3 +35,7 @@ Its independent read-only browser witness crossed a real passkey refresh: at 273
 Hosted CI run `38071282547` then confirmed a distinct UI defect: the standalone Next snapshot page button overflowed a 390-pixel viewport at 200% zoom. The owner required corrected assets and a new package. Accordingly the soak was interrupted orderly after 562.893 seconds, before a measured ten-minute window completed. The harness exited −2, outer invocation exited 1, and peak memory was 1 GiB under 6 GiB. Both freeze verifications exited 0. Cleanup confirmed empty owned processes, removed browser scratch and one hundred hashed credential mirrors; original raw ledgers and private failed state remain preserved. No gate was relaxed and no outage cell was started on that superseded asset set.
 
 The exact interruption and read-only witnesses are private in `$FABRIC_DATA/results/production-soak-full-control-02/`. The corrected candidate still requires a fresh full R2 trial and three outage cells.
+
+## Active UI09 checkpoint — 2026-10-10
+
+`production-soak-full-03` remains active on Debian build 04 / RPM build 03 with console build 09. A read-only post-refresh witness observed visible, connected polling, body completions 72→74 and zero transport/status failures. No full-soak outcome is available. Resident enrollment strengthening passed two native tests, while its actual browser acceptance and successor packages are pending. See [current release progress](Release-readiness-progress) for query and CI scope; no historical result is inherited by the new candidate.

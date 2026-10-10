@@ -22,3 +22,6 @@ or new deployment qualification is implied by moving a report to this wiki.
 - [Experiment-formal-installation-release-run-01](Experiment-formal-installation-release-run-01)
 - [Experiment-benchmarks-scoped-evidence-cache-run-01](Experiment-benchmarks-scoped-evidence-cache-run-01)
 - [Experiment-benchmarks-production-access-campaign-run-01](Experiment-benchmarks-production-access-campaign-run-01)
+
+- [Current release readiness progress](Release-readiness-progress): exact candidate checks, active campaigns and remaining work.
+- [Firefox virtual passkey diagnostics](Firefox-virtual-passkey-diagnostics-2026-10-10): retained failures and finite CTAP2.1 discrimination.
