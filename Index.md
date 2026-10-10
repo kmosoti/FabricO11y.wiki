@@ -143,3 +143,9 @@ Product documentation and registered procedures remain in the code repository.
 - [formal-server-self-observation-findings](Experiment-formal-server-self-observation-findings)
 
 [Supplemental historical research inventory](Supplemental-research-migration-2026-10-10) records 21 additional reviewed historical bodies and the controlled raw-archive boundary.
+
+## Finite release checkpoints — 2026-10-10
+
+- [Experiment-formal-installation-release-run-01](Experiment-formal-installation-release-run-01)
+- [Experiment-benchmarks-scoped-evidence-cache-run-01](Experiment-benchmarks-scoped-evidence-cache-run-01)
+- [Experiment-benchmarks-production-access-campaign-run-01](Experiment-benchmarks-production-access-campaign-run-01)

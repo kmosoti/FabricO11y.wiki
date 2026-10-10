@@ -16,3 +16,9 @@ Reports retain their historical workload, revision and outcome. No release tag
 or new deployment qualification is implied by moving a report to this wiki.
 
 [Supplemental historical research inventory](Supplemental-research-migration-2026-10-10) records 21 additional reviewed historical bodies and the controlled raw-archive boundary.
+
+## Finite release checkpoints — 2026-10-10
+
+- [Experiment-formal-installation-release-run-01](Experiment-formal-installation-release-run-01)
+- [Experiment-benchmarks-scoped-evidence-cache-run-01](Experiment-benchmarks-scoped-evidence-cache-run-01)
+- [Experiment-benchmarks-production-access-campaign-run-01](Experiment-benchmarks-production-access-campaign-run-01)
