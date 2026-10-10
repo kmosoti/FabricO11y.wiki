@@ -150,3 +150,5 @@ These six mixed records remain canonical in the repository because harnesses con
 - `docs/experiments/benchmarks/cross-system-continuation-findings.md`: `tools/bench/labs/cross_system/finalize.py`
 - `docs/research/cross-system-source-synthesis.md`: `tools/bench/labs/cross_system/finalize.py`
 - `docs/research/range-evidence-and-work-ownership.md`: `tools/bench/labs/catalog/range_closeout.py`
+
+[Supplemental historical research inventory](Supplemental-research-migration-2026-10-10) records 21 additional reviewed historical bodies and the controlled raw-archive boundary.
