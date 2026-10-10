@@ -4,6 +4,7 @@ Research, experiment results and engineering observations for FabricO11y, a Rust
 telemetry system that collects, durably forwards, retains and queries Linux logs,
 metrics and traces.
 
+- [Console models and interface](Console-model-and-interface-run-01): bounded UI algorithms, art direction, browser checks and dependency findings.
 - [Research overview](Research-overview): what the experiments have yielded.
 - [Research and experiment index](Index): individual investigations and results.
 - [Evidence policy](Evidence-policy): provenance, interpretation and raw archives.

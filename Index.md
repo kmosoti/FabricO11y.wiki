@@ -1,5 +1,9 @@
 # Research and experiment reports
 
+## New investigations
+
+- [Console models and interface — run 01](Console-model-and-interface-run-01): task-first art direction, bounded Leptos models, chart ablation, browser/cache controls and dependency-policy findings.
+
 Historical reports preserve their original workload, revision, failed attempts and limits.
 Product documentation and registered procedures remain in the code repository.
 
