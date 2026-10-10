@@ -1,1 +1,15 @@
-Welcome to the FabricO11y wiki!
+# FabricO11y research
+
+Research, experiment results and engineering observations for FabricO11y, a Rust
+telemetry system that collects, durably forwards, retains and queries Linux logs,
+metrics and traces.
+
+- [Research overview](Research-overview): what the experiments have yielded.
+- [Research and experiment index](Index): individual investigations and results.
+- [Evidence policy](Evidence-policy): provenance, interpretation and raw archives.
+- [Migration inventory](Migration-inventory): source-to-wiki mapping and exclusions.
+- [Product and source repository](https://github.com/kmosoti/FabricO11y): operator
+  instructions, architecture, release plan and executable verification.
+
+Reports retain their historical workload, revision and outcome. No release tag
+or new deployment qualification is implied by moving a report to this wiki.

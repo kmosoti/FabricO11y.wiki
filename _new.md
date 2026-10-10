@@ -1,1 +1,3 @@
-Welcome to the FabricO11y wiki!
+# FabricO11y research
+
+See the [wiki home](Home).
