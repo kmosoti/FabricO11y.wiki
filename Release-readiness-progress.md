@@ -10,13 +10,15 @@ B1–B13 release queue. The [integration review](Release-integration-review)
 records the native-browser 429, mutation timeouts, Cargo artifact-path failure,
 prospective fixes and the passing 144-assertion finite browser trial.
 
-Current-head fast and extended CI are in progress; focused security CI passed.
+Frozen head `1777e66` has matching fast and focused workflow success; extended
+verification remains in progress. The [agent execution review](Agent-execution-review)
+records repeated repair causes and a proposed Codex CLI optimization comparison.
 No new release or deployment qualification is claimed. Older sections below
 retain their original candidate identities and are historical checkpoints.
 
 This is a progress checkpoint, not a release or deployment qualification. Work continues on the registered queue; no release tag has been published.
 
-## Implemented and verified scope
+## Historical console and package candidate
 
 The native service, Spindle custody path and packaged Leptos/WASM console provide scoped queries, local WebAuthn passkeys, scoped human/workload/delegated access and bounded controls. Console build 09 corrects the hosted 200% zoom pagination overflow. Debian build 04 and RPM build 03 have matching 637 common payload files; their native binaries and qualification helpers are byte-identical to build 03. Exact package identities are recorded in the [installation checkpoint](Experiment-formal-installation-release-run-01).
 
@@ -24,12 +26,12 @@ The bounded native metadata cache repair preserves independent query answers; it
 
 New enrollment now requests resident credentials while retaining required user verification. Commit `829babe` passed its two targeted native option regressions (exit 0); actual resident-key browser acceptance and the successor Debian05/RPM04 pair remain pending. Existing nonresident credentials remain usable through principal-ID sign-in. Virtual authenticator capability alone does not establish resident enrollment. The [Firefox causal diagnostics](Firefox-virtual-passkey-diagnostics-2026-10-10) retain two failed login diagnostics and a passing 127-check finite CTAP2.1 run; standalone, physical-device and resident coverage remain separate.
 
-## Current campaigns and CI
+## Historical campaigns and CI
 
 `production-soak-full-03` subsequently failed after 1,587.618 seconds, before full-soak completion, on exact Debian04/UI09 and RPM03. Its aggregate allocated-byte disk probe failed closed when two concurrent rootless package-builder directories denied traversal. The UI polling prerequisite passed; inputs and harness remained immutable, pre/post freeze checks exited 0, and all owned cleanup completed. The trial is failed, not qualified; its original ledgers and failure state remain preserved. A read-only browser witness crossed a real passkey refresh and observed visible, connected polling with increasing body completions and zero failures. No full-soak result is available yet. The final resident-auth candidate has a fresh soak and three serial 30-minute outage seeds queued; earlier interrupted attempts remain preserved in the [production campaign checkpoint](Experiment-benchmarks-production-access-campaign-run-01).
 
 [Hosted CI run 38072930139](https://github.com/kmosoti/FabricO11y/actions/runs/38072930139) at `8597c42` completed successfully: all 20 enabled fast receipts, dependency policy, WASM/build, packaging and actual Chrome checks passed. Firefox shell checks passed; they do not establish its full authenticated workflow. Bun CI/hooks remain disabled. The newer CI invocation at `414fb29` is in progress as reported by the release coordinator; no result is claimed for it. Hosted CI does not replace the longer exact-package browser, installed-system or service campaigns.
 
-## Remaining work and evidence boundary
+## Acceptance evidence boundary
 
 The queue retains final-candidate resident browser acceptance, full R2, all three outage seeds, all four fresh query cells, remaining main/pressure cells, installed/cross-family checks and final source/CI consolidation. Each cell must satisfy its original registered gates and resource admission; a smoke, interruption or historical pass is not a substitute. Raw telemetry, credentials and private keys stay in controlled local evidence. Wiki reports publish bounded results and provenance, not private artifacts.

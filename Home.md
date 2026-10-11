@@ -7,6 +7,7 @@ metrics and traces.
 - [Console models and interface](Console-model-and-interface-run-01): bounded UI algorithms, art direction, browser checks and dependency findings.
 - [Research overview](Research-overview): what the experiments have yielded.
 - [Release integration review](Release-integration-review): merged progress, archived qualification evidence and current release blockers.
+- [Agent execution review](Agent-execution-review): observed churn, Codex CLI preparation and a proposed comparison with unchanged verification gates.
 - [Research and experiment index](Index): individual investigations and results.
 - [Evidence policy](Evidence-policy): provenance, interpretation and raw archives.
 - [Migration inventory](Migration-inventory): source-to-wiki mapping and exclusions.
