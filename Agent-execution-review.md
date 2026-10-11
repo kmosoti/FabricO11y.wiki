@@ -69,12 +69,26 @@ Passing a component does not mean a candidate satisfies the complete gate.
 Cancellation saves resources once a defect is known, but the canceled run still
 provides no completion evidence.
 
+There was also duplicate scheduling. Head `61d2946` launched the same Rust/console
+workflow for [push](https://github.com/kmosoti/FabricO11y/actions/runs/38093409078)
+and [pull request](https://github.com/kmosoti/FabricO11y/actions/runs/38093412403)
+three seconds apart. The candidate's Rust workflow now restricts push runs to
+main, retaining the PR run and post-merge main check. This removes a demonstrated
+duplicate without removing either required verification surface.
+
 During this review the agent also repeated status polling and lengthy handoffs.
 Those are observed workflow costs; their token share has not been measured.
 Compact persisted state and a deterministic monitor should handle mechanical
 waiting, leaving inference for new evidence and consequential decisions.
 
 ## Continuation and context
+
+The conversation's scope expanded from ingestion memory into query algorithms,
+upstream research, RCA, self-observation, authentication, PWA and packaging.
+That increased the number of interacting obligations. Continuous research needs
+a backlog; a usable product needs a finite acceptance candidate. Preserve both
+by admitting a bounded delivery queue and recording new research outside its
+freeze. Scope growth does not excuse stopping an already authorized finite task.
 
 The inspected goal state is `usageLimited`, not complete. That is one concrete
 reason automatic continuation cannot be assumed. It does not explain every
@@ -91,6 +105,41 @@ plausible contributing mechanism, not a proven token-cost or failure attribution
 The configured Bun documentation hook remains disabled. Passive telemetry hooks
 do not return context or block completion; their current schema records lifecycle
 and tool status, not per-turn token usage.
+
+### Recorded inference usage
+
+A separate read-only inspection of this thread's local CLI event log found
+7,099 usage events with no observed cumulative-counter decrease or malformed
+JSON line. The latest usage snapshot was **2026-10-11 17:37:37 UTC**, within a
+log spanning October 4–11. These are recorded cumulative counters, not an
+attribution of cost to the six integration heads above.
+
+| Counter | Recorded tokens |
+| --- | ---: |
+| Input | 808,172,514 |
+| Cached input | 790,077,824 |
+| Input minus cached input | 18,094,690 |
+| Output | 2,817,826 |
+| Reported reasoning output | 1,169,877 |
+| Total input plus output | 810,990,340 |
+
+Cached input is approximately **97.76%** of reported input. Repeated cached
+context dominates that large total; it is not 808 million fresh input tokens.
+Do not add reasoning output again to the recorded input-plus-output total.
+Pricing, model changes and provider accounting prevent a dollar estimate from
+these counters alone. A usage event is also not necessarily a distinct inference.
+
+The log contained 142 turn-context records: 87 selected `xhigh`, `max` or `ultra`,
+30 selected `medium`, 13 selected `high`, two selected `low`, and ten lacked an
+effort value. Models varied between GPT-6 Astra and GPT-6.1 Sol. This supports
+testing a cheaper setting for routine work; it does not show that higher effort
+caused the defects. Harder tasks are a confounder.
+
+Only counters and selected model/effort fields were exported into the controlled
+data-drive receipt `agent-usage-observation.json`. Prompts, reasoning contents,
+credentials and command payloads were excluded. The streaming inspection exited
+0 under a 2 GiB cgroup with no swap: 0.984 s service runtime, 0.888 CPU s,
+173.3 MiB reported peak. Per-repair-round cost attribution remains to be done.
 
 Keep stable constraints in AGENTS.md and task-specific procedures in skills.
 Expose the active worktree, revision, queue and next action through a small run
@@ -204,9 +253,10 @@ few rounds achieved by skipping checks is a failed optimization.
 
 The pilot remains proposed. Current repairs demonstrate that specific defects
 are caught, not that the whole agent protocol has already improved success rate.
-There is no complete historical per-round token/billing trace or access to hidden
-generation state. Observed execution evidence supports the diagnoses above;
-broader causal attribution requires that measurement.
+The captured cumulative counters are not yet mapped to individual repair rounds
+or billing, and hidden generation state is not a causal measurement. Observed
+execution evidence supports the diagnoses above; broader attribution requires
+the proposed paired comparison.
 
 Sanitized research belongs here. Raw observations and receipts remain under
 `/run/media/kmosoti/data/FabricO11y/evidence/release-triage-2026-10-11`.
