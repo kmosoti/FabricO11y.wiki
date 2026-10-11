@@ -1,4 +1,18 @@
-# Release readiness progress — 2026-10-10
+# Release readiness progress
+
+## Integration checkpoint — 2026-10-11
+
+Console #29 and security specification #30 are merged into main `225b165`.
+Historical qualification #26 is closed with its unique evidence and branch
+preserved. Security implementation #31 is the remaining integration PR.
+[Issue 32](https://github.com/kmosoti/FabricO11y/issues/32) owns the finite
+B1–B13 release queue. The [integration review](Release-integration-review)
+records the native-browser 429, mutation timeouts, Cargo artifact-path failure,
+prospective fixes and the passing 144-assertion finite browser trial.
+
+Current-head fast and extended CI are in progress; focused security CI passed.
+No new release or deployment qualification is claimed. Older sections below
+retain their original candidate identities and are historical checkpoints.
 
 This is a progress checkpoint, not a release or deployment qualification. Work continues on the registered queue; no release tag has been published.
 
