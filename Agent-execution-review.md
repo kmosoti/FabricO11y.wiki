@@ -34,6 +34,8 @@ in that evidence rather than an interpretation of hidden model reasoning.
 | The agent introduced an ordinary implementation error | A launcher refactor added a redundant borrow; Clippy failed | Run relevant lint before pushing the candidate. The fix removed the borrow without disabling the lint |
 | The dependency freeze omitted a workspace | Fuzzing silently updated tracked `fuzz/Cargo.lock`; later checks exited zero on dirty inputs and final receipt validation rejected them | Locked resolution of every workspace before expensive checks; a post-trial digest and final live-worktree check |
 | Local tool selection was incomplete | One fuzz attempt used direct Cargo without the rustup proxy; another compiled for 318.670 s before finding no C++ compiler, despite an existing data-drive toolchain | Probe stable and nightly through the intended executable; validate CXX and a small compile before the full build |
+| Invalid implementations could exhaust their test clients | An isolated cursor mutant made the client accumulate repeated pages: five-second timeout, 1.9G cgroup peak | Check strict progress over finite keys before the original complete-drain assertion; retain every original answer assertion |
+| Interrupted work lost its feedback | Hosted mutation run 38156896105 timed out without an active audit transcript because the registry buffered until exit | Write partial streams while work runs and retain raw tool outcomes; require completion receipts separately |
 
 The agent owns the redundant-borrow and local tool-selection mistakes. They are
 not evidence of an unavoidable network or hardware limitation.
@@ -61,7 +63,7 @@ it is not a project-wide failure-rate estimate.
 | `6aa7e4c` | Canceled / success | Canceled; preserved as incomplete |
 | `4f300a9` | Redundant-borrow lint failure / success | Canceled after known failure |
 | `eb5b096` | Success / success | Failed final input/receipt validation after all ten commands exited zero |
-| `1777e66` | Success / success | Frozen successor; its outcome is recorded in the integration review |
+| `1777e66` | Success / success | Mutation audit exceeded 30 minutes; remaining workflow canceled after the recorded failure |
 
 A source push supersedes CI work, and repeated cold builds amplify a small
 mistake. The last two failed families were detectable before the longest run.
@@ -234,12 +236,23 @@ contracts; another model's agreement cannot substitute for executable evidence.
 
 ## Comparison plan — not run
 
+Two narrow verifier controls have already been applied during integration:
+the cursor mutant changed from timeout to a caught failure, and forced-stop
+output changed from a failing retention regression to a passing one. The clean
+successor's complete 286-mutation audit retained its seven equivalence reasons;
+seven prior paging timeouts became assertion failures. This demonstrates those
+specific mechanisms, not the broader agent-workflow hypothesis below.
+
 Use isolated, bounded fixtures derived from the retained cadence, shared-target,
 stale-selector, redundant-borrow and fuzz-lock counterexamples. Compare the current
 workflow with the protocol above on paired task variants. Keep model, toolchain,
 resource caps, required gates and initial cache state matched. Use at least three
 independent runs per task cell as a pilot; that is not enough by itself to claim
 statistical superiority. Separate known-regression replay from held-out variants.
+Keep reasoning effort fixed for the initial workflow comparison. Test medium
+versus xhigh separately afterward; combining both changes would obscure their
+individual effects. Expand into an interaction study only if the pilot warrants
+the additional inference cost.
 
 Null hypothesis: the protocol does not reduce avoidable full-CI revisions or
 cost-to-verified-completion. Alternative: it reduces those costs while preserving

@@ -116,16 +116,18 @@ formatting exited 0. Manual documentation checks on `1777e66` exited 0 in
 removed and hooks/CI stayed disabled. Both defects have deterministic fixtures
 and separately committed counterexample registrations.
 
-Final source is frozen at `1777e66c23ba72d716bf066f8c30cc1181edd1e1`.
+The previous source was frozen at `1777e66c23ba72d716bf066f8c30cc1181edd1e1`.
 Hosted proposed merge `4685c7ea29f04630a48ab86caab77aa529e322b3` has reviewed
 main `225b165` and that head as parents; its tree is
 `c4c74f238f9862734a759e82ff280e666106b65b`.
 [Fast](https://github.com/kmosoti/FabricO11y/actions/runs/38156896109),
 [focused](https://github.com/kmosoti/FabricO11y/actions/runs/38156896106) and
 [extended](https://github.com/kmosoti/FabricO11y/actions/runs/38156896105) workflows
-are the matching merge requirement. Fast and focused workflows succeeded;
-extended verification remains in progress. No merge or complete extended result
-is claimed yet.
+were the matching merge requirement. Fast and focused workflows succeeded;
+extended mutation testing exceeded its 30-minute deadline. The workflow was
+canceled after that recorded failure to avoid further work on an already failed
+candidate. Its proof step completed; fuzzing was interrupted and downstream
+coverage/completeness did not establish success. No merge is claimed.
 
 Full local fast verification on `1777e66` subsequently exited 0: all 20 checks
 and final live-state/log/completeness validation passed. Runtime was 411.238 s,
@@ -148,6 +150,51 @@ failed C++ compilation because `c++` was absent from PATH (318.670 s, 618.032 CP
 the installed data-drive toolchain resolved this without host installation.
 
 ## Earlier mutation and fixture failures
+
+### Bounded verifier successor
+
+The final hosted mutation attempt above exited 2 after 1,807.227 seconds;
+systemd reported 16 min 33.550 s CPU, 11.2G cgroup peak and zero swap. Its active
+audit transcript was lost: the registry buffered stdout/stderr until exit, and
+the artifact did not include raw mutation outcomes. That limits attribution of
+the hosted timeout.
+
+A selected `after_page -> true` diagnostic on `1777e66` reproduced a separate
+allocation mechanism: test clients drained nonadvancing pages indefinitely.
+With a five-second test window, the mutant timed out (exit 3; 7.768 s service,
+18.503 CPU s, 1.9G cgroup peak under 4 GiB). The test-only successor validates
+strict key progress within `rows.len() + 1` pages, then runs the original
+complete-drain assertions. The same selected mutant was caught without timeout
+(exit 0; 4.515 s service, 15.115 CPU s, 844M peak). These include compilation and
+cache differences; they are diagnostics, not an isolated heap or speedup claim.
+Product query and Python oracle semantics remain unchanged.
+
+A forced-stop output regression exited 101 before repair and 0 after it. The
+registry now writes separate partial streams before waiting; completed log
+ordering and its exact existing hash assertions remain. Interrupted streams
+never count as completion. Hosted artifacts also retain raw mutation outcomes.
+
+The registered protocol and separately committed counterexamples preserve both
+defects. Source `ed4b95ce885e8c152d9dd658ef31c8a478ca5b6d` is the clean
+successor and was pushed only after complete local checks.
+Targeted core/xtask tests, Clippy and all 17 CI contract tests exited 0.
+Clean-source manual documentation checks exited 0 in 41.337 s, 48.088 CPU s,
+with 236.2M peak under 2 GiB. The first manual invocation omitted required
+`--out` and exited 2; that failed invocation remains preserved.
+Its complete fast registry exited 0: all 20 checks and independent final
+receipt/log/live-input validation passed; 500.432 s service, 732.932 CPU s,
+3G cgroup peak under 4 GiB. The complete compiler audit exited 0: the same
+286 mutations, 242 caught, seven reasoned equivalents, 36 unviable and one
+timeout; 383.493 s service, 1,611.628 CPU s, 2.1G peak under 6 GiB.
+Seven former paging timeouts now fail assertions. Both ran concurrently with
+other contained validation, so timings are observations rather than a controlled
+speed comparison. Locked offline fuzz resolution also exited 0.
+
+Matching hosted checks are [fast](https://github.com/kmosoti/FabricO11y/actions/runs/38163478157),
+[focused](https://github.com/kmosoti/FabricO11y/actions/runs/38163478158), and
+[extended](https://github.com/kmosoti/FabricO11y/actions/runs/38163478189).
+Focused succeeded; fast and extended remain in progress. No complete hosted
+gate or merge is claimed yet.
 
 The first complete mutation audit used a shared absolute Cargo target and was
 contaminated: per-worker logs showed that known tested defects ran another

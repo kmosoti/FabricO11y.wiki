@@ -10,8 +10,11 @@ B1–B13 release queue. The [integration review](Release-integration-review)
 records the native-browser 429, mutation timeouts, Cargo artifact-path failure,
 prospective fixes and the passing 144-assertion finite browser trial.
 
-Frozen head `1777e66` has matching fast and focused workflow success; extended
-verification remains in progress. The [agent execution review](Agent-execution-review)
+Head `1777e66` has matching fast and focused workflow success, but extended
+mutation testing timed out and the remaining workflow was canceled after that
+failure. Successor `ed4b95c` completed local fast/mutation checks and was pushed;
+matching hosted focused checks succeeded, while fast and extended are running.
+The [agent execution review](Agent-execution-review)
 records repeated repair causes and a proposed Codex CLI optimization comparison.
 No new release or deployment qualification is claimed. Older sections below
 retain their original candidate identities and are historical checkpoints.
