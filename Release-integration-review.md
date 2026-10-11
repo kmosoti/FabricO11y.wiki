@@ -35,8 +35,9 @@ with symlinks in any component. Peer pacing applies to `/v1/console/`;
 Batch ingestion retains its separate authenticated 16-permit admission path.
 The console's eight-requests/s peer budget is not a Spindle ingestion-rate cap.
 
-[PR 31](https://github.com/kmosoti/FabricO11y/pull/31) remains the sole integration
-PR. Head `2c1ceb2` passed focused security tests and the fast registry, but its
+[PR 31](https://github.com/kmosoti/FabricO11y/pull/31) is merged at
+`6a3b9c90fe904cc7b377477bee4257190360187e`; no open PR remains at this checkpoint.
+Head `2c1ceb2` passed focused security tests and the fast registry, but its
 [full browser workflow](https://github.com/kmosoti/FabricO11y/actions/runs/38096279743)
 failed at scoped Spindle enrollment with actual `HTTP 429`. The fixture's
 10 probes/s exceeded the new 8 requests/s private peer budget before UI work.
@@ -85,7 +86,7 @@ this remains finite integration evidence rather than a deployment qualification.
 | --- | --- | --- |
 | Complete fast registry | Exit 0; all 20 checks and independent receipt completeness validation passed on `eb5b096`; 443.011 s, 624.094 CPU s, 3 GiB cgroup peak under a 4 GiB cap | Local workspace/validators; no installation or deployment qualification |
 | Semantic controls | Exit 0; all 31 registered defects rejected by their named checkers on `eb5b096`; 1,246.943 s, 1,390.619 CPU s, 2.9 GiB cgroup peak under 8 GiB | Finite/property/symbolic controls; unchanged invariants and independent Python oracles |
-| Compiler-generated mutations | Exit 0 on `3305f0a`: 286 mutations, 235 caught, 8 detected by timeout, 36 unviable, 7 reasoned equivalents; 470.999 s, 1,794.984 CPU s, 4.5 GiB cgroup peak under 6 GiB | Historical local input; exact final-head hosted audit remains required |
+| Compiler-generated mutations | Exit 0 on `3305f0a`: 286 mutations, 235 caught, 8 detected by timeout, 36 unviable, 7 reasoned equivalents; 470.999 s, 1,794.984 CPU s, 4.5 GiB cgroup peak under 6 GiB | Historical local input; final-head hosted audit is recorded below |
 | Delivery/recovery | Exit 0 on `851d50b`: all four scenarios × two seeds × 20 s passed the delivery oracle and TLC; 588 observed ACKs, 588 recovered records, companion included; 452.773 s, 506.783 CPU s, 1.3 GiB cgroup peak under 4 GiB | Explicit legacy administration adapter; production console access is the separate native gate |
 | Loss control | Injected child exit 1, 35 ACKs / 34 recovered, only ACKED-DURABLE; strict grader exit 0 | An unrelated startup/process/oracle failure cannot satisfy this control |
 | Manual documentation | Exit 0 on `eb5b096`; documentation, checker probes and hook tests passed; 35.653 s, 40.440 CPU s, 237.1 MiB cgroup peak under 2 GiB | Authenticated historical Bun payload; temporary runtime removed; CI/hooks remain disabled |
@@ -193,8 +194,19 @@ speed comparison. Locked offline fuzz resolution also exited 0.
 Matching hosted checks are [fast](https://github.com/kmosoti/FabricO11y/actions/runs/38163478157),
 [focused](https://github.com/kmosoti/FabricO11y/actions/runs/38163478158), and
 [extended](https://github.com/kmosoti/FabricO11y/actions/runs/38163478189).
-Focused succeeded; fast and extended remain in progress. No complete hosted
-gate or merge is claimed yet.
+All three succeeded. Downloaded artifacts passed independent receipt/log/input
+validation with exit 0: all 20 fast checks, all ten extended checks and 26
+focused security regressions. Hosted compiler outcomes contain 286 mutations:
+242 caught, seven reasoned equivalents, 36 unviable and one timeout. Its recorded
+check duration was 334.097 seconds. This is observational rather than a controlled
+speed comparison with the failed predecessor.
+
+The tested proposed merge was `e4056b098c1d2c7d7b1d382d817c9839ed102b95`.
+The actual merge `6a3b9c90fe904cc7b377477bee4257190360187e` has the same parents,
+reviewed main `225b165` and source `ed4b95c`, and the same tree
+`61f2d7a059633e145f011b1c62c1871811b5730d`. Merge-commit integration preserves
+the separate specification and implementation commits. Issue 32 B9 is complete;
+the remaining exact-package/deployment acceptance cells remain distinct.
 
 The first complete mutation audit used a shared absolute Cargo target and was
 contaminated: per-worker logs showed that known tested defects ran another
@@ -224,8 +236,14 @@ Completed semantic source/build scratch and disposable TLS/control fixtures were
 removed after preserving logs, mutation diffs/outcomes, heap-control receipts and
 sanitized delivery transcripts with archive hashes. Fixture secrets were discarded.
 Persistent owned build caches and compact evidence remain on the data drive.
+Final local cleanup exited 0 and removed owned mutation scratch and temporary
+documentation dependencies after archive validation. The full project directory
+used 79,763,619,840 allocated bytes (79.76 decimal GB, 74.29 GiB) at 18:57:30 UTC,
+including persistent caches and evidence; it remained below the 100 GB experiment
+cap. The original checkout's unrelated tracked edit was preserved.
 
 Raw CI logs/artifacts, local logs and containment receipts are retained under
 `/run/media/kmosoti/data/FabricO11y/evidence/release-triage-2026-10-11` and its
-linked data-drive results. Full verification and the current-candidate package,
-service, recovery and device cells remain in issue 32.
+linked data-drive results. Current-candidate package, service, recovery and device
+cells remain in issue 32. No release tag or new deployment qualification is
+claimed by this integration result.

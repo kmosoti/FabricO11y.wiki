@@ -2,18 +2,22 @@
 
 ## Integration checkpoint — 2026-10-11
 
-Console #29 and security specification #30 are merged into main `225b165`.
+Console #29 and security specification #30 were merged into main `225b165`.
 Historical qualification #26 is closed with its unique evidence and branch
-preserved. Security implementation #31 is the remaining integration PR.
+preserved. Security implementation #31 is now merged into main `6a3b9c9`;
+no open PR remains at this checkpoint.
 [Issue 32](https://github.com/kmosoti/FabricO11y/issues/32) owns the finite
 B1–B13 release queue. The [integration review](Release-integration-review)
 records the native-browser 429, mutation timeouts, Cargo artifact-path failure,
 prospective fixes and the passing 144-assertion finite browser trial.
 
-Head `1777e66` has matching fast and focused workflow success, but extended
-mutation testing timed out and the remaining workflow was canceled after that
-failure. Successor `ed4b95c` completed local fast/mutation checks and was pushed;
-matching hosted focused checks succeeded, while fast and extended are running.
+Historical head `1777e66` passed fast/focused workflows, but extended mutation
+testing timed out and the remaining workflow was canceled after that failure.
+Successor `ed4b95c` completed local checks and all three matching hosted workflows.
+Downloaded artifacts passed independent validation: 20 fast checks, ten extended
+checks and 26 focused security regressions. Actual merge `6a3b9c9` has the tested
+tree `61f2d7a059633e145f011b1c62c1871811b5730d`, preserving separate policy commits.
+Issue 32 B9 is complete; the exact-package/deployment acceptance queue remains.
 The [agent execution review](Agent-execution-review)
 records repeated repair causes and a proposed Codex CLI optimization comparison.
 No new release or deployment qualification is claimed. Older sections below

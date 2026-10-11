@@ -52,9 +52,10 @@ final validator also rejects tracked or untracked live changes. See
 
 ## Where rounds became expensive
 
-Six reviewed candidate heads from `2c1ceb2` through `1777e66` each launched three
+Six earlier candidate heads from `2c1ceb2` through `1777e66` each launched three
 workflows. The table follows the inspected October 10–11 integration window;
-it is not a project-wide failure-rate estimate.
+it is not a project-wide failure-rate estimate. The final successor is included
+to distinguish the completed repair from those historical attempts.
 
 | Head | Fast / focused | Extended outcome |
 | --- | --- | --- |
@@ -64,6 +65,7 @@ it is not a project-wide failure-rate estimate.
 | `4f300a9` | Redundant-borrow lint failure / success | Canceled after known failure |
 | `eb5b096` | Success / success | Failed final input/receipt validation after all ten commands exited zero |
 | `1777e66` | Success / success | Mutation audit exceeded 30 minutes; remaining workflow canceled after the recorded failure |
+| `ed4b95c` | Success / success | Success; all ten extended receipts independently validated before merge |
 
 A source push supersedes CI work, and repeated cold builds amplify a small
 mistake. The last two failed families were detectable before the longest run.
@@ -242,6 +244,14 @@ output changed from a failing retention regression to a passing one. The clean
 successor's complete 286-mutation audit retained its seven equivalence reasons;
 seven prior paging timeouts became assertion failures. This demonstrates those
 specific mechanisms, not the broader agent-workflow hypothesis below.
+
+The final hosted successor also completed the same 286-mutation audit: 242
+caught, seven reasoned equivalents, 36 unviable and one timeout, in 334.097 s
+recorded check time. All three matching workflows passed; downloaded receipts
+validated before PR 31 was merged at `6a3b9c9` with the identical tested tree.
+This closes the observed integration queue. Cache and execution differences
+prevent attributing the entire timing change to one repair, and this result does
+not establish the effectiveness of the proposed CLI protocol or qualify a release.
 
 Use isolated, bounded fixtures derived from the retained cadence, shared-target,
 stale-selector, redundant-borrow and fuzz-lock counterexamples. Compare the current
