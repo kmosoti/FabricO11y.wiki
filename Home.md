@@ -45,3 +45,7 @@ or new deployment qualification is implied by moving a report to this wiki.
 - [Command admission run 01](Experiment-formal-console-command-admission-run-01): preserved native HTTP 429, independent schedule regression and passing repaired smoke on unchanged exact packages; full #42 remains open.
 
 - [Fixed-query caller prerequisites](Experiment-formal-query-caller-run-01): retained admission/corpus failures, independent controls and fresh disposable smoke on unchanged packages.
+
+## Superseded candidate service shakedown — 2026-10-12
+
+- [Service and fixed-query run 03](Experiment-formal-release-service-query-run-03): six main and four full query cells completed on historical `a5dbda7a` packages. Owner requires a new candidate for reproducible console icons; these results do not count in its release ledger and #42 stays open.

@@ -1,5 +1,9 @@
 # Release readiness progress
 
+## Current owner decision — 2026-10-12 20:11 UTC
+
+[Owner decision on #33](https://github.com/kmosoti/FabricO11y/issues/33#issuecomment-6131603856) requires reproducible console icons before release. After #57/#58 merge, the new frozen candidate needs two separate console/package builds and fresh #41/#42 gates. [Historical service/query run 03](Experiment-formal-release-service-query-run-03) records six main and four full query cells that exited 0 on superseded `a5dbda7a` packages; none carry into the new candidate ledger. #42 remains open. Work is coordinated through [#59](https://github.com/kmosoti/FabricO11y/issues/59); no tag/publication has occurred. Earlier checkpoints below retain their original candidates and outcomes.
+
 ## Console command admission checkpoint — 2026-10-12
 
 Exact candidate `a5dbda7a4fd6465c94f6505b3214cbcbc2130c82` completed #40 builds and #41 finite installation acceptance. #42's first disposable smoke failed during enrollment with HTTP429 before measurement. [The admission prerequisite report](Experiment-formal-console-command-admission-run-01) preserves that failure, independent red schedule control, 50 passing harness tests and a passing successor native smoke on unchanged packages. The separate harness PR and full six-main/four-query matrix remain pending. The two-per-second command schedule retains all session checks and refusals; no product admission or decision rule is relaxed. No release is qualified or published.
