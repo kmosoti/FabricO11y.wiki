@@ -1,5 +1,9 @@
 # Incremental cache capacity prerequisite
 
+**BLOCKED / SUPERSEDED PROPOSAL. Do not execute the historical commands below.** [C-aud-5](https://github.com/kmosoti/FabricO11y/issues/59#issuecomment-6134392451) found that per-file selection can leave `dep-graph.bin` with its `query-cache.bin` missing; the reviewer observed a Rust1.99.0 ICE and stale binary. [C-aud-6](https://github.com/kmosoti/FabricO11y/issues/59#issuecomment-6134491596) supplies its exact minimal source and diagnostic, with the explicit limitation that its original runs had no resource containment receipt. No real inventory or cache deletion ran under this proposal. Olo/Fenn are preparing whole-session selection, dependency-graph-first removal and an independent capped apply/rebuild control. A revised pinned preflight and actual successful control are required before admission. This capacity work may begin only after fresh #40 cell18 has exited0 with a confirmed stop.
+
+Correction to the historical skip threshold: retaining the1GiB administrative margin requires a census at or below **79,967,614,464 bytes**. The old80,067,614,464 value below is incorrect and superseded. Actual full reservation, new census and eligible whole-session capacity remain mandatory; insufficiency will be reported without broadening selection.
+
 Preparation only. Fenn has not run an inventory, validator, control, workload or deletion. Every command below is prospective. The script creates an actual hash-bound inventory at runtime; this note is not that inventory.
 
 Olo's read-only audit reported 4,341 UID1000 single-link `.bin` files / 5,585,382,257 logical bytes under `DATA/cargo/debug/incremental`; `.o` files (16,074 / 1,951,390,304 bytes), `.rmeta` files (53 / 33,316,670 bytes), and 28,693 multi-link/other files are outside this proposed selection. Eligible witnessed capacity has not been measured. The only admitted names are `dep-graph.bin`, `query-cache.bin`, and `work-products.bin`; at most **5,368,709,120 bytes** may be selected.
@@ -16,7 +20,7 @@ Inventory, control, dry-run and execute reports are separate exclusive files. Ex
 
 Exact proposed serial commands from checkout A, unchanged default 16/20 GiB, no swap, 1,800-second deadline; each preparation/cleanup cell reserves 1 GiB for archive overhead. The reservation is storage, not a change to memory limits. Read #59 and inspect each actual report and stop receipt before the next command.
 
-```bash
+```text
 RECLAIM_META=/run/media/kmosoti/data/FabricO11y/results/candidate-build-fresh-8fb6f413179b-01
 RECLAIM_DRIVER="$RECLAIM_META/run-step-a.py"
 RECLAIM_SCRIPT="$RECLAIM_META/reclaim-incremental-cache.py"
@@ -34,4 +38,4 @@ The control injects a literal `DATA/cargo/debug/fabric-server` path into an in-m
 
 Before actual execute, Olo should review this private script and run contained syntax/no-bytecode and refusal checks. These are not run by Fenn. The single executable-path control does not test every guard or simulate arbitrary concurrent filesystem attackers; correctness assumes serial ownership and no uncoordinated cache writer. Keep all source/bundle/package/executable/library/image/raw failure evidence and the original read-only audit. Future #43 admission still requires the exact package/harness prerequisites and a fresh ≤81,041,356,288-byte strict census, not an old cache cleanup success.
 
-Olo independently read the full410-line helper and classification/deletion path; no actionable static blocker found. This is static review only: no syntax/control/inventory/delete has run. Fenn is the preparer; the literal executable-path control precedes actual dry-run and guarded execute. Existing published cleanup helper SHA256 `7fbdf2db556bc4cd7179983914f4ff52bece9074a4f31442768657ab10c7c383` and strict census SHA256 `399bc25f8c5c4f2bc5c386f286369815db7ee432b02d5be9301f13833eb0a495` are bound by the actual inventory.
+Olo's initial full410-line static read missed the cross-file Rust cache dependency. That review is superseded by the concrete C-aud-5 finding above. No syntax/control/inventory/delete has run. Existing published cleanup helper SHA256 `7fbdf2db556bc4cd7179983914f4ff52bece9074a4f31442768657ab10c7c383` and strict census SHA256 `399bc25f8c5c4f2bc5c386f286369815db7ee432b02d5be9301f13833eb0a495` remain preparation references, not actual cleanup evidence.
