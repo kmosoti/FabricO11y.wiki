@@ -1,5 +1,9 @@
 # Release readiness progress
 
+## Console command admission checkpoint — 2026-10-12
+
+Exact candidate `a5dbda7a4fd6465c94f6505b3214cbcbc2130c82` completed #40 builds and #41 finite installation acceptance. #42's first disposable smoke failed during enrollment with HTTP429 before measurement. [The admission prerequisite report](Experiment-formal-console-command-admission-run-01) preserves that failure, independent red schedule control, 50 passing harness tests and a passing successor native smoke on unchanged packages. The separate harness PR and full six-main/four-query matrix remain pending. The two-per-second command schedule retains all session checks and refusals; no product admission or decision rule is relaxed. No release is qualified or published.
+
 ## Replacement installation checkpoint — 2026-10-12
 
 PR #53 is merged with its six commits preserved. Frozen `a5dbda7a4fd6465c94f6505b3214cbcbc2130c82` has green matching main checks and identical-tree PR extended evidence. Exact replacement packages were built reproducibly and #40 is closed. [Installation run 03](Experiment-formal-installation-release-run-03) passed all four positive cells and detected all six named negative controls, with SELinux Enforcing and no remaining companion after removal. Debian/RPM hashes are `54cddf548c1a307aade8c3ac4332ede2007e2bc9603ab0cba72d8297287d6cee` / `982ad6923e17f64b35700dcfafb2994ed68e32b2c6b368589a8b6a0d550cac79`. #41 finite B8 is complete; #42–#46 remain open. Epic #33 supersedes #32. No tag, release or package upload has occurred.

@@ -39,3 +39,7 @@ or new deployment qualification is implied by moving a report to this wiki.
 ## Replacement package acceptance — 2026-10-12
 
 - [Installation run 03](Experiment-formal-installation-release-run-03): exact replacement baseline/lifecycle cells and all six package controls completed; #42 and later acceptance remains open. Previous failure checkpoints retain their original outcomes.
+
+## Console command prerequisite — 2026-10-12
+
+- [Command admission run 01](Experiment-formal-console-command-admission-run-01): preserved native HTTP 429, independent schedule regression and passing repaired smoke on unchanged exact packages; full #42 remains open.
