@@ -50,4 +50,4 @@ or new deployment qualification is implied by moving a report to this wiki.
 
 - [Service and fixed-query run 03](Experiment-formal-release-service-query-run-03): six main and four full query cells completed on historical `a5dbda7a` packages. Owner requires a new candidate for reproducible console icons; these results do not count in its release ledger and #42 stays open.
 
-- [Fresh candidate artifact build plan](Experiment-formal-candidate-artifact-build-plan-01): prospective commands for frozen `8fb6f41`, exact independent console/DEB and canonical-receipt RPM comparisons; candidate workloads not run.
+- [Fresh candidate artifact build plan](Experiment-formal-candidate-artifact-build-plan-01): prospective commands for frozen `8fb6f41`, independent console builds and dist diff exit 0; remaining guarded cleanup, DEB and canonical-receipt RPM commands are prospective.

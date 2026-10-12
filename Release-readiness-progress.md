@@ -2,7 +2,7 @@
 
 ## 2026-10-12 22:01 UTC — new frozen candidate build preflight
 
-Pip's [frozen record on #40](https://github.com/kmosoti/FabricO11y/issues/40#issuecomment-6133313107) binds `8fb6f413179b094288316e25845c137440ba23fa` to three green CI records. The [prospective build plan](Experiment-formal-candidate-artifact-build-plan-01) pins exact serial commands, driver hashes and reservations. Both detached checkouts are prepared, guarded cache reclaim completed, and strict post-reclaim census measured 84,393,391,759 bytes. Fresh candidate builds and acceptance cells have not run; all earlier candidate results remain historical. #33 supersedes #32; no tag or publication has occurred.
+Pip's [frozen record on #40](https://github.com/kmosoti/FabricO11y/issues/40#issuecomment-6133313107) binds `8fb6f413179b094288316e25845c137440ba23fa` to three green CI records. The [prospective build plan](Experiment-formal-candidate-artifact-build-plan-01) pins exact serial commands, driver hashes and reservations. Both detached checkouts are prepared, guarded cache reclaim completed, and strict post-reclaim census measured 84,393,391,759 bytes. Fresh console A/B builds and their complete dist diff ran with exit 0 and confirmed cgroup stops. Guarded target cleanup and matching-DEB-image guard/control commands are published before execution; DEB/RPM builds and acceptance cells have not run. All earlier candidate results remain historical. #33 supersedes #32; no tag or publication has occurred.
 
 ## Current owner decision — 2026-10-12 20:11 UTC
 
