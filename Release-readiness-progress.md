@@ -64,3 +64,7 @@ New enrollment now requests resident credentials while retaining required user v
 ## Acceptance evidence boundary
 
 The queue retains final-candidate resident browser acceptance, full R2, all three outage seeds, all four fresh query cells, remaining main/pressure cells, installed/cross-family checks and final source/CI consolidation. Each cell must satisfy its original registered gates and resource admission; a smoke, interruption or historical pass is not a substitute. Raw telemetry, credentials and private keys stay in controlled local evidence. Wiki reports publish bounded results and provenance, not private artifacts.
+
+## Fixed-query caller checkpoint — 2026-10-12
+
+The [caller report](Experiment-formal-query-caller-run-01) retains two distinct harness failures and a fresh disposable query smoke (exit 0, all eight gates). Artifact source remains `a5dbda7a`. Six main cells passed their registered clearing-v2 gates; older sampled-v1 edge diagnostics failed in five cells. Four full query successors are still pending; #42 stays open. Epic #33 supersedes #32. No deployment or release qualification is claimed.

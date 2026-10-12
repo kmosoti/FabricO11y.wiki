@@ -43,3 +43,5 @@ or new deployment qualification is implied by moving a report to this wiki.
 ## Console command prerequisite — 2026-10-12
 
 - [Command admission run 01](Experiment-formal-console-command-admission-run-01): preserved native HTTP 429, independent schedule regression and passing repaired smoke on unchanged exact packages; full #42 remains open.
+
+- [Fixed-query caller prerequisites](Experiment-formal-query-caller-run-01): retained admission/corpus failures, independent controls and fresh disposable smoke on unchanged packages.
