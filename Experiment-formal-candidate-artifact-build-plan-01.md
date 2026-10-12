@@ -1,10 +1,10 @@
 # Prospective candidate artifact build plan
 
-Prospective #40 build preflight for frozen candidate `8fb6f413179b094288316e25845c137440ba23fa`. Candidate build and artifact inspection commands below have **not run**. The [green frozen record](https://github.com/kmosoti/FabricO11y/issues/40#issuecomment-6133313107) is bound in `/run/media/kmosoti/data/FabricO11y/results/candidate-build-fresh-8fb6f413179b-01/candidate-admission.json`; this is CI admission only. Public preflight review and each command's fresh storage admission remain prerequisites.
+Prospective #40 build preflight for frozen candidate `8fb6f413179b094288316e25845c137440ba23fa`. UI-tool preparation and Cargo fetch (steps 1–2) ran with exit 0 and confirmed containment cleanup. Console/package builds and artifact inspections below have **not run**. The [green frozen record](https://github.com/kmosoti/FabricO11y/issues/40#issuecomment-6133313107) is bound in `/run/media/kmosoti/data/FabricO11y/results/candidate-build-fresh-8fb6f413179b-01/candidate-admission.json`; this is CI admission only. Public preflight review and each command's fresh storage admission remain prerequisites.
 
 Frozen inputs: tree `e77f61ee6b3ea3e9f22283c3496dd945293cf8b5`; parents `af2d9804fc281aeca29eaf2ce99bb2ce4c5b86b0` and `7eac20973829aae03104efc781338e281e47783e`; `SOURCE_DATE_EPOCH=1791841113`; `Cargo.lock` SHA-256 `b8c9010b1a694b809ac35c4b3eaf1e6882eda83278db0ae0906797f8126f2a8c`. The prepared A/B worktrees are detached clean checkouts; `/run/media/kmosoti/data/FabricO11y/results/candidate-build-fresh-8fb6f413179b-01/frozen-inputs-preparation.json` records their exact identities. No prior candidate's build or acceptance evidence will be reused.
 
-Pinned Rust `1.99.0`, repository-pinned UI tools, default features and frozen packaging workflow remain unchanged. Console A/B use separate clean worktrees and output directories, sharing pinned compiler/cache infrastructure. DEB A/B each compile in a separate isolated Debian build with separate registry/target directories. The builder records the actual resolved Debian image digest and tool inputs; `debian:12-slim` is a tag, not an immutable digest pin.
+Pinned Rust `1.99.0`, repository-pinned UI tools, default features and frozen packaging workflow remain unchanged. Console A/B use separate clean worktrees, output directories and fresh Cargo compilation targets. They share pinned compiler/tool binaries and the dependency source/download registry; they do not share compiled dependency artifacts. DEB A/B each compile in a separate isolated Debian build with separate registry/target directories. The builder records the actual resolved Debian image digest and tool inputs; `debian:12-slim` is a tag, not an immutable digest pin.
 
 Containment: serial cells only; every driver invokes `python3 -B tools/resource_group.py -- COMMAND...`, verifies unchanged 16/20 GiB outer memory high/max, zero swap and 1,800-second deadline, checks exact clean source and no active project unit, and preserves command exits/log hashes/cgroup stop receipts. The isolated DEB builder additionally verifies 7/8 GiB memory high/max, zero swap and its 1,500-second inner build deadline. No changed limits or new deadline scope are proposed.
 
@@ -54,7 +54,7 @@ python3 -B /run/media/kmosoti/data/FabricO11y/results/candidate-build-fresh-8fb6
 Working directory: `/run/media/kmosoti/data/FabricO11y/scratch/candidate-build-fresh-8fb6f413179b-01-a`
 
 ```sh
-python3 -B /run/media/kmosoti/data/FabricO11y/results/candidate-build-fresh-8fb6f413179b-01/run-step-a.py fresh-8fb6f413179b-01-console-a 2147483648 env SOURCE_DATE_EPOCH=1791841113 python3 -B tools/ui/build.py --out /run/media/kmosoti/data/FabricO11y/results/console-fresh-8fb6f413179b-01-a
+python3 -B /run/media/kmosoti/data/FabricO11y/results/candidate-build-fresh-8fb6f413179b-01/run-step-a.py fresh-8fb6f413179b-01-console-a 2147483648 env SOURCE_DATE_EPOCH=1791841113 CARGO_TARGET_DIR=/run/media/kmosoti/data/FabricO11y/scratch/console-target-fresh-8fb6f413179b-01-a python3 -B tools/ui/build.py --out /run/media/kmosoti/data/FabricO11y/results/console-fresh-8fb6f413179b-01-a
 ```
 
 4. `fresh-8fb6f413179b-01-console-b` — Independent console distribution from fresh clean checkout B.
@@ -62,7 +62,7 @@ python3 -B /run/media/kmosoti/data/FabricO11y/results/candidate-build-fresh-8fb6
 Working directory: `/run/media/kmosoti/data/FabricO11y/scratch/candidate-build-fresh-8fb6f413179b-01-b`
 
 ```sh
-python3 -B /run/media/kmosoti/data/FabricO11y/results/candidate-build-fresh-8fb6f413179b-01/run-step-b.py fresh-8fb6f413179b-01-console-b 2147483648 env SOURCE_DATE_EPOCH=1791841113 python3 -B tools/ui/build.py --out /run/media/kmosoti/data/FabricO11y/results/console-fresh-8fb6f413179b-01-b
+python3 -B /run/media/kmosoti/data/FabricO11y/results/candidate-build-fresh-8fb6f413179b-01/run-step-b.py fresh-8fb6f413179b-01-console-b 2147483648 env SOURCE_DATE_EPOCH=1791841113 CARGO_TARGET_DIR=/run/media/kmosoti/data/FabricO11y/scratch/console-target-fresh-8fb6f413179b-01-b python3 -B tools/ui/build.py --out /run/media/kmosoti/data/FabricO11y/results/console-fresh-8fb6f413179b-01-b
 ```
 
 5. `fresh-8fb6f413179b-01-console-diff` — Compare every dist file; do not compare path-bearing receipts for byte equality.
@@ -156,3 +156,9 @@ The full frozen Git commit is the original source identity. The isolated builder
 Both RPM executions deliberately consume the **same validated DEB(A) receipt**. `CANDIDATE-PROVENANCE.json` hashes that complete receipt; independently generated A/B receipts include differing paths/times. Equality here establishes two RPM executions from one canonical receipt, not RPM reproduction from independently generated receipts or an independent Fedora compilation. This limitation remains part of #47.
 
 Completion requires successful exact commands and recorded evidence: byte-identical console `dist/` trees; rejected PNG metadata (`tIME`, `tEXt`, `zTXt`, `iTXt`); byte-identical independent DEBs; byte-identical canonical-receipt RPMs; payload/static-file parity; actual A/B tool/image/registry bindings; package and binary SHA-256 hashes; unchanged dependency/ELF floors; exact provenance receipt binding; source cleanliness and cleanup receipts. Package bytes remain private until #48. The resulting report goes to the wiki, with a pointer on #40; this preflight is prospective and claims no build result.
+
+Amendment A1, accepted under [C-024](https://github.com/kmosoti/FabricO11y/issues/59#issuecomment-6133464622): both fresh targets were created empty, outside the source worktrees, with owner-UID mode-0600 `.fabric-console-target-owned.json` markers binding schema, frozen commit, run, side and exact absolute target. Marker hashes are `d0006b9f933cb63a8e94ea3b5a398a815260c7948ee0836931c77156d1f6e129` (A) and `4b10e6bd2949d6ade3faec9bde46e2c4a39a9995cafe311f15403e040f85e60c` (B). Exact target paths are in steps 3 and 4 and their outer command receipts. Both targets will be inventoried and removed through guarded contained dry-run/execute after the successful dist comparison, before DEB admission. A cleanup refusal control and full commands/script hash will be published before cleanup executes. Full reservations stay unchanged.
+
+Amendment A2: before step 8 invokes `cmp`, an input guard must verify both actual DEB receipts used the same resolved image digest; differing images produce no reproducibility verdict. The guard/control commands and hash will be published before that comparison executes. Final inspection retains its own pair checks.
+
+Amendment A3: both launch drivers explicitly set `CARGO_HOME=/run/media/kmosoti/data/FabricO11y/toolchain-cache/cargo` and `RUSTUP_HOME=/run/media/kmosoti/data/FabricO11y/toolchain-cache/rustup`, so step 2 populates the registry copied by both isolated builds.
