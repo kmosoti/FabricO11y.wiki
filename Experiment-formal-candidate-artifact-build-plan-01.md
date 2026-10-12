@@ -1,12 +1,12 @@
 # Candidate artifact build plan
 
-Current plan for frozen `8fb6f413179b094288316e25845c137440ba23fa`. Steps1–5 actually exited0 with confirmed cgroup stops; console A/B compiled into separate fresh targets and the complete dist diff had no output. Remaining commands have **NOT RUN**. The [green frozen record](https://github.com/kmosoti/FabricO11y/issues/40#issuecomment-6133313107) provides CI admission only.
+Current plan for frozen `8fb6f413179b094288316e25845c137440ba23fa`. Steps1–6 actually exited0 with confirmed cgroup stops; console A/B compiled into separate fresh targets and the complete dist diff had no output. All five synthetic hardlink/identity/mount observations are true; those fixtures were removed. Remaining commands have **NOT RUN**. The [green frozen record](https://github.com/kmosoti/FabricO11y/issues/40#issuecomment-6133313107) provides CI admission only.
 
 Tree `e77f61ee6b3ea3e9f22283c3496dd945293cf8b5`; parents `af2d9804fc281aeca29eaf2ce99bb2ce4c5b86b0` and `7eac20973829aae03104efc781338e281e47783e`; epoch `1791841113`; Cargo.lock SHA256 `b8c9010b1a694b809ac35c4b3eaf1e6882eda83278db0ae0906797f8126f2a8c`. A/B are clean detached frozen checkouts. No historical candidate build/acceptance result is reused.
 
 Serial default containment:16GiB high/20GiB max/no swap/1800s. Each isolated DEB independently uses7/8GiB/no swap/1500s. Both drivers set CARGO_HOME=/run/media/kmosoti/data/FabricO11y/toolchain-cache/cargo and RUSTUP_HOME=/run/media/kmosoti/data/FabricO11y/toolchain-cache/rustup. Pinned Rust1.99.0 and repository UI tools/default features remain unchanged. No changed limits are proposed.
 
-Strict full-namespace DATA census before each run and every30s, stop95,000,000,000 bytes, unchanged100GB ceiling. Census+full reservation must be<=95GB; unreadable paths fail closed. Prior measured census85,548,822,013 bytes from the stopped docs-hook rerun is historical observation, never future admission.
+Strict full-namespace DATA census before each run and every30s, stop95,000,000,000 bytes, unchanged100GB ceiling. Census+full reservation must be<=95GB; unreadable paths fail closed. Prior measured census85,548,822,013 bytes is bound to `/run/media/kmosoti/data/FabricO11y/results/service-opening-candidate/stress-pagination-evidence-docs-hooks-path-02.json`, SHA256 `5c27773fbd1fe00e2367c7046479a9f8104a730997f38d94b096e866d21e5e38`, exit0/stopped. This is historical observation, never future admission.
 
 |Cells|Reservation bytes|Maximum admission census bytes|
 |---|---:|---:|
@@ -15,7 +15,7 @@ Strict full-namespace DATA census before each run and every30s, stop95,000,000,0
 |Cleanup/compare/RPM/inspect|1,073,741,824|93,926,258,176|
 |Later #41 VM|9,663,676,416|85,336,323,584|
 
-Active exact command inventory: `/run/media/kmosoti/data/FabricO11y/results/candidate-build-fresh-8fb6f413179b-01/build-command-plan-amended.json` SHA256 `e9a8261060bebeb6b9f08684efa6182cb4d20d555e117cbde598c0b00510c7bb`. Original `build-command-plan.json` is archived historical proposal, consumed by no current driver or inspector; its stale vectors do not govern execution.
+Active exact command inventory: `/run/media/kmosoti/data/FabricO11y/results/candidate-build-fresh-8fb6f413179b-01/build-command-plan-amended.json` SHA256 `1e4f51362bacda2ae794b518e42112cea52cbaf02afdd58e5f3a7d856dce4f11`. Original `build-command-plan.json` is archived historical proposal, consumed by no current driver or inspector; its stale vectors do not govern execution.
 
 |Prepared file (under /run/media/kmosoti/data/FabricO11y/results/candidate-build-fresh-8fb6f413179b-01)|SHA256|
 |---|---|
@@ -23,9 +23,9 @@ Active exact command inventory: `/run/media/kmosoti/data/FabricO11y/results/cand
 |`run-step-b.py`|`1d52dfa32fd68f95229a5dd12a378cf24cd7ba05246474f8d94477d8ccd0ccd0`|
 |`census.py`|`399bc25f8c5c4f2bc5c386f286369815db7ee432b02d5be9301f13833eb0a495`|
 |`cleanup-fresh-console-targets.py`|`7fbdf2db556bc4cd7179983914f4ff52bece9074a4f31442768657ab10c7c383`|
-|`negative-console-target-markers.py`|`96710e96704fd40f37407ba6a5c854c874a6e90532e15278bb8eea01d7598d44`|
-|`guard-deb-reproducibility.py`|`5e254b6beb931aaf0700a7b16dfec07a4a2e2b68776d13bddee5080941eac838`|
-|`inspect-candidate.py`|`967e6c3e9636e8760509e50a8fad0d4289a7b9795fc75a3d297ef4f0a1bfb073`|
+|`negative-console-target-markers.py`|`9dc2b7176f3ebe473b016ced76dd9962f6868c6fe465dd558041ffd0d19ae2aa`|
+|`guard-deb-reproducibility.py`|`d3eb7ce47113b82726fb5fd5912c05d7c47fc1084d2fa69872a1b0bca4dfba76`|
+|`inspect-candidate.py`|`82a104d669d4a0adedb7bb8e8009dd5784c69f12e8927fb288570b50d21bb075`|
 |`negative-console-binding.py`|`685bd98ac703d0bacb96c1fb6d70cd9a1517d30a9ff61dfac91bd414f45bc306`|
 |`candidate-admission.json`|`fc37ad5c5d39b7ce1b6f2825ad1812c6240c90edd38813b9e69e6005eb83b4a6`|
 |`console-target-forged-marker.json`|`ce3149990ceca17e8193a6d9ecbc546954087490620cba668679190350319c40`|
@@ -41,6 +41,7 @@ Actual completed outer receipts (same META directory):
 |`fresh-8fb6f413179b-01-console-a.json`|`9f02ec0764355ce42bc04dcd83bc2dc732390acbc00f34c343ebc7c5b715bc33`|exit0; stopped|
 |`fresh-8fb6f413179b-01-console-b.json`|`133dd275471098db1ac6e42daffa36bf07a24693c04b66d507240aec23e0d423`|exit0; stopped|
 |`fresh-8fb6f413179b-01-console-diff.json`|`7d4f6e5702305dc4f938174d42c82533cd213bdb45ff55b96133b0b19dcfa523`|exit0; stopped|
+|`fresh-8fb6f413179b-01-console-target-hardlink-controls-01.json`|`2497969454360a5997ae12fdc068760cb7406d11b98261f2b945f0f16ad6d9bf`|exit0; stopped; five observations true|
 
 Each complete invocation follows in execution order. Read/answer new #59 requests before every step and after each run. Continue only after expected success and confirmed stop. Any unexpected control outcome, nonzero actual dry-run/execute or partial removal stops the sequence before DEB admission, preserves evidence and posts BLOCKED with observed sizes. A retry after partial removal needs a new inventory and pre-flight review.
 
@@ -190,15 +191,15 @@ python3 -B /run/media/kmosoti/data/FabricO11y/results/candidate-build-fresh-8fb6
 
 Cleanup conditions: `--hardlink-controls` requires exit0 and **all five** named observations true: `two_owned_links_removed`, `outside_link_rejected_before_deletion`, `changed_identity_rejected_before_deletion`, `moved_root_rejected_before_deletion`, `descendant_mount_rejected`. Moved-root case preserves original and replacement markers plus original hardlink fixture files, with zero removed paths/bytes before refusal. All fixtures are tiny, synthetic, launcher-owned disk scratch; no actual target deletion by these controls.
 
-Marker wrapper requires exactly three distinct one-field corruptions (`frozen`, `side`, `path`), observed `main()` return1 and exact `CONSOLE-TARGET-MARKER-BINDING` diagnostic, unchanged target-marker hashes, no inventory and intercepted inventory/deletion boundaries. It exits0 only when every rejection is detected. This is an in-process entry-point control; no subprocess exit is fabricated.
+During actual main() the marker wrapper configures raising stubs for inventory/remove_tree, raw os.unlink/remove/rmdir/mkdir/rename/replace, write-mode builtins.open/io.open (including Path.open/write_text/write_bytes), and write-capable os.open; required reads remain available. Its report write occurs outside these stubs. Marker wrapper requires exactly three distinct one-field corruptions (`frozen`, `side`, `path`), observed `main()` return1 and exact `CONSOLE-TARGET-MARKER-BINDING` diagnostic, unchanged target-marker hashes, no inventory and intercepted inventory/deletion boundaries. It exits0 only when every rejection is detected. This is an in-process entry-point control; no subprocess exit is fabricated.
 
-Actual cleanup admits only the exact marker-owned fresh console targets. Each marker is a regular single-link owner-UID1000 mode0600 file, schema `fabric-console-target-v1`, exact frozen commit/run/side/absolute target path and integer uid1000; symlink ancestors refuse. Before first unlink it compares the entire current entry set/identity/hash inventory with the immutable dry-run inventory, checks complete hardlink accounting across both trees, canonical held-root identity, owner UID, same-device membership and no target/descendant mounts in `/proc/self/mountinfo`. Every member is rechecked through no-follow held FDs. Only own unlink link/ctime transitions update sibling expectations; outside hardlinks, unaccounted changes, extra/missing entries and mountpoints refuse. Root identity is checked before any member deletion and again before marker removal. Sources, console distributions, receipts, failures and all other cache paths are protected. Fenn independently reviewed the earlier root/marker correction; Fenn also independently rereviewed the current mount guard and marker wrapper at their published hashes with no actionable static finding. No controls or deletion ran during those reviews.
+Actual cleanup requires console A/B and dist-diff outer exit0/confirmed stopped, the successful stopped dry-run, and no other active fabric unit; target marker SHA256 A=`d0006b9f933cb63a8e94ea3b5a398a815260c7948ee0836931c77156d1f6e129`, B=`4b10e6bd2949d6ade3faec9bde46e2c4a39a9995cafe311f15403e040f85e60c`. Actual cleanup admits only the exact marker-owned fresh console targets. Each marker is a regular single-link owner-UID1000 mode0600 file, schema `fabric-console-target-v1`, exact frozen commit/run/side/absolute target path and integer uid1000; symlink ancestors refuse. Before first unlink it compares the entire current entry set/identity/hash inventory with the immutable dry-run inventory, checks complete hardlink accounting across both trees, canonical held-root identity, owner UID, same-device membership and no target/descendant mounts in `/proc/self/mountinfo`. Every member is rechecked through no-follow held FDs. Only own unlink link/ctime transitions update sibling expectations; outside hardlinks, unaccounted changes, extra/missing entries and mountpoints refuse. Root identity is checked before any member deletion and again before marker removal. Sources, console distributions, receipts, failures and all other cache paths are protected. Fenn independently reviewed the earlier root/marker correction; Fenn also independently rereviewed the current mount guard and marker wrapper at their published hashes with no actionable static finding. No controls or deletion ran during those reviews.
 
 DEB guard receipt paths are fixed to:
 - `/run/media/kmosoti/data/FabricO11y/results/installation-package-build/fresh-8fb6f413179b-01-deb-a/receipt.json`.
 - `/run/media/kmosoti/data/FabricO11y/results/installation-package-build/fresh-8fb6f413179b-01-deb-b/receipt.json`.
 
-Both actual receipts require state=`built` and a resolved `image_digest` matching `^docker\.io/library/debian@sha256:[0-9a-f]{64}$`, equal A/B. The `image_tag_resolved` field is the constant input tag, not evidence that the tag was resolved; only actual `image_digest` establishes image identity. All toolchain/registry/build/minimized-source fields must also match. Each receipt package path equals its fixed operand; SHA256 is checked at admission and again immediately before cmp. Any mismatch exits nonzero and stops before RPM construction. Normal report records exact `cmp_argv`, raw stdout/stderr/exit and unchanged original receipt/package hashes.
+Both actual receipts require state=`built` and a resolved `image_digest` matching `^docker\.io/library/debian@sha256:[0-9a-f]{64}$`, equal A/B. The `image_tag_resolved` field is the constant input tag, not evidence that the tag was resolved; only actual `image_digest` establishes image identity. All toolchain/registry/build inputs must match. Semantic source equality requires original_head, source_date_epoch, source_commit, source_tree, every source_files hash/size, and source_diff_sha256. Each side independently requires actual manifest SHA256/content equality to its source receipt, actual bundle SHA256 integrity, and an intact empty source-diff.patch. Bundle and manifest A/B hashes are recorded with equality flags; differing pack bytes alone do not reject equal source content. Each receipt package path equals its fixed operand; SHA256 is checked at admission and again immediately before cmp. Any mismatch exits nonzero and stops before RPM construction. Normal report records exact `cmp_argv`, raw stdout/stderr/exit and unchanged original receipt/package hashes.
 
 Only after the guard admits those same operands does it execute:
 
@@ -210,7 +211,7 @@ The literal forged-image negative uses the same guard function and requires exac
 
 Final inspector reads `deb-reproducibility-01.json` and `deb-reproducibility-negative-control-01.json` from META, requires their current script/original receipt/control bindings, successful cmp on those exact operands and both matching stopped outer receipts. It independently compares actual DEB image/tool/source inputs and artifact/payload hashes. It never looks for the obsolete `deb-diff` receipt. The false-console-binding control still requires inspector exit2 and exact B binding rejection, with A binding success and all six original receipts unchanged.
 
-Completion output includes actual package/binary SHA256, dependency floors/ELF GLIBC<=2.34, PNG timelessness, console dist/payload comparisons, static-file equality, minimized snapshot/manifest/bundle identity, both tool/image/registry input bindings, source cleanliness and cleanup receipts. `CANDIDATE-PROVENANCE.json` exact bytes/hash and package inspection remain private under META until report publication; packages remain private until #48.
+Completion output includes actual package/binary SHA256, dependency floors/ELF GLIBC<=2.34, PNG timelessness, console dist/payload comparisons, static-file equality, minimized snapshot semantic identity and per-side manifest/bundle integrity, both tool/image/registry input bindings, source cleanliness and cleanup receipts. `CANDIDATE-PROVENANCE.json` exact bytes/hash and package inspection remain private under META until report publication; packages remain private until #48.
 
 Both RPM executions deliberately use the complete canonical DEB(A) receipt. This supports two RPM executions from one canonical receipt; it does not claim independent Fedora compilation or source-only reproduction from differing receipts. Preserve this #47 limitation. No build/snapshot/receipt identity is borrowed from older candidates.
 
