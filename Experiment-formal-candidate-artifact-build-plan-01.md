@@ -1,6 +1,6 @@
 # Candidate artifact build plan
 
-Current plan for frozen `8fb6f413179b094288316e25845c137440ba23fa`. Steps1–6 actually exited0 with confirmed cgroup stops; console A/B compiled into separate fresh targets and the complete dist diff had no output. All five synthetic hardlink/identity/mount observations are true; those fixtures were removed. Remaining commands have **NOT RUN**. The [green frozen record](https://github.com/kmosoti/FabricO11y/issues/40#issuecomment-6133313107) provides CI admission only.
+Current plan for frozen `8fb6f413179b094288316e25845c137440ba23fa`. Steps1–6 actually exited0 with confirmed cgroup stops; console A/B compiled into separate fresh targets and the complete dist diff had no output. All five synthetic hardlink/identity/mount observations are true; those fixtures were removed. Marker-control01 failed/stopped before validation because its stub intercepted the storage guard's harmless existing-root mkdir; no inventory/deletion was reached. Raw receipt SHA256 `85668a09b8ebe9738cdfec3bdafc6babe81e60c6c93eb66dda73bd35966ef010` and failure evidence are preserved. Corrected unique marker-control02 and the remaining commands have **NOT RUN**. The [green frozen record](https://github.com/kmosoti/FabricO11y/issues/40#issuecomment-6133313107) provides CI admission only.
 
 Tree `e77f61ee6b3ea3e9f22283c3496dd945293cf8b5`; parents `af2d9804fc281aeca29eaf2ce99bb2ce4c5b86b0` and `7eac20973829aae03104efc781338e281e47783e`; epoch `1791841113`; Cargo.lock SHA256 `b8c9010b1a694b809ac35c4b3eaf1e6882eda83278db0ae0906797f8126f2a8c`. A/B are clean detached frozen checkouts. No historical candidate build/acceptance result is reused.
 
@@ -15,7 +15,7 @@ Strict full-namespace DATA census before each run and every30s, stop95,000,000,0
 |Cleanup/compare/RPM/inspect|1,073,741,824|93,926,258,176|
 |Later #41 VM|9,663,676,416|85,336,323,584|
 
-Active exact command inventory: `/run/media/kmosoti/data/FabricO11y/results/candidate-build-fresh-8fb6f413179b-01/build-command-plan-amended.json` SHA256 `1e4f51362bacda2ae794b518e42112cea52cbaf02afdd58e5f3a7d856dce4f11`. Original `build-command-plan.json` is archived historical proposal, consumed by no current driver or inspector; its stale vectors do not govern execution.
+Active exact command inventory: `/run/media/kmosoti/data/FabricO11y/results/candidate-build-fresh-8fb6f413179b-01/build-command-plan-amended.json` SHA256 `25a3ba11414731b9ec508c36ab7eb2b849e5b5dfb81ccd9e1b2867e65140acd4`. Original `build-command-plan.json` is archived historical proposal, consumed by no current driver or inspector; its stale vectors do not govern execution.
 
 |Prepared file (under /run/media/kmosoti/data/FabricO11y/results/candidate-build-fresh-8fb6f413179b-01)|SHA256|
 |---|---|
@@ -23,7 +23,7 @@ Active exact command inventory: `/run/media/kmosoti/data/FabricO11y/results/cand
 |`run-step-b.py`|`1d52dfa32fd68f95229a5dd12a378cf24cd7ba05246474f8d94477d8ccd0ccd0`|
 |`census.py`|`399bc25f8c5c4f2bc5c386f286369815db7ee432b02d5be9301f13833eb0a495`|
 |`cleanup-fresh-console-targets.py`|`7fbdf2db556bc4cd7179983914f4ff52bece9074a4f31442768657ab10c7c383`|
-|`negative-console-target-markers.py`|`9dc2b7176f3ebe473b016ced76dd9962f6868c6fe465dd558041ffd0d19ae2aa`|
+|`negative-console-target-markers.py`|`00c1db37049d519b69cf1ff576cb24b2872f3480a77a012bba1cb481b2c4746e`|
 |`guard-deb-reproducibility.py`|`d3eb7ce47113b82726fb5fd5912c05d7c47fc1084d2fa69872a1b0bca4dfba76`|
 |`inspect-candidate.py`|`82a104d669d4a0adedb7bb8e8009dd5784c69f12e8927fb288570b50d21bb075`|
 |`negative-console-binding.py`|`685bd98ac703d0bacb96c1fb6d70cd9a1517d30a9ff61dfac91bd414f45bc306`|
@@ -93,12 +93,12 @@ Working directory: `/run/media/kmosoti/data/FabricO11y/scratch/candidate-build-f
 python3 -B /run/media/kmosoti/data/FabricO11y/results/candidate-build-fresh-8fb6f413179b-01/run-step-a.py fresh-8fb6f413179b-01-console-target-hardlink-controls-01 1073741824 python3 -B /run/media/kmosoti/data/FabricO11y/results/candidate-build-fresh-8fb6f413179b-01/cleanup-fresh-console-targets.py --hardlink-controls
 ```
 
-7. `fresh-8fb6f413179b-01-console-target-marker-controls-01` — Three exact main-return1/named marker refusals; wrapper exit0, no inventory/deletion.
+7. `fresh-8fb6f413179b-01-console-target-marker-controls-02` — Three exact main-return1/named marker refusals; wrapper exit0, no inventory/deletion.
 
 Working directory: `/run/media/kmosoti/data/FabricO11y/scratch/candidate-build-fresh-8fb6f413179b-01-a`
 
 ```sh
-python3 -B /run/media/kmosoti/data/FabricO11y/results/candidate-build-fresh-8fb6f413179b-01/run-step-a.py fresh-8fb6f413179b-01-console-target-marker-controls-01 1073741824 python3 -B /run/media/kmosoti/data/FabricO11y/results/candidate-build-fresh-8fb6f413179b-01/negative-console-target-markers.py
+python3 -B /run/media/kmosoti/data/FabricO11y/results/candidate-build-fresh-8fb6f413179b-01/run-step-a.py fresh-8fb6f413179b-01-console-target-marker-controls-02 1073741824 python3 -B /run/media/kmosoti/data/FabricO11y/results/candidate-build-fresh-8fb6f413179b-01/negative-console-target-markers.py
 ```
 
 8. `fresh-8fb6f413179b-01-console-target-dry-run-01` — Immutable inventory plus successful stopped dry-run, exit0.
@@ -191,7 +191,7 @@ python3 -B /run/media/kmosoti/data/FabricO11y/results/candidate-build-fresh-8fb6
 
 Cleanup conditions: `--hardlink-controls` requires exit0 and **all five** named observations true: `two_owned_links_removed`, `outside_link_rejected_before_deletion`, `changed_identity_rejected_before_deletion`, `moved_root_rejected_before_deletion`, `descendant_mount_rejected`. Moved-root case preserves original and replacement markers plus original hardlink fixture files, with zero removed paths/bytes before refusal. All fixtures are tiny, synthetic, launcher-owned disk scratch; no actual target deletion by these controls.
 
-During actual main() the marker wrapper configures raising stubs for inventory/remove_tree, raw os.unlink/remove/rmdir/mkdir/rename/replace, write-mode builtins.open/io.open (including Path.open/write_text/write_bytes), and write-capable os.open; required reads remain available. Its report write occurs outside these stubs. Marker wrapper requires exactly three distinct one-field corruptions (`frozen`, `side`, `path`), observed `main()` return1 and exact `CONSOLE-TARGET-MARKER-BINDING` diagnostic, unchanged target-marker hashes, no inventory and intercepted inventory/deletion boundaries. It exits0 only when every rejection is detected. This is an in-process entry-point control; no subprocess exit is fabricated.
+During actual main() the marker wrapper configures raising stubs for inventory/remove_tree, raw os.unlink/remove/rmdir/rename/replace and every mkdir except a modeled EEXIST for the exact already-existing canonical owned DATA root, write-mode builtins.open/io.open (including Path.open/write_text/write_bytes), and write-capable os.open; required reads remain available. Its report write occurs outside these stubs. Marker wrapper requires exactly three distinct one-field corruptions (`frozen`, `side`, `path`), observed `main()` return1, its exact actual validated cgroup banner, and exact `CONSOLE-TARGET-MARKER-BINDING` diagnostic, unchanged target-marker hashes, no inventory and intercepted inventory/deletion boundaries. It exits0 only when every rejection is detected. This is an in-process entry-point control; no subprocess exit is fabricated.
 
 Actual cleanup requires console A/B and dist-diff outer exit0/confirmed stopped, the successful stopped dry-run, and no other active fabric unit; target marker SHA256 A=`d0006b9f933cb63a8e94ea3b5a398a815260c7948ee0836931c77156d1f6e129`, B=`4b10e6bd2949d6ade3faec9bde46e2c4a39a9995cafe311f15403e040f85e60c`. Actual cleanup admits only the exact marker-owned fresh console targets. Each marker is a regular single-link owner-UID1000 mode0600 file, schema `fabric-console-target-v1`, exact frozen commit/run/side/absolute target path and integer uid1000; symlink ancestors refuse. Before first unlink it compares the entire current entry set/identity/hash inventory with the immutable dry-run inventory, checks complete hardlink accounting across both trees, canonical held-root identity, owner UID, same-device membership and no target/descendant mounts in `/proc/self/mountinfo`. Every member is rechecked through no-follow held FDs. Only own unlink link/ctime transitions update sibling expectations; outside hardlinks, unaccounted changes, extra/missing entries and mountpoints refuse. Root identity is checked before any member deletion and again before marker removal. Sources, console distributions, receipts, failures and all other cache paths are protected. Fenn independently reviewed the earlier root/marker correction; Fenn also independently rereviewed the current mount guard and marker wrapper at their published hashes with no actionable static finding. No controls or deletion ran during those reviews.
 
