@@ -1,6 +1,6 @@
 # Candidate artifact build plan
 
-Current plan for frozen `8fb6f413179b094288316e25845c137440ba23fa`. Steps1–6 actually exited0 with confirmed cgroup stops; console A/B compiled into separate fresh targets and the complete dist diff had no output. All five synthetic hardlink/identity/mount observations are true; those fixtures were removed. Marker-control01 failed/stopped before validation because its stub intercepted the storage guard's harmless existing-root mkdir; no inventory/deletion was reached. Raw receipt SHA256 `85668a09b8ebe9738cdfec3bdafc6babe81e60c6c93eb66dda73bd35966ef010` and failure evidence are preserved. Corrected unique marker-control02 and the remaining commands have **NOT RUN**. The [green frozen record](https://github.com/kmosoti/FabricO11y/issues/40#issuecomment-6133313107) provides CI admission only.
+Current plan for frozen `8fb6f413179b094288316e25845c137440ba23fa`. All18 active cells actually exited0 with confirmed cgroup stops. Separate console A/B builds and staged/packaged console diffs had no output. Both DEBs compare byte-for-byte after matched build-image/source/toolchain guards; both canonical-DEB-input RPM rebuilds compare byte-for-byte. The mismatched-image control refused before comparison and the forged console-binding control observed inspector2/exact named rejection. Final inspector exited0. These are artifact-build results; installation, browser and service acceptance remain pending. Marker-control01's initial stub failure and its raw receipt/failure evidence remain preserved; the corrected unique marker-control02 exited0 with all three refusals. The [green frozen record](https://github.com/kmosoti/FabricO11y/issues/40#issuecomment-6133313107) supplies CI admission.
 
 Tree `e77f61ee6b3ea3e9f22283c3496dd945293cf8b5`; parents `af2d9804fc281aeca29eaf2ce99bb2ce4c5b86b0` and `7eac20973829aae03104efc781338e281e47783e`; epoch `1791841113`; Cargo.lock SHA256 `b8c9010b1a694b809ac35c4b3eaf1e6882eda83278db0ae0906797f8126f2a8c`. A/B are clean detached frozen checkouts. No historical candidate build/acceptance result is reused.
 
@@ -15,7 +15,7 @@ Strict full-namespace DATA census before each run and every30s, stop95,000,000,0
 |Cleanup/compare/RPM/inspect|1,073,741,824|93,926,258,176|
 |Later #41 VM|9,663,676,416|85,336,323,584|
 
-Active exact command inventory: `/run/media/kmosoti/data/FabricO11y/results/candidate-build-fresh-8fb6f413179b-01/build-command-plan-amended.json` SHA256 `25a3ba11414731b9ec508c36ab7eb2b849e5b5dfb81ccd9e1b2867e65140acd4`. Original `build-command-plan.json` is archived historical proposal, consumed by no current driver or inspector; its stale vectors do not govern execution.
+Active exact command inventory: `/run/media/kmosoti/data/FabricO11y/results/candidate-build-fresh-8fb6f413179b-01/build-command-plan-amended.json` SHA256 `27b097f883de7bd0965c905c032754d9b7b53c0741ef3b69bbdadb6cc66f6f5a`. Original `build-command-plan.json` is archived historical proposal, consumed by no current driver or inspector; its stale vectors do not govern execution.
 
 |Prepared file (under /run/media/kmosoti/data/FabricO11y/results/candidate-build-fresh-8fb6f413179b-01)|SHA256|
 |---|---|
@@ -41,7 +41,19 @@ Actual completed outer receipts (same META directory):
 |`fresh-8fb6f413179b-01-console-a.json`|`9f02ec0764355ce42bc04dcd83bc2dc732390acbc00f34c343ebc7c5b715bc33`|exit0; stopped|
 |`fresh-8fb6f413179b-01-console-b.json`|`133dd275471098db1ac6e42daffa36bf07a24693c04b66d507240aec23e0d423`|exit0; stopped|
 |`fresh-8fb6f413179b-01-console-diff.json`|`7d4f6e5702305dc4f938174d42c82533cd213bdb45ff55b96133b0b19dcfa523`|exit0; stopped|
-|`fresh-8fb6f413179b-01-console-target-hardlink-controls-01.json`|`2497969454360a5997ae12fdc068760cb7406d11b98261f2b945f0f16ad6d9bf`|exit0; stopped; five observations true|
+|`fresh-8fb6f413179b-01-console-target-hardlink-controls-01.json`|`2497969454360a5997ae12fdc068760cb7406d11b98261f2b945f0f16ad6d9bf`|exit0; stopped|
+|`fresh-8fb6f413179b-01-console-target-marker-controls-02.json`|`87dd63b0ad9a3aa5e7685c6ea4908bd73eef2fb91a01997b3b1040c81475b50f`|exit0; stopped|
+|`fresh-8fb6f413179b-01-console-target-dry-run-01.json`|`87a4c1e29b5b874b7369f0162faa4795ef7405eed33cd1d39a14170d32b12140`|exit0; stopped|
+|`fresh-8fb6f413179b-01-console-target-cleanup-01.json`|`aaedff334119d792c392bd0625abafec79f1ae371620bc852c8810bbaeff9543`|exit0; stopped|
+|`fresh-8fb6f413179b-01-deb-a.json`|`e4531d0c72c3bf295c36c3be91ceab17664e200374b1e0dfb8c6647689b4cb2d`|exit0; stopped|
+|`fresh-8fb6f413179b-01-deb-b.json`|`8d0a0a5213264f965e5b84ddb5899fd9536e625df323503c1167f29b9e17641d`|exit0; stopped|
+|`fresh-8fb6f413179b-01-deb-image-negative-01.json`|`b80ba6b3da7f50340c192deea20d0bc01eac129776661e902837f32fc3cfd9ee`|exit0; stopped|
+|`fresh-8fb6f413179b-01-deb-compare-01.json`|`a8f0fced6843d5c082c38056e8e192415e39c0e689e48190039a5d27f2c00aa9`|exit0; stopped|
+|`fresh-8fb6f413179b-01-rpm-a.json`|`710de7d7d4359988c3604d9f180a52a8b4dd0560dfb791fb099b2181b8859bc7`|exit0; stopped|
+|`fresh-8fb6f413179b-01-rpm-b.json`|`1d00b0d81000cfe21f347a0fedac6249931890d13f22956d02548a6cc9b34da8`|exit0; stopped|
+|`fresh-8fb6f413179b-01-rpm-diff.json`|`ca0633f2b46adc2de7d5058fb868af43bc66cce483933c33c19ad2c6f65d3d7e`|exit0; stopped|
+|`fresh-8fb6f413179b-01-negative-console-binding.json`|`e93f542d0429f786926ba326511b48578492f53e63d2e7e8324b17899e354995`|exit0; stopped|
+|`fresh-8fb6f413179b-01-package-inspect.json`|`03115270f0e7d48dd83ec9f6b421f3d47ae1b45107455c7cd9afc7b321ddace3`|exit0; stopped|
 
 Each complete invocation follows in execution order. Read/answer new #59 requests before every step and after each run. Continue only after expected success and confirmed stop. Any unexpected control outcome, nonzero actual dry-run/execute or partial removal stops the sequence before DEB admission, preserves evidence and posts BLOCKED with observed sizes. A retry after partial removal needs a new inventory and pre-flight review.
 
