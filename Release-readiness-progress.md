@@ -1,5 +1,13 @@
 # Release readiness progress
 
+## Frozen candidate installation failure — 2026-10-12
+
+Epic [#33](https://github.com/kmosoti/FabricO11y/issues/33) supersedes historical #32. Frozen `ca84d9823b5e3f8f39f40647cedffef0acff3aac` was built reproducibly; [#40](https://github.com/kmosoti/FabricO11y/issues/40) is closed with explicit owner authorization. Debian/RPM package hashes are `241679e2d63d75f0ec628376baaff80a1070dc44991c7ca8c430dd9c66542219` / `43ee9a896713e60ae9fd26d92757c16661c61dfcfd60e1bee48465058ce32bad`.
+
+[Installation campaign run 02](Experiment-formal-installation-release-run-02) records failed `rel-deb-life-01` (exit 2): predecessor baseline exit 0, candidate L1 failed, L2/removal and all later cells not run. Candidate companion exits ENOSYS and the supervisor stops. Isolated read-only probes confirm `RestrictSUIDSGID=yes` blocks its mandatory `openat2`; installed controls and candidate bytes are unchanged. Original failure and an initially inconclusive fixture-admission diagnostic remain preserved. Disposable diagnostic scratch/processes are cleaned; the stopped failure fixture is retained in the controlled evidence archive.
+
+[#41](https://github.com/kmosoti/FabricO11y/issues/41) and B8 remain incomplete. Release acceptance is stopped for the owner product-fix/new-candidate decision required by the handoff. No tag, release or package upload has occurred. Older checkpoints below retain their own revisions and outcomes.
+
 ## Integration checkpoint — 2026-10-11
 
 Console #29 and security specification #30 were merged into main `225b165`.

@@ -27,3 +27,7 @@ or new deployment qualification is implied by moving a report to this wiki.
 
 - [Current release readiness progress](Release-readiness-progress): exact candidate checks, active campaigns and remaining work.
 - [Firefox virtual passkey diagnostics](Firefox-virtual-passkey-diagnostics-2026-10-10): retained failures and finite CTAP2.1 discrimination.
+
+## Frozen candidate checkpoint — 2026-10-12
+
+- [Installation campaign run 02](Experiment-formal-installation-release-run-02): failed Debian candidate upgrade, isolated hardening/log-opening conflict, retained reproduction and owner decision pending. Epic #33 supersedes #32; no release acceptance is claimed.
