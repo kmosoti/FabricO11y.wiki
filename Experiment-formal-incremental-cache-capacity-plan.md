@@ -1,0 +1,37 @@
+# Incremental cache capacity prerequisite
+
+Preparation only. Fenn has not run an inventory, validator, control, workload or deletion. Every command below is prospective. The script creates an actual hash-bound inventory at runtime; this note is not that inventory.
+
+Olo's read-only audit reported 4,341 UID1000 single-link `.bin` files / 5,585,382,257 logical bytes under `DATA/cargo/debug/incremental`; `.o` files (16,074 / 1,951,390,304 bytes), `.rmeta` files (53 / 33,316,670 bytes), and 28,693 multi-link/other files are outside this proposed selection. Eligible witnessed capacity has not been measured. The only admitted names are `dep-graph.bin`, `query-cache.bin`, and `work-products.bin`; at most **5,368,709,120 bytes** may be selected.
+
+The proposed cross-family reservation remains **13,958,643,712 bytes**. Therefore 95,000,000,000 − reservation = **81,041,356,288 bytes** maximum precensus, with sufficient real free disk too. Package outputs remain pending when this plan was prepared. After all fresh #40 artifacts, bind the actual minimum goal as `max(1, fresh_strict_namespace_data_bytes - 81041356288 + 1073741824)`, retaining1GiB administrative growth margin. If the fresh census is already at or below80067614464, no cache reclaim is needed. Admission is still a new strict census with the full13GiB reservation; this formula never substitutes a forecast for admission. If the required goal exceeds 5 GiB or witnessed capacity is insufficient, stop before deletion and report the capacity prerequisite unresolved; do not broaden this script's scope.
+
+`reclaim-incremental-cache.py`, SHA-256 `f87e5cf5865bda044cf2f4be3ec12090a492896f07e8316ad92c1a5bf1c6ec25`, reuses the existing console cleanup's canonical-path, exact file identity, stable bounded-read and idle checks, and the existing driver's namespace census command. Its unlink operation directly extends that cleanup's held-file/FD-relative method with an immediate name-versus-held-FD check. Reuse is hash-bound in the actual inventory; changes to the helper, script, census, admission or frozen-source witnesses invalidate it.
+
+Classification witnesses are the Cargo `CACHEDIR.TAG`, actual `.rustc_info.json` Rust 1.99.0 identity, nonworking incremental-session namespace, literal admitted filename, `RSIC` plus compiler-version header, one unambiguous declared workspace target, Cargo fingerprint JSON/target/profile, dep-info naming that target's preserved source, and source/manifest hashes in clean detached frozen checkout A. Ambiguous target basenames and unsupported witnesses are excluded. This classifies derived cache; it does **not** attest that historical cache sessions compiled `8fb6f413179b094288316e25845c137440ba23fa`, and no offline reconstruction has run.
+
+Before the first unlink, every selected member and witness is revalidated against the whole immutable inventory. Selected members must be current-UID regular non-executable files, single-linked and on the cache's filesystem; ancestors must be canonical, owned and unchanged; descendant mounts and active compilers/project units are refused. All hardlinks and every other member remain untouched. Each unlink rechecks witness hashes and exact file dev/inode/mode/UID/GID/nlink/size/mtime/ctime/hash using a held FD and `O_NOFOLLOW`, checks the name again, and unlinks relative to the held parent FD. Only the expected own nlink→0/ctime transition is accepted. No directory is removed.
+
+Inventory, control, dry-run and execute reports are separate exclusive files. Execute requires the actual inventory SHA, the same-input observed noncache-path refusal, successful dry-run report, exact driver argv/log/admission binding and stopped resource receipts. A fsynced progress journal records every own unlink. Interruptions/partial failures retain records and stop; a new inventory/review is required. Fresh strict census is recorded after completion or attempted after partial failure. Capacity admission is recorded separately from successful cleanup and must be repeated after any later output growth.
+
+Exact proposed serial commands from checkout A, unchanged default 16/20 GiB, no swap, 1,800-second deadline; each preparation/cleanup cell reserves 1 GiB for archive overhead. The reservation is storage, not a change to memory limits. Read #59 and inspect each actual report and stop receipt before the next command.
+
+```bash
+RECLAIM_META=/run/media/kmosoti/data/FabricO11y/results/candidate-build-fresh-8fb6f413179b-01
+RECLAIM_DRIVER="$RECLAIM_META/run-step-a.py"
+RECLAIM_SCRIPT="$RECLAIM_META/reclaim-incremental-cache.py"
+RECLAIM_INVENTORY="$RECLAIM_META/incremental-cache-capacity-inventory-01.json"
+python3 -B "$RECLAIM_DRIVER" incremental-cache-syntax-01 1073741824 python3 -B -c 'from pathlib import Path; p=Path("/run/media/kmosoti/data/FabricO11y/results/candidate-build-fresh-8fb6f413179b-01/reclaim-incremental-cache.py"); compile(p.read_text(), str(p), "exec"); print("syntax compilation completed")'
+: "${RECLAIM_MINIMUM_BYTES:?bind the actual positive reclaim goal, at most 5368709120}"
+python3 -B "$RECLAIM_DRIVER" incremental-cache-inventory-01 1073741824 python3 -B "$RECLAIM_SCRIPT" --inventory --minimum-bytes "$RECLAIM_MINIMUM_BYTES"
+RECLAIM_INVENTORY_SHA="$(sha256sum "$RECLAIM_INVENTORY" | cut -d ' ' -f1)"
+python3 -B "$RECLAIM_DRIVER" incremental-cache-control-01 1073741824 python3 -B "$RECLAIM_SCRIPT" --negative-control --expected-inventory-sha256 "$RECLAIM_INVENTORY_SHA"
+python3 -B "$RECLAIM_DRIVER" incremental-cache-dry-01 1073741824 python3 -B "$RECLAIM_SCRIPT" --expected-inventory-sha256 "$RECLAIM_INVENTORY_SHA"
+python3 -B "$RECLAIM_DRIVER" incremental-cache-execute-01 1073741824 python3 -B "$RECLAIM_SCRIPT" --execute --expected-inventory-sha256 "$RECLAIM_INVENTORY_SHA"
+```
+
+The control injects a literal `DATA/cargo/debug/fabric-server` path into an in-memory copy of the actual inventory and calls the shared reclaim admission entry with an intercepted unlink boundary. Require exit0, exact `INCREMENTAL-CACHE-SCOPE`, `unlink_invoked == false`, and unchanged original inventory digest. It never edits the real inventory or target. Dry-run requires exit0/`dry_run`, zero removed paths and stopped outer service. Review the actual selected paths, metadata, witnesses and minimum/maximum before execute. Never infer a successful cleanup from raw exit1; any unexpected refusal/crash stops.
+
+Before actual execute, Olo should review this private script and run contained syntax/no-bytecode and refusal checks. These are not run by Fenn. The single executable-path control does not test every guard or simulate arbitrary concurrent filesystem attackers; correctness assumes serial ownership and no uncoordinated cache writer. Keep all source/bundle/package/executable/library/image/raw failure evidence and the original read-only audit. Future #43 admission still requires the exact package/harness prerequisites and a fresh ≤81,041,356,288-byte strict census, not an old cache cleanup success.
+
+Olo independently read the full410-line helper and classification/deletion path; no actionable static blocker found. This is static review only: no syntax/control/inventory/delete has run. Fenn is the preparer; the literal executable-path control precedes actual dry-run and guarded execute. Existing published cleanup helper SHA256 `7fbdf2db556bc4cd7179983914f4ff52bece9074a4f31442768657ab10c7c383` and strict census SHA256 `399bc25f8c5c4f2bc5c386f286369815db7ee432b02d5be9301f13833eb0a495` are bound by the actual inventory.
