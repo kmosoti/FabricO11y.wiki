@@ -1,5 +1,11 @@
 # Release readiness progress
 
+## Service-opening repair checkpoint — 2026-10-12
+
+Epic #33 supersedes #32. The owner authorized the startup repair after frozen `ca84d982` failed Debian candidate upgrade. Repair head `084d0aa0c2c67601f3996eb4f12cf24ff0e18d2a` preserves every service directive and all-component link refusal through a descriptor walk. All 20 fast gates, 32 focused security tests, documentation checks, 55 checker probes and hook tests exited 0. Its [native report](Experiment-formal-service-log-opening-run-01) retains the original red regression, invalid outside-scratch fixture, failed storage admission, interrupted run and cleanup.
+
+Owner merge with a merge commit and a replacement frozen source are required before rebuilding Debian/RPM packages and repeating affected #40/#41 evidence. Old packages remain private failure artifacts; #41 and later exact-candidate gates remain open.
+
 ## Frozen candidate installation failure — 2026-10-12
 
 Epic [#33](https://github.com/kmosoti/FabricO11y/issues/33) supersedes historical #32. Frozen `ca84d9823b5e3f8f39f40647cedffef0acff3aac` was built reproducibly; [#40](https://github.com/kmosoti/FabricO11y/issues/40) is closed with explicit owner authorization. Debian/RPM package hashes are `241679e2d63d75f0ec628376baaff80a1070dc44991c7ca8c430dd9c66542219` / `43ee9a896713e60ae9fd26d92757c16661c61dfcfd60e1bee48465058ce32bad`.

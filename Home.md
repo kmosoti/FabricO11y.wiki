@@ -31,3 +31,7 @@ or new deployment qualification is implied by moving a report to this wiki.
 ## Frozen candidate checkpoint — 2026-10-12
 
 - [Installation campaign run 02](Experiment-formal-installation-release-run-02): failed Debian candidate upgrade, isolated hardening/log-opening conflict, retained reproduction and owner decision pending. Epic #33 supersedes #32; no release acceptance is claimed.
+
+## Service-opening repair — 2026-10-12
+
+- [Service-compatible log opening run 01](Experiment-formal-service-log-opening-run-01): owner-authorized repair, deterministic before/after syscall regression, 20 passing fast checks and retained failures; new exact-package acceptance remains pending.
