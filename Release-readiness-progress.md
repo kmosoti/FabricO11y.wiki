@@ -1,5 +1,9 @@
 # Release readiness progress
 
+## 2026-10-12 22:01 UTC — new frozen candidate build preflight
+
+Pip's [frozen record on #40](https://github.com/kmosoti/FabricO11y/issues/40#issuecomment-6133313107) binds `8fb6f413179b094288316e25845c137440ba23fa` to three green CI records. The [prospective build plan](Experiment-formal-candidate-artifact-build-plan-01) pins exact serial commands, driver hashes and reservations. Both detached checkouts are prepared, guarded cache reclaim completed, and strict post-reclaim census measured 84,393,391,759 bytes. Fresh candidate builds and acceptance cells have not run; all earlier candidate results remain historical. #33 supersedes #32; no tag or publication has occurred.
+
 ## Current owner decision — 2026-10-12 20:11 UTC
 
 [Owner decision on #33](https://github.com/kmosoti/FabricO11y/issues/33#issuecomment-6131603856) requires reproducible console icons before release. After #57/#58 merge, the new frozen candidate needs two separate console/package builds and fresh #41/#42 gates. [Historical service/query run 03](Experiment-formal-release-service-query-run-03) records six main and four full query cells that exited 0 on superseded `a5dbda7a` packages; none carry into the new candidate ledger. #42 remains open. Work is coordinated through [#59](https://github.com/kmosoti/FabricO11y/issues/59); no tag/publication has occurred. Earlier checkpoints below retain their original candidates and outcomes.
