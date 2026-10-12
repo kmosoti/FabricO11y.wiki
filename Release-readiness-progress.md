@@ -1,5 +1,9 @@
 # Release readiness progress
 
+## Replacement installation checkpoint — 2026-10-12
+
+PR #53 is merged with its six commits preserved. Frozen `a5dbda7a4fd6465c94f6505b3214cbcbc2130c82` has green matching main checks and identical-tree PR extended evidence. Exact replacement packages were built reproducibly and #40 is closed. [Installation run 03](Experiment-formal-installation-release-run-03) passed all four positive cells and detected all six named negative controls, with SELinux Enforcing and no remaining companion after removal. Debian/RPM hashes are `54cddf548c1a307aade8c3ac4332ede2007e2bc9603ab0cba72d8297287d6cee` / `982ad6923e17f64b35700dcfafb2994ed68e32b2c6b368589a8b6a0d550cac79`. #41 finite B8 is complete; #42–#46 remain open. Epic #33 supersedes #32. No tag, release or package upload has occurred.
+
 ## Service-opening repair checkpoint — 2026-10-12
 
 Epic #33 supersedes #32. The owner authorized the startup repair after frozen `ca84d982` failed Debian candidate upgrade. Repair head `084d0aa0c2c67601f3996eb4f12cf24ff0e18d2a` preserves every service directive and all-component link refusal through a descriptor walk. All 20 fast gates, 32 focused security tests, documentation checks, 55 checker probes and hook tests exited 0. Its [native report](Experiment-formal-service-log-opening-run-01) retains the original red regression, invalid outside-scratch fixture, failed storage admission, interrupted run and cleanup.

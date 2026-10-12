@@ -35,3 +35,7 @@ or new deployment qualification is implied by moving a report to this wiki.
 ## Service-opening repair — 2026-10-12
 
 - [Service-compatible log opening run 01](Experiment-formal-service-log-opening-run-01): owner-authorized repair, deterministic before/after syscall regression, 20 passing fast checks and retained failures; new exact-package acceptance remains pending.
+
+## Replacement package acceptance — 2026-10-12
+
+- [Installation run 03](Experiment-formal-installation-release-run-03): exact replacement baseline/lifecycle cells and all six package controls completed; #42 and later acceptance remains open. Previous failure checkpoints retain their original outcomes.
