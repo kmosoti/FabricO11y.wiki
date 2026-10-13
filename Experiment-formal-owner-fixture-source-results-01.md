@@ -2155,3 +2155,409 @@ Main processes terminated with: code=exited, status=0/SUCCESS
   "delegated": false
 }
 ```
+
+## owner-fixture-final-docs-check-02
+
+Actual clean902b1ec, source-only documentation checks. Native fixture construction and walkthrough remain NOT RUN.
+
+```json
+{
+  "label": "owner-fixture-final-docs-check-02",
+  "command": [
+    "env",
+    "PATH=/run/media/kmosoti/data/FabricO11y/tools/bun-1.4.0:/usr/local/bin:/usr/bin:/bin",
+    "BUN_INSTALL_CACHE_DIR=/run/media/kmosoti/data/FabricO11y/tools/docs-bun-cache",
+    "/run/media/kmosoti/data/FabricO11y/tools/bun-1.4.0/bun",
+    "tools/docs/check.mjs"
+  ],
+  "delegated": false,
+  "frozen": null,
+  "scope": "harness controls only; no candidate acceptance evidence",
+  "harness_revision": "902b1ecbc0d4baaa554659b8c4083d7db0e03554",
+  "source_status_before": "",
+  "storage_root": "/run/media/kmosoti/data/FabricO11y",
+  "admission_bytes": 32250971854,
+  "admission_observation": {
+    "data_bytes": 32250971854,
+    "regular_path_bytes": 32250905095,
+    "path_count": 380586,
+    "uid": 0,
+    "gid": 0,
+    "attempt": 1
+  },
+  "reserved_bytes": 1073741824,
+  "observations": [],
+  "started_utc": "2026-10-13T03:39:32.218697+00:00",
+  "state": "completed",
+  "log": "/run/media/kmosoti/data/FabricO11y/results/service-opening-candidate/owner-fixture-final-docs-check-02.log",
+  "launcher_exit": 0,
+  "exit": 0,
+  "source_status_after": "",
+  "finished_utc": "2026-10-13T03:39:34.224307+00:00",
+  "log_sha256": "3656f0eb75ac797a05cdb2623fb02f6657db0852f46d5ab7b2fc5e9d12f46595",
+  "resource_receipts": [
+    {
+      "path": "/run/media/kmosoti/data/FabricO11y/results/service-opening-candidate/resource-containment/fabric-work-efea0d641afb4c6399c8018150f65939.json",
+      "sha256": "0caff569ac2821248db2fae69214f49d897c8b02a10948ebfcaf4140e822bab5",
+      "exit": 0,
+      "stop_confirmed": true,
+      "retained_failure_evidence": null
+    }
+  ]
+}
+```
+
+```text
+Running as unit: fabric-work-efea0d641afb4c6399c8018150f65939.service
+resource group: /user.slice/user-1000.slice/user@1000.service/app.slice/fabric-work-efea0d641afb4c6399c8018150f65939.service; memory.max=21474836480; swap.max=0
+Declared private/unavailable evidence references: 36; not validated links.
+Documentation checks passed.
+          Finished with result: success
+Main processes terminated with: code=exited, status=0/SUCCESS
+               Service runtime: 1.095s
+             CPU time consumed: 1.427s
+                   Memory peak: 159.5M (swap: 0B)
+```
+
+Resource SHA256 `0caff569ac2821248db2fae69214f49d897c8b02a10948ebfcaf4140e822bab5`.
+
+```json
+{
+  "unit": "fabric-work-efea0d641afb4c6399c8018150f65939",
+  "command": [
+    "env",
+    "PATH=/run/media/kmosoti/data/FabricO11y/tools/bun-1.4.0:/usr/local/bin:/usr/bin:/bin",
+    "BUN_INSTALL_CACHE_DIR=/run/media/kmosoti/data/FabricO11y/tools/docs-bun-cache",
+    "/run/media/kmosoti/data/FabricO11y/tools/bun-1.4.0/bun",
+    "tools/docs/check.mjs"
+  ],
+  "exit": 0,
+  "wrapper_exit": 0,
+  "command_receipt": {
+    "unit": "fabric-work-efea0d641afb4c6399c8018150f65939",
+    "command": [
+      "env",
+      "PATH=/run/media/kmosoti/data/FabricO11y/tools/bun-1.4.0:/usr/local/bin:/usr/bin:/bin",
+      "BUN_INSTALL_CACHE_DIR=/run/media/kmosoti/data/FabricO11y/tools/docs-bun-cache",
+      "/run/media/kmosoti/data/FabricO11y/tools/bun-1.4.0/bun",
+      "tools/docs/check.mjs"
+    ],
+    "cgroup": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/fabric-work-efea0d641afb4c6399c8018150f65939.service",
+    "state": "completed",
+    "exit": 0,
+    "resource_observation": "command_return_before_service_stop",
+    "resources": {
+      "memory.peak": "167284736",
+      "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0",
+      "cpu.stat": "usage_usec 1422049\nuser_usec 1267228\nsystem_usec 154820\nnice_usec 0\ncore_sched.force_idle_usec 0\nnr_periods 0\nnr_throttled 0\nthrottled_usec 0\nnr_bursts 0\nburst_usec 0"
+    }
+  },
+  "stop_confirmed": true,
+  "stop_error": null,
+  "started_unix": 1791862772.2485573,
+  "elapsed_s": 1.1093122959136963,
+  "storage_root": "/run/media/kmosoti/data/FabricO11y",
+  "temporary": "/run/media/kmosoti/data/FabricO11y/scratch/work-lvz7acil",
+  "temporary_removed": true,
+  "retained_failure_evidence": null,
+  "memory_high_bytes": 17179869184,
+  "memory_max_bytes": 21474836480,
+  "swap_max_bytes": 0,
+  "runtime_max_seconds": 1800,
+  "delegated": false
+}
+```
+
+## owner-fixture-final-docs-tests-02
+
+Actual clean902b1ec, source-only documentation checks. Native fixture construction and walkthrough remain NOT RUN.
+
+```json
+{
+  "label": "owner-fixture-final-docs-tests-02",
+  "command": [
+    "env",
+    "PATH=/run/media/kmosoti/data/FabricO11y/tools/bun-1.4.0:/usr/local/bin:/usr/bin:/bin",
+    "BUN_INSTALL_CACHE_DIR=/run/media/kmosoti/data/FabricO11y/tools/docs-bun-cache",
+    "/run/media/kmosoti/data/FabricO11y/tools/bun-1.4.0/bun",
+    "tools/docs/check.test.mjs"
+  ],
+  "delegated": false,
+  "frozen": null,
+  "scope": "harness controls only; no candidate acceptance evidence",
+  "harness_revision": "902b1ecbc0d4baaa554659b8c4083d7db0e03554",
+  "source_status_before": "",
+  "storage_root": "/run/media/kmosoti/data/FabricO11y",
+  "admission_bytes": 32250977780,
+  "admission_observation": {
+    "data_bytes": 32250977780,
+    "regular_path_bytes": 32250911021,
+    "path_count": 380590,
+    "uid": 0,
+    "gid": 0,
+    "attempt": 1
+  },
+  "reserved_bytes": 1073741824,
+  "observations": [],
+  "started_utc": "2026-10-13T03:40:13.044288+00:00",
+  "state": "completed",
+  "log": "/run/media/kmosoti/data/FabricO11y/results/service-opening-candidate/owner-fixture-final-docs-tests-02.log",
+  "launcher_exit": 0,
+  "exit": 0,
+  "source_status_after": "",
+  "finished_utc": "2026-10-13T03:40:33.052453+00:00",
+  "log_sha256": "ec7d24a06db39b5e5dd033d53acfd2c77120a630326bf10c5aebcbd65be2d12e",
+  "resource_receipts": [
+    {
+      "path": "/run/media/kmosoti/data/FabricO11y/results/service-opening-candidate/resource-containment/fabric-work-69bd8f2b91b64c61b0e28013a7b17a3c.json",
+      "sha256": "fee0a2631016433f564400d0ee650c633e18ff565500f4b01be3d30de432f2fc",
+      "exit": 0,
+      "stop_confirmed": true,
+      "retained_failure_evidence": null
+    }
+  ]
+}
+```
+
+```text
+Running as unit: fabric-work-69bd8f2b91b64c61b0e28013a7b17a3c.service
+resource group: /user.slice/user-1000.slice/user@1000.service/app.slice/fabric-work-69bd8f2b91b64c61b0e28013a7b17a3c.service; memory.max=21474836480; swap.max=0
+PASS exact private reference is declared unavailable in a fresh checkout: expected exit 0, got exit 0
+PASS private reference source hash drift is rejected: expected nonzero exit with diagnostic, got exit 1
+PASS declared private archive symlink is not traversed or validated: expected exit 0, got exit 0
+PASS private reference wildcard target is rejected: expected nonzero exit with diagnostic, got exit 1
+PASS forged private reference source hash is rejected: expected nonzero exit with diagnostic, got exit 1
+PASS private reference outside experiment data is rejected: expected nonzero exit with diagnostic, got exit 1
+PASS private reference traversal target is rejected: expected nonzero exit with diagnostic, got exit 1
+PASS private reference absolute target is rejected: expected nonzero exit with diagnostic, got exit 1
+PASS private reference bound is enforced: expected nonzero exit with diagnostic, got exit 1
+PASS unregistered missing evidence link is rejected: expected nonzero exit with diagnostic, got exit 1
+PASS unregistered experiment data symlink outside root is rejected: expected nonzero exit with diagnostic, got exit 1
+PASS listed archived target is accepted from a historical record: expected exit 0, got exit 0
+PASS missing target absent from the archived list is rejected: expected nonzero exit with diagnostic, got exit 1
+PASS listed archived target is rejected from a current document: expected nonzero exit with diagnostic, got exit 1
+PASS wildcard archived list entry is rejected: expected nonzero exit with diagnostic, got exit 1
+PASS absolute file URI is rejected: expected nonzero exit with diagnostic, got exit 1
+PASS relative file URI is rejected: expected nonzero exit with diagnostic, got exit 1
+PASS Windows drive link is rejected: expected nonzero exit with diagnostic, got exit 1
+PASS Windows drive link with encoded slash is rejected: expected nonzero exit with diagnostic, got exit 1
+PASS Windows drive link with encoded backslash is rejected: expected nonzero exit with diagnostic, got exit 1
+PASS Windows drive link with encoded colon is rejected: expected nonzero exit with diagnostic, got exit 1
+PASS baseline repository documents: expected exit 0, got exit 0
+PASS external, mailto, and protocol-relative URLs require no network: expected exit 0, got exit 0
+PASS broken relative Markdown link: expected nonzero exit with diagnostic, got exit 1
+PASS missing heading fragment: expected nonzero exit with diagnostic, got exit 1
+PASS inline image destination is checked: expected nonzero exit with diagnostic, got exit 1
+PASS reference-style link destination is checked: expected nonzero exit with diagnostic, got exit 1
+PASS reference-style image destination is checked: expected nonzero exit with diagnostic, got exit 1
+PASS valid inline link in a GFM table cell: expected exit 0, got exit 0
+PASS missing inline link in a GFM table cell: expected nonzero exit with diagnostic, got exit 1
+PASS valid image and reference-style destinations: expected exit 0, got exit 0
+PASS percent-decoded local path, query, and heading fragment: expected exit 0, got exit 0
+PASS second duplicate GitHub heading slug: expected exit 0, got exit 0
+PASS nonexistent third duplicate heading slug: expected nonzero exit with diagnostic, got exit 1
+PASS root-absolute local link is rejected: expected nonzero exit with diagnostic, got exit 1
+PASS inline code and ordinary fenced code do not contain links: expected exit 0, got exit 0
+PASS quadruple example fence hides nested Mermaid and links: expected exit 0, got exit 0
+PASS valid unmarked Mermaid flowchart fence: expected exit 0, got exit 0
+PASS valid standalone Mermaid state diagram: expected exit 0, got exit 0
+PASS malformed standalone Mermaid flowchart: expected nonzero exit with diagnostic, got exit 1
+PASS malformed real Mermaid fence: expected nonzero exit with diagnostic, got exit 1
+PASS malformed Mermaid fence in a blockquote: expected nonzero exit with diagnostic, got exit 1
+PASS canonical Mermaid marker with blank line and normalized endings: expected exit 0, got exit 0
+PASS root README canonical marker and inline-code marker literal: expected exit 0, got exit 0
+PASS canonical Mermaid copy drift: expected nonzero exit with diagnostic, got exit 1
+PASS canonical Mermaid marker points to missing file: expected nonzero exit with diagnostic, got exit 1
+PASS orphan canonical Mermaid marker: expected nonzero exit with diagnostic, got exit 1
+PASS malformed VS Code extensions JSON: expected nonzero exit with diagnostic, got exit 1
+PASS malformed Codex hooks JSON: expected nonzero exit with diagnostic, got exit 1
+PASS malformed optional architecture graph JSON: expected nonzero exit with diagnostic, got exit 1
+PASS duplicate four-digit ADR number: expected nonzero exit with diagnostic, got exit 1
+PASS hidden agent skill Markdown is scanned: expected nonzero exit with diagnostic, got exit 1
+PASS .git, target, and node_modules trees are skipped: expected exit 0, got exit 0
+PASS symlinked directory outside root is not traversed: expected exit 0, got exit 0
+PASS link through symlinked file outside root is rejected: expected nonzero exit with diagnostic, got exit 1
+55/55 acceptance probes passed
+          Finished with result: success
+Main processes terminated with: code=exited, status=0/SUCCESS
+               Service runtime: 19.101s
+             CPU time consumed: 28.018s
+                   Memory peak: 93M (swap: 0B)
+```
+
+Resource SHA256 `fee0a2631016433f564400d0ee650c633e18ff565500f4b01be3d30de432f2fc`.
+
+```json
+{
+  "unit": "fabric-work-69bd8f2b91b64c61b0e28013a7b17a3c",
+  "command": [
+    "env",
+    "PATH=/run/media/kmosoti/data/FabricO11y/tools/bun-1.4.0:/usr/local/bin:/usr/bin:/bin",
+    "BUN_INSTALL_CACHE_DIR=/run/media/kmosoti/data/FabricO11y/tools/docs-bun-cache",
+    "/run/media/kmosoti/data/FabricO11y/tools/bun-1.4.0/bun",
+    "tools/docs/check.test.mjs"
+  ],
+  "exit": 0,
+  "wrapper_exit": 0,
+  "command_receipt": {
+    "unit": "fabric-work-69bd8f2b91b64c61b0e28013a7b17a3c",
+    "command": [
+      "env",
+      "PATH=/run/media/kmosoti/data/FabricO11y/tools/bun-1.4.0:/usr/local/bin:/usr/bin:/bin",
+      "BUN_INSTALL_CACHE_DIR=/run/media/kmosoti/data/FabricO11y/tools/docs-bun-cache",
+      "/run/media/kmosoti/data/FabricO11y/tools/bun-1.4.0/bun",
+      "tools/docs/check.test.mjs"
+    ],
+    "cgroup": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/fabric-work-69bd8f2b91b64c61b0e28013a7b17a3c.service",
+    "state": "completed",
+    "exit": 0,
+    "resource_observation": "command_return_before_service_stop",
+    "resources": {
+      "memory.peak": "97558528",
+      "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0",
+      "cpu.stat": "usage_usec 28012765\nuser_usec 24106782\nsystem_usec 3905982\nnice_usec 0\ncore_sched.force_idle_usec 0\nnr_periods 0\nnr_throttled 0\nthrottled_usec 0\nnr_bursts 0\nburst_usec 0"
+    }
+  },
+  "stop_confirmed": true,
+  "stop_error": null,
+  "started_unix": 1791862813.0750985,
+  "elapsed_s": 19.11591076850891,
+  "storage_root": "/run/media/kmosoti/data/FabricO11y",
+  "temporary": "/run/media/kmosoti/data/FabricO11y/scratch/work-xoguy01o",
+  "temporary_removed": true,
+  "retained_failure_evidence": null,
+  "memory_high_bytes": 17179869184,
+  "memory_max_bytes": 21474836480,
+  "swap_max_bytes": 0,
+  "runtime_max_seconds": 1800,
+  "delegated": false
+}
+```
+
+## owner-fixture-final-docs-hooks-02
+
+Actual clean902b1ec, source-only documentation checks. Native fixture construction and walkthrough remain NOT RUN.
+
+```json
+{
+  "label": "owner-fixture-final-docs-hooks-02",
+  "command": [
+    "env",
+    "PATH=/run/media/kmosoti/data/FabricO11y/tools/bun-1.4.0:/usr/local/bin:/usr/bin:/bin",
+    "BUN_INSTALL_CACHE_DIR=/run/media/kmosoti/data/FabricO11y/tools/docs-bun-cache",
+    "python3",
+    "-B",
+    "tools/docs/test_hooks.py"
+  ],
+  "delegated": false,
+  "frozen": null,
+  "scope": "harness controls only; no candidate acceptance evidence",
+  "harness_revision": "902b1ecbc0d4baaa554659b8c4083d7db0e03554",
+  "source_status_before": "",
+  "storage_root": "/run/media/kmosoti/data/FabricO11y",
+  "admission_bytes": 32250989220,
+  "admission_observation": {
+    "data_bytes": 32250989220,
+    "regular_path_bytes": 32250922461,
+    "path_count": 380594,
+    "uid": 0,
+    "gid": 0,
+    "attempt": 1
+  },
+  "reserved_bytes": 1073741824,
+  "observations": [],
+  "started_utc": "2026-10-13T03:42:20.875354+00:00",
+  "state": "completed",
+  "log": "/run/media/kmosoti/data/FabricO11y/results/service-opening-candidate/owner-fixture-final-docs-hooks-02.log",
+  "launcher_exit": 0,
+  "exit": 0,
+  "source_status_after": "",
+  "finished_utc": "2026-10-13T03:42:22.881790+00:00",
+  "log_sha256": "b29b4ad4bffa0a448ec20774c39066bb46fc99a20500e8a7a1a3a428477a5ed1",
+  "resource_receipts": [
+    {
+      "path": "/run/media/kmosoti/data/FabricO11y/results/service-opening-candidate/resource-containment/fabric-work-ecd004f4348b43f095819333a7d4796f.json",
+      "sha256": "ca655d79486468f2ef64e7c3daf4dd11622dadd53a3b1e27e485a81d8d85f899",
+      "exit": 0,
+      "stop_confirmed": true,
+      "retained_failure_evidence": null
+    }
+  ]
+}
+```
+
+```text
+Running as unit: fabric-work-ecd004f4348b43f095819333a7d4796f.service
+resource group: /user.slice/user-1000.slice/user@1000.service/app.slice/fabric-work-ecd004f4348b43f095819333a7d4796f.service; memory.max=21474836480; swap.max=0
+test_broken_link_requests_one_continuation (__main__.HookContract.test_broken_link_requests_one_continuation) ... ok
+test_context_is_bounded (__main__.HookContract.test_context_is_bounded) ... ok
+test_continuation_guard_reports_remaining_failure (__main__.HookContract.test_continuation_guard_reports_remaining_failure) ... ok
+test_malformed_input_fails_explicitly (__main__.HookContract.test_malformed_input_fails_explicitly) ... ok
+test_missing_dependencies_are_reported (__main__.HookContract.test_missing_dependencies_are_reported) ... ok
+test_missing_runtime_is_not_reported_as_success (__main__.HookContract.test_missing_runtime_is_not_reported_as_success) ... ok
+test_missing_state_is_reported (__main__.HookContract.test_missing_state_is_reported) ... ok
+test_other_event_is_ignored (__main__.HookContract.test_other_event_is_ignored) ... ok
+test_session_start_from_subdirectory (__main__.HookContract.test_session_start_from_subdirectory) ... ok
+test_valid_docs_allow_stop (__main__.HookContract.test_valid_docs_allow_stop) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 1.287s
+
+OK
+          Finished with result: success
+Main processes terminated with: code=exited, status=0/SUCCESS
+               Service runtime: 1.403s
+             CPU time consumed: 1.851s
+                   Memory peak: 95.3M (swap: 0B)
+```
+
+Resource SHA256 `ca655d79486468f2ef64e7c3daf4dd11622dadd53a3b1e27e485a81d8d85f899`.
+
+```json
+{
+  "unit": "fabric-work-ecd004f4348b43f095819333a7d4796f",
+  "command": [
+    "env",
+    "PATH=/run/media/kmosoti/data/FabricO11y/tools/bun-1.4.0:/usr/local/bin:/usr/bin:/bin",
+    "BUN_INSTALL_CACHE_DIR=/run/media/kmosoti/data/FabricO11y/tools/docs-bun-cache",
+    "python3",
+    "-B",
+    "tools/docs/test_hooks.py"
+  ],
+  "exit": 0,
+  "wrapper_exit": 0,
+  "command_receipt": {
+    "unit": "fabric-work-ecd004f4348b43f095819333a7d4796f",
+    "command": [
+      "env",
+      "PATH=/run/media/kmosoti/data/FabricO11y/tools/bun-1.4.0:/usr/local/bin:/usr/bin:/bin",
+      "BUN_INSTALL_CACHE_DIR=/run/media/kmosoti/data/FabricO11y/tools/docs-bun-cache",
+      "python3",
+      "-B",
+      "tools/docs/test_hooks.py"
+    ],
+    "cgroup": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/fabric-work-ecd004f4348b43f095819333a7d4796f.service",
+    "state": "completed",
+    "exit": 0,
+    "resource_observation": "command_return_before_service_stop",
+    "resources": {
+      "memory.peak": "100012032",
+      "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0",
+      "cpu.stat": "usage_usec 1845863\nuser_usec 1597694\nsystem_usec 248168\nnice_usec 0\ncore_sched.force_idle_usec 0\nnr_periods 0\nnr_throttled 0\nthrottled_usec 0\nnr_bursts 0\nburst_usec 0"
+    }
+  },
+  "stop_confirmed": true,
+  "stop_error": null,
+  "started_unix": 1791862940.9057202,
+  "elapsed_s": 1.4175851345062256,
+  "storage_root": "/run/media/kmosoti/data/FabricO11y",
+  "temporary": "/run/media/kmosoti/data/FabricO11y/scratch/work-0ozu43zu",
+  "temporary_removed": true,
+  "retained_failure_evidence": null,
+  "memory_high_bytes": 17179869184,
+  "memory_max_bytes": 21474836480,
+  "swap_max_bytes": 0,
+  "runtime_max_seconds": 1800,
+  "delegated": false
+}
+```
