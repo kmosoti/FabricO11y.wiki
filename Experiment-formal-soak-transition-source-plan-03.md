@@ -1,6 +1,6 @@
 # R3 measured transition correction: source pre-flight 03
 
-Prospective NOT RUN at clean `d87ccbcd26718efb77f4c84deb37aabc6f1a73d0`. The separately committed correction follows trust-only 7ff16db and its [actual two named counterexamples](https://github.com/kmosoti/FabricO11y/wiki/Experiment-formal-soak-transition-registration-red-results-01). Production-only delta +5/-3 changes setup/exposure170/7210 and requires the sixth real stopped S1 exposure_transition maximum with25% headroom against10seconds (maximum8seconds). Total7500 and actual7200 offers/cohorts remain unchanged. Pure receipt validators, no clock read or actual runtime evidence.
+Prospective NOT RUN at clean `005a04008888fa3c6106d0d9591580c825eba953`. The separately committed correction follows trust-only 7ff16db and its [actual two named counterexamples](https://github.com/kmosoti/FabricO11y/wiki/Experiment-formal-soak-transition-registration-red-results-01). Production-only delta +5/-3 changes setup/exposure170/7210 and requires the sixth real stopped S1 exposure_transition maximum with25% headroom against10seconds (maximum8seconds). Total7500 and actual7200 offers/cohorts remain unchanged. Pure receipt validators, no clock read or actual runtime evidence.
 
 Four serial default-capped source cells:20 selected controls, docs checker,55 documentation probes,10 hooks. Preserve all18 previously admitted selected controls and add the two new phase controls. The still-known5460 default method remains excluded and red; no native/R3 claim follows. Mount observations mocked; tiny ordinary-file stopped rename remains exercised, no real mount/native source. Fresh full DATA namespace census/full1GiB reserve percell/admission including reserve<95GB/100GBceiling/default16high20maxGiB/no-swap/1800seconds. Root alone executes, source held, stop at unexpected failure, read59 afterward, successful launcher scratch removed; failures preserved.
 
@@ -17,24 +17,26 @@ python3 -B /run/media/kmosoti/data/FabricO11y/results/candidate-build-fresh-8fb6
 
 ## Pins
 
-- `/run/media/kmosoti/data/FabricO11y/results/candidate-build-fresh-8fb6f413179b-01/run-step-soak-transition-source-03.py` SHA-256 `8c3f5052864642fab780ba5b9fa10bf0532af2fcba822974d1e4f0497b794917`, 7028 bytes.
+- `/run/media/kmosoti/data/FabricO11y/results/candidate-build-fresh-8fb6f413179b-01/run-step-soak-transition-source-03.py` SHA-256 `11e334f4abbc2d81befb3ddc547276943a404e172cd02c9cc11554f618efeae5`, 7028 bytes.
 - `/run/media/kmosoti/data/FabricO11y/scratch/soak-exposure/tools/qualification/soak_exposure.py` SHA-256 `a6c645eec407c60aa29c644729a474a6774466074ffbf01ccd68fda102fcc894`, 10753 bytes.
 - `/run/media/kmosoti/data/FabricO11y/scratch/soak-exposure/tools/qualification/test_soak_exposure.py` SHA-256 `771748ba80bc6baf786643cf0b5ae146a78f2cd0481697755567caa6e0132c04`, 24763 bytes.
 - `/run/media/kmosoti/data/FabricO11y/scratch/soak-exposure/docs/experiments/benchmarks/soak-protocol-r3.md` SHA-256 `db47a801cebf6d983f9d3ed58f671c4545f76200113b1a766547bf3db26b5bdf`, 14993 bytes.
 - `/run/media/kmosoti/data/FabricO11y/scratch/soak-exposure/tools/resource_group.py` SHA-256 `454acd27fdd5a87a35c697d6a89d2fc807c5c2757a98676dba2745efece7667e`, 10723 bytes.
 
+The prior untested, unpublished production commit d87ccbc lacked the handoff section4 commit-body prefix. Only that last commit's message was corrected before execution; its source tree is identical. Executed registration7ff16db and prior tested/published history remain intact. The previous proposed plan remains in wiki history and was never run. Use the new exact source revision below.
+
 ## Complete production correction
 
 ```diff
-commit d87ccbcd26718efb77f4c84deb37aabc6f1a73d0
+commit 005a04008888fa3c6106d0d9591580c825eba953
 Author:     Kennedy Mosoti <47609243+kmosoti@users.noreply.github.com>
 AuthorDate: Tue Oct 13 00:26:50 2026 -0500
 Commit:     Kennedy Mosoti <47609243+kmosoti@users.noreply.github.com>
-CommitDate: Tue Oct 13 00:26:50 2026 -0500
+CommitDate: Tue Oct 13 00:32:23 2026 -0500
 
     Require measured R3 transition headroom within the registered deadline
     
-    Implements the C-081 phase registration after its two literal counterexamples were recorded at 7ff16db. Keep 7200 seconds of offers and 7500 seconds total; require a sixth stopped real S1 sample with 25 percent margin. Runtime, source authority and independent product oracles are unchanged.
+    Trust-boundary update: Implement the C-081 phase registration after its two literal counterexamples were recorded at 7ff16db. Keep 7200 seconds of offers and 7500 seconds total; require a sixth stopped real S1 sample with 25 percent margin. Runtime, source authority and independent product oracles are unchanged.
 
 diff --git a/tools/qualification/soak_exposure.py b/tools/qualification/soak_exposure.py
 index 3565452..54ae46b 100644
