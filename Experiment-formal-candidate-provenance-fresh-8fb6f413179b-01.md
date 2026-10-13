@@ -2521,3 +2521,7 @@ Verbatim 116743-byte JSON; SHA256 `97fb6cee881033db7e4bacb15e43358d330126eaa9731
   "source_manifest_sha256": "534b601f904ce80f50cc545be8b8b40f47f8940975fd4cbf2e2e8c8cb54f2cff"
 }
 ```
+
+## Supplemental canonical RPM build receipt
+
+The canonical RPM A receipt is `/run/media/kmosoti/data/FabricO11y/results/packages/fresh-8fb6f413179b-01-rpm-a/receipt.json`, SHA256 `eadbbd217804efdeae217fe04d4800c9482cc23650942860df4d756e45ac8434`. It binds canonical RPM `a54f55e7bf1b2230e026b49d6b86023778a9648ae49b11c6bcb0d558db34a840` to DEB A receipt `b10a4e4c2d83d8dbed7c1d6e74673fd377a83123fc1bce31fffc97e034beb9af`, package source and the verbatim provenance above. This supplemental receipt anchor leaves that sealed JSON unchanged; added after the actual C-073 native transformation rechecked the inputs.
