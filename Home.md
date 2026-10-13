@@ -51,3 +51,7 @@ or new deployment qualification is implied by moving a report to this wiki.
 - [Service and fixed-query run 03](Experiment-formal-release-service-query-run-03): six main and four full query cells completed on historical `a5dbda7a` packages. Owner requires a new candidate for reproducible console icons; these results do not count in its release ledger and #42 stays open.
 
 - [Fresh candidate artifact build plan](Experiment-formal-candidate-artifact-build-plan-01): prospective commands for frozen `8fb6f41`, independent console builds and dist diff exit 0; remaining guarded cleanup, DEB and canonical-receipt RPM commands are prospective.
+
+## Fresh artifact and harness checkpoint — 2026-10-13
+
+[Current readiness progress](Release-readiness-progress) records completed reproducible8fb6f41 artifacts, bounded harness source evidence and the still-open native acceptance queue. [Custody source results](Experiment-formal-custody-reader-source-results-03), [browser oracle source results](Experiment-formal-browser-session-source-results-01), and [transition source results](Experiment-formal-soak-transition-source-results-03) retain exact commands, failures and cleanup. None is native release qualification; no tag or publication occurred.
