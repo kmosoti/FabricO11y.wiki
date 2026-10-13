@@ -55,3 +55,5 @@ or new deployment qualification is implied by moving a report to this wiki.
 ## Fresh artifact and harness checkpoint — 2026-10-13
 
 [Current readiness progress](Release-readiness-progress) records completed reproducible8fb6f41 artifacts, bounded harness source evidence and the still-open native acceptance queue. [Custody source results](Experiment-formal-custody-reader-source-results-03), [browser oracle source results](Experiment-formal-browser-session-source-results-01), and [transition source results](Experiment-formal-soak-transition-source-results-03) retain exact commands, failures and cleanup. None is native release qualification; no tag or publication occurred.
+
+- [Delegated browser source counterexamples](Experiment-formal-browser-delegated-registration-source-results-01): thirteen registered methods, real finite child cleanup, mocked cgroups and preserved failures; production and native acceptance remain pending.
