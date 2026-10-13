@@ -6,7 +6,7 @@ The command `env PYTHONPATH=tools/ui python3 -B -m unittest -v test_role_matrix.
 
 The outer service `fabric-work-a6a34f8228914301975a1a00bd919167` confirmed stop and removed its own temporary directory. Peak memory was **49,717,248 bytes**; all memory OOM/event counts were zero and swap was disabled. Fresh full-DATA census was **32,300,311,994 bytes**, with a **1,073,741,824-byte** reservation. All production `live_browser_check.py` and `session_clock*` byte pins matched the previously admitted baseline and are archived below.
 
-Seven independent guardian receipts contain fourteen process records: every recorded stop was confirmed, samplers stopped, subreapers restored, groups checked empty and cleanup error lists were empty. Read-only post-run inspection found every recorded PID absent, no running project service and no VM of any visible UID. It observed **21,802,909,696 bytes of available RAM** and **454,280,859,648 bytes of available disk**. All seven original failure directories and cleanup JSONs remain preserved. Already-deleted finalizer work is recorded as absent and has not been reconstructed. The outer retained-failure directory exists with no files, exactly as observed.
+Seven independent guardian receipts contain fourteen process records: every recorded stop was confirmed, samplers stopped, subreapers restored, groups checked empty and cleanup error lists were empty. Read-only post-run inspection found every recorded PID absent, no running project service and no VM of any visible UID. It observed **21,802,909,696 bytes of available RAM** and **454,280,859,648 bytes of available disk**. All seven original failure directories and cleanup JSONs remain preserved. Already-deleted finalizer work is recorded as absent and has not been reconstructed. The outer retained-failure directory contains its original `.resource-command.json`, archived below.
 
 Production remains held pending a separately registered descendant/adoption reaping strategy, literal controls and native evidence. `populated=0` alone is not zombie reaping evidence. All candidate acceptance remains open.
 
@@ -2606,4 +2606,16 @@ SHA-256 `03b0c79d17ffbea11033af8d5ff95cd6455aa45340c7036ee58d808d1592b27e`, 6168
   "recorded_monotonic_ns": 694897470180072
 }
 
+```
+
+## Reporting correction
+
+Revision `efdfa6a` incorrectly described the outer retained-evidence directory as empty. The original independent inspection already recorded `.resource-command.json`; this correction preserves that raw command receipt and changes no run result.
+
+## evidence/fabric-work-a6a34f8228914301975a1a00bd919167/.resource-command.json
+
+SHA-256 `5290713039cdbf898c7c4d02beb106739bbb9147faaee1b5e7d1deade2794095`, 795 bytes.
+
+```json
+{"unit": "fabric-work-a6a34f8228914301975a1a00bd919167", "command": ["env", "PYTHONPATH=tools/ui", "python3", "-B", "-m", "unittest", "-v", "test_role_matrix.BrowserFixtureCleanupTests", "test_role_matrix.DelegatedBrowserOwnershipTests"], "cgroup": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/fabric-work-a6a34f8228914301975a1a00bd919167.service", "state": "completed", "exit": 1, "resource_observation": "command_return_before_service_stop", "resources": {"memory.peak": "49717248", "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0", "cpu.stat": "usage_usec 434776\nuser_usec 377519\nsystem_usec 57257\nnice_usec 0\ncore_sched.force_idle_usec 0\nnr_periods 0\nnr_throttled 0\nthrottled_usec 0\nnr_bursts 0\nburst_usec 0"}}
 ```
