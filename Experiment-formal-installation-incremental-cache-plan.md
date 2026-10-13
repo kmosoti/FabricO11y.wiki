@@ -9,13 +9,15 @@ Archived before editing:
 - incremental-cache-rebuild-controls-before-installation-first-595e93fc.py: SHA256 595e93fc9466038b2f9d6303a278a37b78d6683a3d071d2b9152d9fe73db4b5b.
 - Actual prior global metadata cargo-rustc-info-before-installation-first-01.json: SHA256 00e1cf91094d33a858bbd88766480576212398c4092ecb4db9a5034585fa6fcf. Observed Rust1.101 nightly; retain unchanged as history.
 
+The exact unexecuted X069 helper/control/plan are preserved as `reclaim-incremental-cache-before-per-file-compiler-4b278c61.py`, `incremental-cache-rebuild-controls-before-per-file-compiler-a7e9f1c5.py` and `incremental-cache-capacity-plan-before-per-file-compiler-644a7333.md`. Their previous hashes remain history; the following proposal supersedes their compiler prerequisite only.
+
 ## Purpose and prerequisites
 
 Purpose: **#41 installation first**, unchanged **9,663,676,416-byte reservation**, strict DATA census maximum **85,336,323,584 bytes**, unchanged **1,073,741,824-byte output margin**, unchanged **5,368,709,120-byte removal cap**, and sufficient real free disk. Census plus reservation stays at most95,000,000,000 bytes. Actual goal: max(0, actual_data_bytes - 85,336,323,584 + 1,073,741,824). Skip threshold: **84,262,581,760 bytes**. No manually supplied minimum or projected cleanup substitutes for actual in-script census.
 
 **#43 is separate and unadmitted.** Its unchanged13,958,643,712-byte reservation and81,041,356,288-byte census maximum require a fresh decision/census after #41 output growth. This plan makes no cross-family admission claim.
 
-Root's legitimate full pinnedRust1.99 fast verification of new #64 head101d9df using normal shared DATA target is **pending in this plan**. Bind actual full source SHA, commands, receipts, exit and stopped descendant tree before considering inventory. Do not restamp metadata. The helper retains the existing exact global .rustc_info.json Rust1.99 identity gate; actual source/compiler evidence must satisfy it. No mixed-version fallback or historical-head pass reuse.
+[C-042](https://github.com/kmosoti/FabricO11y/issues/59#issuecomment-6135266029) corrects the compiler prerequisite: **no full shared-target compile is required or admitted for cache cleanup**. Exact per-member RSIC Rust1.99 writer framing determines compiler eligibility. The global .rustc_info.json is archived/read and hash-bound only as last-invocation history; its version is not a per-session compiler or revision claim. The before-run nightly snapshot and the actual interrupted1.99 run remain separate historical observations. No restamp, fallback compile or historical-head pass reuse. #64 exact-head hosted CI is independent of this cleanup. The interrupted run's new executable recovery is a separate pending scope; post-recovery actual census is posted before this inventory.
 
 Require actual successful stopped #40 cell18 fresh-8fb6f413179b-01-package-inspect, clean frozen A at8fb6f413179b094288316e25845c137440ba23fa, exact candidate-admission record, no active compiler/server/VM/other project unit and unchanged storage/cgroup/source guards. Pending cleanup does not count until a new census observes it.
 
@@ -31,20 +33,20 @@ Hold existing read-only O_NOFOLLOW nonblocking exclusive flock on native session
 
 Mandatory contained controls retain [C-aud-6](https://github.com/kmosoti/FabricO11y/issues/59#issuecomment-6134491596)'s V0 hash5f714433ee20cbe09fa949a31a7441a21208774db144bf531fd973ff91797909, E1, edition2024/default dev/CARGO_INCREMENTAL=1. Baseline145/3/9/V0; whole-session and interrupted-after-graph positives rebuild0 to155/3/9/V1 and changed binary hash. Query-only negative requires101, failed-to-load-disk-cached-value-for-green-node diagnostic and stale binary, with raw/failing fixture preserved. T/E2/repeated cases and real shared-cache reconstruction are not claimed. Control roots are fresh owned scratch targets; real CACHE stays DATA/cargo/debug/incremental. A synthetic target cannot be/contain shared CACHE.
 
-Both compiler modes add independent literal wrong-format, wrong-length, embedded-version and wrong-version-with-correct-substring refusals under raw unlink/rmdir raising stubs. Each real synthetic build archives actual Cargo fingerprint JSON/rustc value before scratch cleanup; no invented number. Execute binds these archive hashes through same-helper/control/outer-stop reports. This is a review witness; the existing target fingerprint integer gate remains unchanged, with no mixed-metadata fallback.
+Both compiler modes add independent literal wrong-format, wrong-length, embedded-version, wrong-version-with-correct-substring and correctly framed nightly-writer refusals under raw unlink/rmdir raising stubs. Each real synthetic build archives actual Cargo fingerprint JSON/rustc value before scratch cleanup; no invented number. Execute binds these archive hashes through same-helper/control/outer-stop reports. This is a review witness; the existing target fingerprint integer/source/ambiguity gates remain unchanged. Compiler eligibility uses each file's exact Rust1.99 header; global metadata does not exclude or admit sessions.
 
 ## Prospective cells and review boundaries
 
-Helper SHA256 **4b278c616b666c4448932f4552047f9dff8ebd0da8e25d682c1819dbb02ce9e3**; control SHA256 **a7e9f1c5e4aacead4f3612a634f3ff70b872eccd3ebda49eca78f4747d2e70b3**. Review exact bytes first. Every cell uses serial A driver,1GiB archive reservation/default16/20GiB memory/no swap/1800s outer. Read #59 before each cell and after every run; verify raw exit/stop receipts. No command below was run by Fenn.
+Helper SHA256 **9e0b63758e2fe9df2c57a9f6b0a6fadf0a2d2af40c69d3b3735c1bf7aef34b58**; control SHA256 **e875e0a07a35b35416adbeb4c278095802c040968d939312b6a62b3b22e03c51**. Review exact bytes first. Every cell uses serial A driver,1GiB archive reservation/default16/20GiB memory/no swap/1800s outer. Read #59 before each cell and after every run; verify raw exit/stop receipts. No command below was run by Fenn.
 
 ~~~bash
 bash -euo pipefail <<'EOF'
 RECLAIM_META=/run/media/kmosoti/data/FabricO11y/results/candidate-build-fresh-8fb6f413179b-01
 RECLAIM_SCRIPT="$RECLAIM_META/reclaim-incremental-cache.py"
 RECLAIM_CONTROL="$RECLAIM_META/incremental-cache-rebuild-controls.py"
-test "$(sha256sum "$RECLAIM_SCRIPT" | cut -d ' ' -f1)" = 4b278c616b666c4448932f4552047f9dff8ebd0da8e25d682c1819dbb02ce9e3
-test "$(sha256sum "$RECLAIM_CONTROL" | cut -d ' ' -f1)" = a7e9f1c5e4aacead4f3612a634f3ff70b872eccd3ebda49eca78f4747d2e70b3
-python3 -B "$RECLAIM_META/run-step-a.py" installation-incremental-cache-syntax-01 1073741824 python3 -B -c 'from pathlib import Path; import hashlib; m=Path("/run/media/kmosoti/data/FabricO11y/results/candidate-build-fresh-8fb6f413179b-01"); pairs=[("reclaim-incremental-cache.py","4b278c616b666c4448932f4552047f9dff8ebd0da8e25d682c1819dbb02ce9e3"),("incremental-cache-rebuild-controls.py","a7e9f1c5e4aacead4f3612a634f3ff70b872eccd3ebda49eca78f4747d2e70b3")]; [(None if hashlib.sha256((m/n).read_bytes()).hexdigest()==s else (_ for _ in ()).throw(ValueError("script hash differs")),compile((m/n).read_bytes(),str(m/n),"exec")) for n,s in pairs]; print("syntax/hash checks completed")'
+test "$(sha256sum "$RECLAIM_SCRIPT" | cut -d ' ' -f1)" = 9e0b63758e2fe9df2c57a9f6b0a6fadf0a2d2af40c69d3b3735c1bf7aef34b58
+test "$(sha256sum "$RECLAIM_CONTROL" | cut -d ' ' -f1)" = e875e0a07a35b35416adbeb4c278095802c040968d939312b6a62b3b22e03c51
+python3 -B "$RECLAIM_META/run-step-a.py" installation-incremental-cache-syntax-01 1073741824 python3 -B -c 'from pathlib import Path; import hashlib; m=Path("/run/media/kmosoti/data/FabricO11y/results/candidate-build-fresh-8fb6f413179b-01"); pairs=[("reclaim-incremental-cache.py","9e0b63758e2fe9df2c57a9f6b0a6fadf0a2d2af40c69d3b3735c1bf7aef34b58"),("incremental-cache-rebuild-controls.py","e875e0a07a35b35416adbeb4c278095802c040968d939312b6a62b3b22e03c51")]; [(None if hashlib.sha256((m/n).read_bytes()).hexdigest()==s else (_ for _ in ()).throw(ValueError("script hash differs")),compile((m/n).read_bytes(),str(m/n),"exec")) for n,s in pairs]; print("syntax/hash checks completed")'
 EOF
 ~~~
 
@@ -53,23 +55,23 @@ Read board and actual syntax/stop receipts before each separate next block:
 ~~~bash
 bash -euo pipefail <<'EOF'
 RECLAIM_META=/run/media/kmosoti/data/FabricO11y/results/candidate-build-fresh-8fb6f413179b-01
-python3 -B "$RECLAIM_META/run-step-a.py" installation-incremental-cache-rebuild-positive-01 1073741824 python3 -B "$RECLAIM_META/incremental-cache-rebuild-controls.py" --expected-script-sha256 4b278c616b666c4448932f4552047f9dff8ebd0da8e25d682c1819dbb02ce9e3
+python3 -B "$RECLAIM_META/run-step-a.py" installation-incremental-cache-rebuild-positive-01 1073741824 python3 -B "$RECLAIM_META/incremental-cache-rebuild-controls.py" --expected-script-sha256 9e0b63758e2fe9df2c57a9f6b0a6fadf0a2d2af40c69d3b3735c1bf7aef34b58
 EOF
 ~~~
 
 ~~~bash
 bash -euo pipefail <<'EOF'
 RECLAIM_META=/run/media/kmosoti/data/FabricO11y/results/candidate-build-fresh-8fb6f413179b-01
-python3 -B "$RECLAIM_META/run-step-a.py" installation-incremental-cache-rebuild-negative-01 1073741824 python3 -B "$RECLAIM_META/incremental-cache-rebuild-controls.py" --expected-script-sha256 4b278c616b666c4448932f4552047f9dff8ebd0da8e25d682c1819dbb02ce9e3 --negative-only
+python3 -B "$RECLAIM_META/run-step-a.py" installation-incremental-cache-rebuild-negative-01 1073741824 python3 -B "$RECLAIM_META/incremental-cache-rebuild-controls.py" --expected-script-sha256 9e0b63758e2fe9df2c57a9f6b0a6fadf0a2d2af40c69d3b3735c1bf7aef34b58 --negative-only
 EOF
 ~~~
 
-After mandatory controls and actual new-head pinned verification/idle prerequisites:
+After mandatory controls, separate recovery's actual posted census and the cell18/clean-source/idle prerequisites:
 
 ~~~bash
 bash -euo pipefail <<'EOF'
 RECLAIM_META=/run/media/kmosoti/data/FabricO11y/results/candidate-build-fresh-8fb6f413179b-01
-test "$(sha256sum "$RECLAIM_META/reclaim-incremental-cache.py" | cut -d ' ' -f1)" = 4b278c616b666c4448932f4552047f9dff8ebd0da8e25d682c1819dbb02ce9e3
+test "$(sha256sum "$RECLAIM_META/reclaim-incremental-cache.py" | cut -d ' ' -f1)" = 9e0b63758e2fe9df2c57a9f6b0a6fadf0a2d2af40c69d3b3735c1bf7aef34b58
 python3 -B "$RECLAIM_META/run-step-a.py" installation-incremental-cache-inventory-01 1073741824 python3 -B "$RECLAIM_META/reclaim-incremental-cache.py" --inventory
 EOF
 ~~~
@@ -103,7 +105,7 @@ bash -euo pipefail <<'EOF'
 RECLAIM_META=/run/media/kmosoti/data/FabricO11y/results/candidate-build-fresh-8fb6f413179b-01
 RECLAIM_INVENTORY_SHA=REPLACE_WITH_REVIEWED_LITERAL_INVENTORY_SHA256
 [[ "$RECLAIM_INVENTORY_SHA" =~ ^[0-9a-f]{64}$ ]]
-test "$(sha256sum "$RECLAIM_META/reclaim-incremental-cache.py" | cut -d ' ' -f1)" = 4b278c616b666c4448932f4552047f9dff8ebd0da8e25d682c1819dbb02ce9e3
+test "$(sha256sum "$RECLAIM_META/reclaim-incremental-cache.py" | cut -d ' ' -f1)" = 9e0b63758e2fe9df2c57a9f6b0a6fadf0a2d2af40c69d3b3735c1bf7aef34b58
 test "$(sha256sum "$RECLAIM_META/installation-incremental-cache-capacity-inventory-01.json" | cut -d ' ' -f1)" = "$RECLAIM_INVENTORY_SHA"
 python3 -B "$RECLAIM_META/run-step-a.py" installation-incremental-cache-execute-01 1073741824 python3 -B "$RECLAIM_META/reclaim-incremental-cache.py" --execute --expected-inventory-sha256 "$RECLAIM_INVENTORY_SHA"
 EOF
