@@ -1602,3 +1602,556 @@ Resource receipt SHA256 `093fe85f1fef2569504527d5c52c4ac6473234c2dd09c3591a9aa10
 
 
 The subsequent production correction at `2f420b5204bc46e88460dfb44b7bdae1c13df477` is source-only, awaiting fresh final-head controls and delta review. It is not a green result.
+
+## Migrated current-state attribution
+
+The following historical result paragraph was removed from the owned CURRENT.md addition and preserved here. It names old sources and pending state; later results below do not retroactively change it.
+
+- **Owner walkthrough tooling.** The [prospective protocol](experiments/formal/owner-walkthrough-protocol.md) uses exact candidate bytes with strictly older native fixture metadata. The original 22 failures on `f98a3bf` included four incorrect positive-mock setup refusals; those four did not reproduce archive escape. With only that mock corrected, `4e58b94` reproduced four escaped archive exceptions (exit 1, confirmed stop). Corrected focused controls (four methods) and broad packaging/payload controls (17 tests) on `ea7ba174` exited 0 with confirmed stop; the [constructor record](https://github.com/kmosoti/FabricO11y/wiki/Experiment-formal-owner-fixture-constructor-plan) retains the distinct receipts and raw log hashes. Descendant cleanup and parent-signal controls, native transformation and the fresh owner walkthrough remain pending. No deployment qualification follows from these unit controls.
+
+## owner-fixture-final-process-controls-01
+
+Actual at cleanb16aa5f; source-control evidence only. Native construction and walkthrough remain not run.
+
+```json
+{
+  "label": "owner-fixture-final-process-controls-01",
+  "command": [
+    "env",
+    "PYTHONPATH=/run/media/kmosoti/data/FabricO11y/scratch/owner-walkthrough-harness/tools/packaging",
+    "python3",
+    "-B",
+    "-m",
+    "unittest",
+    "-v",
+    "test_packaging.PackageTests.test_build_stops_real_descendant_on_success_and_timeout",
+    "test_packaging.PackageTests.test_build_final_drain_interruption_preserves_raw_diagnostics",
+    "test_packaging.PackageTests.test_constructor_parent_term_preserves_interrupted_receipt_and_stage",
+    "test_packaging.PackageTests.test_constructor_closeout_term_preserves_receipt_and_stage",
+    "test_payload.PayloadTests.test_extraction_stops_real_descendant_on_success_and_timeout"
+  ],
+  "delegated": false,
+  "frozen": null,
+  "scope": "harness controls only; no candidate acceptance evidence",
+  "harness_revision": "b16aa5f390b9c873e5feac97ef85ea08bd2b79f1",
+  "source_status_before": "",
+  "storage_root": "/run/media/kmosoti/data/FabricO11y",
+  "admission_bytes": 32237578735,
+  "admission_observation": {
+    "data_bytes": 32237578735,
+    "regular_path_bytes": 32237511976,
+    "path_count": 378518,
+    "uid": 0,
+    "gid": 0,
+    "attempt": 1
+  },
+  "reserved_bytes": 1073741824,
+  "observations": [
+    {
+      "unix": 1791862345.4706366,
+      "data_bytes": 32237588355,
+      "regular_path_bytes": 32237521596,
+      "path_count": 378527,
+      "uid": 0,
+      "gid": 0,
+      "attempt": 1
+    }
+  ],
+  "started_utc": "2026-10-13T03:31:53.587979+00:00",
+  "state": "completed",
+  "log": "/run/media/kmosoti/data/FabricO11y/results/service-opening-candidate/owner-fixture-final-process-controls-01.log",
+  "launcher_exit": 0,
+  "exit": 0,
+  "source_status_after": "",
+  "finished_utc": "2026-10-13T03:32:28.477884+00:00",
+  "log_sha256": "1efb27d556a5d2f2b1f1bb003426a022d5d4c0bf9cff800319c773b4e657ecfc",
+  "resource_receipts": [
+    {
+      "path": "/run/media/kmosoti/data/FabricO11y/results/service-opening-candidate/resource-containment/fabric-work-0e1a873878254635b22614601962cf73.json",
+      "sha256": "cedf8bd38c5b9088f3077d9c3190a1473837907bc93560e1092ce85d7ba88413",
+      "exit": 0,
+      "stop_confirmed": true,
+      "retained_failure_evidence": null
+    }
+  ]
+}
+```
+
+```text
+Running as unit: fabric-work-0e1a873878254635b22614601962cf73.service
+resource group: /user.slice/user-1000.slice/user@1000.service/app.slice/fabric-work-0e1a873878254635b22614601962cf73.service; memory.max=21474836480; swap.max=0
+test_build_stops_real_descendant_on_success_and_timeout (test_packaging.PackageTests.test_build_stops_real_descendant_on_success_and_timeout) ... resource group: /user.slice/user-1000.slice/user@1000.service/app.slice/fabric-work-0e1a873878254635b22614601962cf73.service; memory.max=21474836480; swap.max=0
+resource group: /user.slice/user-1000.slice/user@1000.service/app.slice/fabric-work-0e1a873878254635b22614601962cf73.service; memory.max=21474836480; swap.max=0
+ok
+test_build_final_drain_interruption_preserves_raw_diagnostics (test_packaging.PackageTests.test_build_final_drain_interruption_preserves_raw_diagnostics) ... resource group: /user.slice/user-1000.slice/user@1000.service/app.slice/fabric-work-0e1a873878254635b22614601962cf73.service; memory.max=21474836480; swap.max=0
+ok
+test_constructor_parent_term_preserves_interrupted_receipt_and_stage (test_packaging.PackageTests.test_constructor_parent_term_preserves_interrupted_receipt_and_stage) ... resource group: /user.slice/user-1000.slice/user@1000.service/app.slice/fabric-work-0e1a873878254635b22614601962cf73.service; memory.max=21474836480; swap.max=0
+ok
+test_constructor_closeout_term_preserves_receipt_and_stage (test_packaging.PackageTests.test_constructor_closeout_term_preserves_receipt_and_stage) ... ok
+test_extraction_stops_real_descendant_on_success_and_timeout (test_payload.PayloadTests.test_extraction_stops_real_descendant_on_success_and_timeout) ... resource group: /user.slice/user-1000.slice/user@1000.service/app.slice/fabric-work-0e1a873878254635b22614601962cf73.service; memory.max=21474836480; swap.max=0
+resource group: /user.slice/user-1000.slice/user@1000.service/app.slice/fabric-work-0e1a873878254635b22614601962cf73.service; memory.max=21474836480; swap.max=0
+ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 33.775s
+
+OK
+          Finished with result: success
+Main processes terminated with: code=exited, status=0/SUCCESS
+               Service runtime: 33.939s
+             CPU time consumed: 632ms
+                   Memory peak: 46.9M (swap: 0B)
+```
+
+```json
+{
+  "unit": "fabric-work-0e1a873878254635b22614601962cf73",
+  "command": [
+    "env",
+    "PYTHONPATH=/run/media/kmosoti/data/FabricO11y/scratch/owner-walkthrough-harness/tools/packaging",
+    "python3",
+    "-B",
+    "-m",
+    "unittest",
+    "-v",
+    "test_packaging.PackageTests.test_build_stops_real_descendant_on_success_and_timeout",
+    "test_packaging.PackageTests.test_build_final_drain_interruption_preserves_raw_diagnostics",
+    "test_packaging.PackageTests.test_constructor_parent_term_preserves_interrupted_receipt_and_stage",
+    "test_packaging.PackageTests.test_constructor_closeout_term_preserves_receipt_and_stage",
+    "test_payload.PayloadTests.test_extraction_stops_real_descendant_on_success_and_timeout"
+  ],
+  "exit": 0,
+  "wrapper_exit": 0,
+  "command_receipt": {
+    "unit": "fabric-work-0e1a873878254635b22614601962cf73",
+    "command": [
+      "env",
+      "PYTHONPATH=/run/media/kmosoti/data/FabricO11y/scratch/owner-walkthrough-harness/tools/packaging",
+      "python3",
+      "-B",
+      "-m",
+      "unittest",
+      "-v",
+      "test_packaging.PackageTests.test_build_stops_real_descendant_on_success_and_timeout",
+      "test_packaging.PackageTests.test_build_final_drain_interruption_preserves_raw_diagnostics",
+      "test_packaging.PackageTests.test_constructor_parent_term_preserves_interrupted_receipt_and_stage",
+      "test_packaging.PackageTests.test_constructor_closeout_term_preserves_receipt_and_stage",
+      "test_payload.PayloadTests.test_extraction_stops_real_descendant_on_success_and_timeout"
+    ],
+    "cgroup": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/fabric-work-0e1a873878254635b22614601962cf73.service",
+    "state": "completed",
+    "exit": 0,
+    "resource_observation": "command_return_before_service_stop",
+    "resources": {
+      "memory.peak": "49270784",
+      "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0",
+      "cpu.stat": "usage_usec 626952\nuser_usec 497883\nsystem_usec 129068\nnice_usec 0\ncore_sched.force_idle_usec 0\nnr_periods 0\nnr_throttled 0\nthrottled_usec 0\nnr_bursts 0\nburst_usec 0"
+    }
+  },
+  "stop_confirmed": true,
+  "stop_error": null,
+  "started_unix": 1791862313.617332,
+  "elapsed_s": 33.9539749622345,
+  "storage_root": "/run/media/kmosoti/data/FabricO11y",
+  "temporary": "/run/media/kmosoti/data/FabricO11y/scratch/work-58cqvdwr",
+  "temporary_removed": true,
+  "retained_failure_evidence": null,
+  "memory_high_bytes": 17179869184,
+  "memory_max_bytes": 21474836480,
+  "swap_max_bytes": 0,
+  "runtime_max_seconds": 1800,
+  "delegated": false
+}
+```
+
+## owner-fixture-final-packaging-payload-01
+
+Actual at cleanb16aa5f; source-control evidence only. Native construction and walkthrough remain not run.
+
+```json
+{
+  "label": "owner-fixture-final-packaging-payload-01",
+  "command": [
+    "env",
+    "PYTHONPATH=/run/media/kmosoti/data/FabricO11y/scratch/owner-walkthrough-harness/tools/packaging",
+    "python3",
+    "-B",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "tools/packaging",
+    "-p",
+    "test_*.py",
+    "-v"
+  ],
+  "delegated": false,
+  "frozen": null,
+  "scope": "harness controls only; no candidate acceptance evidence",
+  "harness_revision": "b16aa5f390b9c873e5feac97ef85ea08bd2b79f1",
+  "source_status_before": "",
+  "storage_root": "/run/media/kmosoti/data/FabricO11y",
+  "admission_bytes": 32250704771,
+  "admission_observation": {
+    "data_bytes": 32250704771,
+    "regular_path_bytes": 32250638012,
+    "path_count": 380557,
+    "uid": 0,
+    "gid": 0,
+    "attempt": 1
+  },
+  "reserved_bytes": 1073741824,
+  "observations": [
+    {
+      "unix": 1791862468.3426273,
+      "data_bytes": 32250715557,
+      "regular_path_bytes": 32250648798,
+      "path_count": 380566,
+      "uid": 0,
+      "gid": 0,
+      "attempt": 1
+    }
+  ],
+  "started_utc": "2026-10-13T03:33:56.460685+00:00",
+  "state": "completed",
+  "log": "/run/media/kmosoti/data/FabricO11y/results/service-opening-candidate/owner-fixture-final-packaging-payload-01.log",
+  "launcher_exit": 0,
+  "exit": 0,
+  "source_status_after": "",
+  "finished_utc": "2026-10-13T03:34:31.348777+00:00",
+  "log_sha256": "715086378896c8e4981fd79a00899f55b4b2754ebec819baadbad1e35b133554",
+  "resource_receipts": [
+    {
+      "path": "/run/media/kmosoti/data/FabricO11y/results/service-opening-candidate/resource-containment/fabric-work-eb6e2dee1d6b45b88eafddb1bea32996.json",
+      "sha256": "fe86c3ee127caea0eb6d0b16c6aaefb7a68490bd4b1564d08d8c2526efa62935",
+      "exit": 0,
+      "stop_confirmed": true,
+      "retained_failure_evidence": null
+    }
+  ]
+}
+```
+
+```text
+Running as unit: fabric-work-eb6e2dee1d6b45b88eafddb1bea32996.service
+resource group: /user.slice/user-1000.slice/user@1000.service/app.slice/fabric-work-eb6e2dee1d6b45b88eafddb1bea32996.service; memory.max=21474836480; swap.max=0
+test_build_final_drain_interruption_preserves_raw_diagnostics (test_packaging.PackageTests.test_build_final_drain_interruption_preserves_raw_diagnostics) ... resource group: /user.slice/user-1000.slice/user@1000.service/app.slice/fabric-work-eb6e2dee1d6b45b88eafddb1bea32996.service; memory.max=21474836480; swap.max=0
+ok
+test_build_stops_real_descendant_on_success_and_timeout (test_packaging.PackageTests.test_build_stops_real_descendant_on_success_and_timeout) ... resource group: /user.slice/user-1000.slice/user@1000.service/app.slice/fabric-work-eb6e2dee1d6b45b88eafddb1bea32996.service; memory.max=21474836480; swap.max=0
+resource group: /user.slice/user-1000.slice/user@1000.service/app.slice/fabric-work-eb6e2dee1d6b45b88eafddb1bea32996.service; memory.max=21474836480; swap.max=0
+ok
+test_candidate_rejects_wrong_version_and_substituted_package (test_packaging.PackageTests.test_candidate_rejects_wrong_version_and_substituted_package) ... ok
+test_complete_assets_preserve_identity (test_packaging.PackageTests.test_complete_assets_preserve_identity) ... ok
+test_console_icons_carry_no_build_timestamp (test_packaging.PackageTests.test_console_icons_carry_no_build_timestamp) ... ok
+test_constructor_closeout_term_preserves_receipt_and_stage (test_packaging.PackageTests.test_constructor_closeout_term_preserves_receipt_and_stage) ... ok
+test_constructor_parent_term_preserves_interrupted_receipt_and_stage (test_packaging.PackageTests.test_constructor_parent_term_preserves_interrupted_receipt_and_stage) ... resource group: /user.slice/user-1000.slice/user@1000.service/app.slice/fabric-work-eb6e2dee1d6b45b88eafddb1bea32996.service; memory.max=21474836480; swap.max=0
+ok
+test_interrupted_predecessor_reversion_exits_nonzero (test_packaging.PackageTests.test_interrupted_predecessor_reversion_exits_nonzero) ... ok
+test_mpl_source_archive_identity_and_tamper_refusal (test_packaging.PackageTests.test_mpl_source_archive_identity_and_tamper_refusal) ... ok
+test_packagers_have_valid_shell_syntax (test_packaging.PackageTests.test_packagers_have_valid_shell_syntax) ... ok
+test_preinstall_refuses_root_ids_without_touching_host_accounts (test_packaging.PackageTests.test_preinstall_refuses_root_ids_without_touching_host_accounts) ... ok
+test_same_code_fixture_archive_errors_preserve_failed_receipt (test_packaging.PackageTests.test_same_code_fixture_archive_errors_preserve_failed_receipt) ... ok
+test_same_code_fixture_deb_tar_header_controls (test_packaging.PackageTests.test_same_code_fixture_deb_tar_header_controls) ... ok
+test_same_code_fixture_rpm_provide_and_weak_dependency_controls (test_packaging.PackageTests.test_same_code_fixture_rpm_provide_and_weak_dependency_controls) ... ok
+test_same_code_fixture_source_and_literal_transform_controls (test_packaging.PackageTests.test_same_code_fixture_source_and_literal_transform_controls) ... ok
+test_server_and_companion_bound_is_below_four_decimal_gb (test_packaging.PackageTests.test_server_and_companion_bound_is_below_four_decimal_gb) ... ok
+test_tampered_or_missing_or_unlisted_assets_refused (test_packaging.PackageTests.test_tampered_or_missing_or_unlisted_assets_refused) ... ok
+test_unregistered_predecessor_is_refused_before_extracting (test_packaging.PackageTests.test_unregistered_predecessor_is_refused_before_extracting) ... ok
+test_exact_content_inventory_with_complete_trailer (test_payload.PayloadTests.test_exact_content_inventory_with_complete_trailer) ... ok
+test_extraction_failure_retains_stderr_and_command (test_payload.PayloadTests.test_extraction_failure_retains_stderr_and_command) ... ok
+test_extraction_stops_at_cap_before_materializing_oversized_output (test_payload.PayloadTests.test_extraction_stops_at_cap_before_materializing_oversized_output) ... ok
+test_extraction_stops_real_descendant_on_success_and_timeout (test_payload.PayloadTests.test_extraction_stops_real_descendant_on_success_and_timeout) ... resource group: /user.slice/user-1000.slice/user@1000.service/app.slice/fabric-work-eb6e2dee1d6b45b88eafddb1bea32996.service; memory.max=21474836480; swap.max=0
+resource group: /user.slice/user-1000.slice/user@1000.service/app.slice/fabric-work-eb6e2dee1d6b45b88eafddb1bea32996.service; memory.max=21474836480; swap.max=0
+ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 34.024s
+
+OK
+{
+  "state": "failed",
+  "exit": 2,
+  "role": "same implementation, lower native metadata only; not historical migration",
+  "source": {
+    "original_head": "8fb6f413179b094288316e25845c137440ba23fa",
+    "source_date_epoch": 1791841113
+  },
+  "harness_commit": "1111111111111111111111111111111111111111",
+  "inputs": {
+    "/run/media/kmosoti/data/FabricO11y/scratch/work-vvs5m6w1/tmpfgtgpzo_/deb-receipt.json": "e2c21a55dc478a84e35f7301f290bc6b1700f3ca90478156114e093781d4bfc2",
+    "/run/media/kmosoti/data/FabricO11y/scratch/work-vvs5m6w1/tmpfgtgpzo_/debian": "8b4a5990f23bc91e01b49339ad387721fcf6c6fcdbbd6a6d2e6c4132bc3f8c55",
+    "/run/media/kmosoti/data/FabricO11y/scratch/work-vvs5m6w1/tmpfgtgpzo_/fedora": "8b4a5990f23bc91e01b49339ad387721fcf6c6fcdbbd6a6d2e6c4132bc3f8c55"
+  },
+  "constructor_sha256": "6d76b3de9c688e420fb1b27f28cc52d6a384e9c63472ce66b2c09289c59e12dd",
+  "payload_parser_sha256": "6bad694d2b56d7ae22967d6ddf87278dc490498098a5704c40b4ba4b8ab1e028",
+  "input_validator_sha256": "3dfd336bd132fa7d904aea783c81db94f6832bea304474d86250cb2329dbec44",
+  "rpm_builder_sha256": "f245284304eac4dcc0d7b585ce5446a7d921eb687602cc62c395e87d0ff4e8c5",
+  "commands": [
+    {
+      "command": [
+        "dpkg-deb",
+        "-R",
+        "/run/media/kmosoti/data/FabricO11y/scratch/work-vvs5m6w1/tmpfgtgpzo_/debian",
+        "/run/media/kmosoti/data/FabricO11y/scratch/work-vvs5m6w1/tmpfgtgpzo_/owner-fixture-f0znayim/deb"
+      ],
+      "exit": null
+    }
+  ],
+  "packages": {},
+  "native_comparisons": [
+    {
+      "command": [
+        "dpkg",
+        "--compare-versions",
+        "0.1.0~alpha.0",
+        "lt",
+        "0.1.0~alpha.1"
+      ],
+      "exit": 0,
+      "stdout": ""
+    },
+    {
+      "command": [
+        "rpm",
+        "--eval",
+        "%{lua: print(rpm.vercmp('0:0.1.0-0.alpha.0','0:0.1.0-0.alpha.1'))}"
+      ],
+      "exit": 0,
+      "stdout": "-1"
+    }
+  ],
+  "error": "file could not be opened successfully:\n- method gz: ReadError('not a gzip file')\n- method bz2: ReadError('not a bzip2 file')\n- method xz: ReadError('not an lzma file')\n- method zst: ReadError('not a zstd file')\n- method tar: ReadError('truncated header')",
+  "failure_evidence": "/run/media/kmosoti/data/FabricO11y/scratch/work-vvs5m6w1/tmpfgtgpzo_/results/out/failed-fixture-work"
+}
+{
+  "state": "failed",
+  "exit": 2,
+  "role": "same implementation, lower native metadata only; not historical migration",
+  "source": {
+    "original_head": "8fb6f413179b094288316e25845c137440ba23fa",
+    "source_date_epoch": 1791841113
+  },
+  "harness_commit": "1111111111111111111111111111111111111111",
+  "inputs": {
+    "/run/media/kmosoti/data/FabricO11y/scratch/work-vvs5m6w1/tmpbellze7n/deb-receipt.json": "e2c21a55dc478a84e35f7301f290bc6b1700f3ca90478156114e093781d4bfc2",
+    "/run/media/kmosoti/data/FabricO11y/scratch/work-vvs5m6w1/tmpbellze7n/debian": "8b4a5990f23bc91e01b49339ad387721fcf6c6fcdbbd6a6d2e6c4132bc3f8c55",
+    "/run/media/kmosoti/data/FabricO11y/scratch/work-vvs5m6w1/tmpbellze7n/fedora": "8b4a5990f23bc91e01b49339ad387721fcf6c6fcdbbd6a6d2e6c4132bc3f8c55"
+  },
+  "constructor_sha256": "6d76b3de9c688e420fb1b27f28cc52d6a384e9c63472ce66b2c09289c59e12dd",
+  "payload_parser_sha256": "6bad694d2b56d7ae22967d6ddf87278dc490498098a5704c40b4ba4b8ab1e028",
+  "input_validator_sha256": "3dfd336bd132fa7d904aea783c81db94f6832bea304474d86250cb2329dbec44",
+  "rpm_builder_sha256": "f245284304eac4dcc0d7b585ce5446a7d921eb687602cc62c395e87d0ff4e8c5",
+  "commands": [
+    {
+      "command": [
+        "dpkg-deb",
+        "-R",
+        "/run/media/kmosoti/data/FabricO11y/scratch/work-vvs5m6w1/tmpbellze7n/debian",
+        "/run/media/kmosoti/data/FabricO11y/scratch/work-vvs5m6w1/tmpbellze7n/owner-fixture-1tjayfgf/deb"
+      ],
+      "exit": null
+    }
+  ],
+  "packages": {},
+  "native_comparisons": [
+    {
+      "command": [
+        "dpkg",
+        "--compare-versions",
+        "0.1.0~alpha.0",
+        "lt",
+        "0.1.0~alpha.1"
+      ],
+      "exit": 0,
+      "stdout": ""
+    },
+    {
+      "command": [
+        "rpm",
+        "--eval",
+        "%{lua: print(rpm.vercmp('0:0.1.0-0.alpha.0','0:0.1.0-0.alpha.1'))}"
+      ],
+      "exit": 0,
+      "stdout": "-1"
+    }
+  ],
+  "error": "Input format not supported by decoder",
+  "failure_evidence": "/run/media/kmosoti/data/FabricO11y/scratch/work-vvs5m6w1/tmpbellze7n/results/out/failed-fixture-work"
+}
+{
+  "state": "failed",
+  "exit": 2,
+  "role": "same implementation, lower native metadata only; not historical migration",
+  "source": {
+    "original_head": "8fb6f413179b094288316e25845c137440ba23fa",
+    "source_date_epoch": 1791841113
+  },
+  "harness_commit": "1111111111111111111111111111111111111111",
+  "inputs": {
+    "/run/media/kmosoti/data/FabricO11y/scratch/work-vvs5m6w1/tmpbpiceeo1/deb-receipt.json": "e2c21a55dc478a84e35f7301f290bc6b1700f3ca90478156114e093781d4bfc2",
+    "/run/media/kmosoti/data/FabricO11y/scratch/work-vvs5m6w1/tmpbpiceeo1/debian": "8b4a5990f23bc91e01b49339ad387721fcf6c6fcdbbd6a6d2e6c4132bc3f8c55",
+    "/run/media/kmosoti/data/FabricO11y/scratch/work-vvs5m6w1/tmpbpiceeo1/fedora": "8b4a5990f23bc91e01b49339ad387721fcf6c6fcdbbd6a6d2e6c4132bc3f8c55"
+  },
+  "constructor_sha256": "6d76b3de9c688e420fb1b27f28cc52d6a384e9c63472ce66b2c09289c59e12dd",
+  "payload_parser_sha256": "6bad694d2b56d7ae22967d6ddf87278dc490498098a5704c40b4ba4b8ab1e028",
+  "input_validator_sha256": "3dfd336bd132fa7d904aea783c81db94f6832bea304474d86250cb2329dbec44",
+  "rpm_builder_sha256": "f245284304eac4dcc0d7b585ce5446a7d921eb687602cc62c395e87d0ff4e8c5",
+  "commands": [
+    {
+      "command": [
+        "dpkg-deb",
+        "-R",
+        "/run/media/kmosoti/data/FabricO11y/scratch/work-vvs5m6w1/tmpbpiceeo1/debian",
+        "/run/media/kmosoti/data/FabricO11y/scratch/work-vvs5m6w1/tmpbpiceeo1/owner-fixture-6gcy79q1/deb"
+      ],
+      "exit": null
+    }
+  ],
+  "packages": {},
+  "native_comparisons": [
+    {
+      "command": [
+        "dpkg",
+        "--compare-versions",
+        "0.1.0~alpha.0",
+        "lt",
+        "0.1.0~alpha.1"
+      ],
+      "exit": 0,
+      "stdout": ""
+    },
+    {
+      "command": [
+        "rpm",
+        "--eval",
+        "%{lua: print(rpm.vercmp('0:0.1.0-0.alpha.0','0:0.1.0-0.alpha.1'))}"
+      ],
+      "exit": 0,
+      "stdout": "-1"
+    }
+  ],
+  "error": "'literal-required-control-member'",
+  "failure_evidence": "/run/media/kmosoti/data/FabricO11y/scratch/work-vvs5m6w1/tmpbpiceeo1/results/out/failed-fixture-work"
+}
+{
+  "state": "failed",
+  "exit": 2,
+  "role": "same implementation, lower native metadata only; not historical migration",
+  "source": {
+    "original_head": "8fb6f413179b094288316e25845c137440ba23fa",
+    "source_date_epoch": 1791841113
+  },
+  "harness_commit": "1111111111111111111111111111111111111111",
+  "inputs": {
+    "/run/media/kmosoti/data/FabricO11y/scratch/work-vvs5m6w1/tmpp4xpixfo/deb-receipt.json": "e2c21a55dc478a84e35f7301f290bc6b1700f3ca90478156114e093781d4bfc2",
+    "/run/media/kmosoti/data/FabricO11y/scratch/work-vvs5m6w1/tmpp4xpixfo/debian": "8b4a5990f23bc91e01b49339ad387721fcf6c6fcdbbd6a6d2e6c4132bc3f8c55",
+    "/run/media/kmosoti/data/FabricO11y/scratch/work-vvs5m6w1/tmpp4xpixfo/fedora": "8b4a5990f23bc91e01b49339ad387721fcf6c6fcdbbd6a6d2e6c4132bc3f8c55"
+  },
+  "constructor_sha256": "6d76b3de9c688e420fb1b27f28cc52d6a384e9c63472ce66b2c09289c59e12dd",
+  "payload_parser_sha256": "6bad694d2b56d7ae22967d6ddf87278dc490498098a5704c40b4ba4b8ab1e028",
+  "input_validator_sha256": "3dfd336bd132fa7d904aea783c81db94f6832bea304474d86250cb2329dbec44",
+  "rpm_builder_sha256": "f245284304eac4dcc0d7b585ce5446a7d921eb687602cc62c395e87d0ff4e8c5",
+  "commands": [
+    {
+      "command": [
+        "dpkg-deb",
+        "-R",
+        "/run/media/kmosoti/data/FabricO11y/scratch/work-vvs5m6w1/tmpp4xpixfo/debian",
+        "/run/media/kmosoti/data/FabricO11y/scratch/work-vvs5m6w1/tmpp4xpixfo/owner-fixture-ufoa4hqt/deb"
+      ],
+      "exit": null
+    }
+  ],
+  "packages": {},
+  "native_comparisons": [
+    {
+      "command": [
+        "dpkg",
+        "--compare-versions",
+        "0.1.0~alpha.0",
+        "lt",
+        "0.1.0~alpha.1"
+      ],
+      "exit": 0,
+      "stdout": ""
+    },
+    {
+      "command": [
+        "rpm",
+        "--eval",
+        "%{lua: print(rpm.vercmp('0:0.1.0-0.alpha.0','0:0.1.0-0.alpha.1'))}"
+      ],
+      "exit": 0,
+      "stdout": "-1"
+    }
+  ],
+  "error": "literal truncated archive member",
+  "failure_evidence": "/run/media/kmosoti/data/FabricO11y/scratch/work-vvs5m6w1/tmpp4xpixfo/results/out/failed-fixture-work"
+}
+          Finished with result: success
+Main processes terminated with: code=exited, status=0/SUCCESS
+               Service runtime: 34.189s
+             CPU time consumed: 848ms
+                   Memory peak: 47.7M (swap: 0B)
+```
+
+```json
+{
+  "unit": "fabric-work-eb6e2dee1d6b45b88eafddb1bea32996",
+  "command": [
+    "env",
+    "PYTHONPATH=/run/media/kmosoti/data/FabricO11y/scratch/owner-walkthrough-harness/tools/packaging",
+    "python3",
+    "-B",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "tools/packaging",
+    "-p",
+    "test_*.py",
+    "-v"
+  ],
+  "exit": 0,
+  "wrapper_exit": 0,
+  "command_receipt": {
+    "unit": "fabric-work-eb6e2dee1d6b45b88eafddb1bea32996",
+    "command": [
+      "env",
+      "PYTHONPATH=/run/media/kmosoti/data/FabricO11y/scratch/owner-walkthrough-harness/tools/packaging",
+      "python3",
+      "-B",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "tools/packaging",
+      "-p",
+      "test_*.py",
+      "-v"
+    ],
+    "cgroup": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/fabric-work-eb6e2dee1d6b45b88eafddb1bea32996.service",
+    "state": "completed",
+    "exit": 0,
+    "resource_observation": "command_return_before_service_stop",
+    "resources": {
+      "memory.peak": "50073600",
+      "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0",
+      "cpu.stat": "usage_usec 843903\nuser_usec 675922\nsystem_usec 167980\nnice_usec 0\ncore_sched.force_idle_usec 0\nnr_periods 0\nnr_throttled 0\nthrottled_usec 0\nnr_bursts 0\nburst_usec 0"
+    }
+  },
+  "stop_confirmed": true,
+  "stop_error": null,
+  "started_unix": 1791862436.4903047,
+  "elapsed_s": 34.204256534576416,
+  "storage_root": "/run/media/kmosoti/data/FabricO11y",
+  "temporary": "/run/media/kmosoti/data/FabricO11y/scratch/work-vvs5m6w1",
+  "temporary_removed": true,
+  "retained_failure_evidence": null,
+  "memory_high_bytes": 17179869184,
+  "memory_max_bytes": 21474836480,
+  "swap_max_bytes": 0,
+  "runtime_max_seconds": 1800,
+  "delegated": false
+}
+```
