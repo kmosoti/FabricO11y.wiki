@@ -34,3 +34,17 @@ an extracted command nor an exit0 establishes the required native semantic
 observations. Documentation/integration checks and the genuine walkthrough
 remain pending. The replacement candidate required by the newly failing rustls
 dependency gate must be frozen before package acceptance resumes.
+
+## Accumulated phase-budget correction
+
+The original transport assumed the protocol table imposed a strict phase order. That assumption was rejected before native acceptance: the table specifies required observations and per-phase budgets, while actual guide operations revisit phases. Prospective red at e3425f18071948684709a2c5d91191341d65d3c1 ran4 methods with4 capability/guard errors (exit1), not successful negative detections; failed evidence is retained. Separate policy1329657 and implementation316ab5226e6df68b147494d08763bf0fc437c5bd accumulate each phase budget with a hard1800second overall limit.
+
+Exact corrective command:
+
+```sh
+python3 -B /run/media/kmosoti/data/FabricO11y/results/owner-walkthrough-driver/phase-green-driver.py owner-phase-order-green-01 1073741824 env PYTHONPATH=tools/qualification:tools python3 -B -m unittest -v test_owner_guide test_owner_commands test_owner_phase_resume test_owner_evidence
+```
+
+Actual21methods,zero errors/skips,exit0 at20:36:00Z; source clean before/after; outer stop and temporary cleanup confirmed. Outer receipt SHA2561913b92e1974f758b90bf048b780e863d4fe77571a91ed31ff7eca3d111e2a2f; log SHA2565750cce4a94ef67a342704091583e26ec823ffab3c2141e3b05e0919c3a9ddc8. Default16/20GiB,noSwap,1800seconds and1GiB DATA reservation remained enforced.
+
+These source tests do not authenticate production snapshots. Subsequent source inspection found the legacy gN-M snapshot adapter disagrees with production opaque snapshots; a separately registered bound adapter and actual stopped raw-journal/Spool evidence are still required before native walkthrough grading. No native #46 acceptance is claimed.
