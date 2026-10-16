@@ -142,3 +142,25 @@ in preserved conditional-plan-host-join.json SHA256
 859f738ee431027fa5fc3efeeb65bca01ff2c5f206b2bc46ba86fc54daf82169.
 Merged-runtime/fresh-owner/driver binding and actual native execution remain
 pending; source success is not package acceptance.
+
+
+## Replacement Debian02 removal counterexample and correction (2026-10-16)
+
+PR74 merged as `3494391403d33734debdd521085240ac2a5a337f`; clean native source `c14092e89f86cb8e35d57b6aa3fafd646bfa0863` was independently admitted as its ancestor. First cell `replacement-deb-life-02` ran under the sole scheduler lease and the exact native02 owner/driver/plan. Guest A1–A12 exited0, upgrade/reboot gates passed, and all four original stopped native snapshots transferred and were independently admitted (bundle SHA256 `9da9c35e74375cac4e27b3bdfdc4b1a7ea9137d9bf160b4b273bee281c8a1687`,2334720 bytes). The complete cell nevertheless **failed exit2** after package removal: `ACCEPT A13a FAIL stopped-state observation rc=4: 'inactive\ninactive'`. This is partial custody evidence, not native installation acceptance. No A13a/purge/full pass is claimed. Other three02 cells were not run.
+
+Actual outer stop was confirmed at06:00:59Z, QEMU cleanup true; failed guest scratch and original raw remain retained. Outer receipt SHA256 `0598fd80c79bad4a223d85a342604c1d0ea3689eb7b85b66259f341dc5713a69`; log SHA256 `34b93a67aad3b1d5800083e8076099367609c003c5d670f371400b5fe496dbc2`. [Actual issue41 result](https://github.com/kmosoti/FabricO11y/issues/41#issuecomment-6209256062). All01/02 failure evidence remains immutable.
+
+Local installed systemctl documentation describes LSB4 as no such unit and cautions against inferring state from LSB status alone. A never-existing user-unit probe on local systemd259.9 actually observed is-active4/inactive and show0/not-found/inactive/dead/MainPID0/empty ControlGroup. This is local mechanism evidence only; guest257 must provide its own original observations. Probe exit0 and outer stop06:06:01Z.
+
+Separate prospective trust/control commit `2d479243315a8b79f0ba5e523dab499b87eacb69` registers complete independent removed-unit observations and synthetic counterexamples; implementation `08da2f7` and count-document child `56868710e4553e6142ae92734d1a524aa9d5cddf` deploy/freeze a90-line shared observer. Both guest callers collect exact per-unit Id/load/active/substate/MainPID/ControlGroup, full ps/proc executable inventory, and project cgroup descendants. Missing units require strict show0/not-found/inactive/dead/noPID/no-cgroup. QEMU retains/regrades original JSON on the host. Native owner source joins include the helper. Product/package identity, independent delivery/query oracles, resource/time limits and all other gates remain unchanged. Caller465/470, producer238/240, reader547/550; prospective source-ceiling amendment is in the separate trust commit.
+
+Actual source verification:
+
+- Old-guard regression at2d47924:1 assertion failure/exit1, specifically valid removed-unit rc4 rejection, not an API/setup error.
+- Full installation source discovery at5686871:81 tests/exit0; isolated production loader:1 test/exit0.
+- Frozen Bun install and direct documentation links:exit0. The first checker failed because its child `bun` executable was absent from PATH; those spawn errors are setup absence, not detected negatives. Hooks were not run in that failed pipeline. Overall exit1/outerstop06:16:33Z retained.
+- Retried only checker and hooks using the unchanged, previously proven explicit Bun PATH/cache wrappers:55/55 acceptance probes and10 hook tests, each exit0 with outer stop06:20:40Z/06:20:50Z. Source remained clean.
+
+Exact original commands, source pins, log/receipt hashes, cleanup and outer stops are retained in `DATA/results/installation-native-custody/removal-observer-repair-01/actual-source-results.json`, with source and retry plans alongside. Each command ran serially under the required launcher,1GiB admission reserve and strict namespace census. No Rust-suite rerun was substituted or needed for this Python/shell harness change.
+
+[Ready PR76](https://github.com/kmosoti/FabricO11y/pull/76) preserves the failures. [Fresh native03 preflight](https://github.com/kmosoti/FabricO11y/issues/59#issuecomment-6209465427) stages unique03 outputs and the same four cases with exact seven-path owner source joins. It is **NOT RUN**: required hosted checks, actual merged-main ancestor, fresh admission/board and sole scheduler CLEAR remain mandatory. No historical package refreeze or earlier result relabeling.
