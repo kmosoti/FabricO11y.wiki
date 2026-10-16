@@ -164,3 +164,71 @@ Actual source verification:
 Exact original commands, source pins, log/receipt hashes, cleanup and outer stops are retained in `DATA/results/installation-native-custody/removal-observer-repair-01/actual-source-results.json`, with source and retry plans alongside. Each command ran serially under the required launcher,1GiB admission reserve and strict namespace census. No Rust-suite rerun was substituted or needed for this Python/shell harness change.
 
 [Ready PR76](https://github.com/kmosoti/FabricO11y/pull/76) preserves the failures. [Fresh native03 preflight](https://github.com/kmosoti/FabricO11y/issues/59#issuecomment-6209465427) stages unique03 outputs and the same four cases with exact seven-path owner source joins. It is **NOT RUN**: required hosted checks, actual merged-main ancestor, fresh admission/board and sole scheduler CLEAR remain mandatory. No historical package refreeze or earlier result relabeling.
+
+
+## Native03 actual Debian success / Fedora readiness counterexample
+
+PR76 hosted fast and extended checks succeeded at `56868710`, merged as
+`4ce8f4b8178310237fb160045d9a4b8841aa8300` on 2026-10-16 at 07:12:32Z.
+Clean source ancestry, exact source/tool/owner/package/driver hashes and the full
+board were independently checked before launch. [Actual admission](https://github.com/kmosoti/FabricO11y/issues/59#issuecomment-6210177653).
+
+`replacement-deb-life-03` completed with **exit 0**: initial acceptance, four
+original stopped custody phases, independent host admission, strict removal
+unit/process/cgroup observation and purge. Bundle: 2385920 bytes, SHA256
+`4be4af4858a663756a84c4e5edffe62eac8958cdc58738a541d2f7efbf4e9ee6`.
+Outer stop: 07:19:45Z; QEMU cleanup and scratch removal confirmed. Outer receipt
+`0e08dd36654bbc67f5431851e38f6b4b1e07494a0961c2c3ecf1d07ad93787b5`;
+log `aa49fff36cd2f383735899cebd7462b90203702a317518b770b5730acf3f3fa5`.
+Its original source path `DATA/scratch/native-removal-observer` remains clean at
+56868710; accepted source, owner and receipts are unchanged.
+
+`replacement-rpm-life-03` **failed overall with exit 2**, despite initial guest
+acceptance exit 0. The first drain query after unit start returned exit 2, empty
+stdout and exactly `fabricctl: transport: io: Connection refused`. The old helper
+raised before the existing 40-second readiness retry could run. Four stopped
+phases were incomplete and not admitted. Outer stop: 07:27:56Z; QEMU cleanup
+confirmed and original failed disk retained. Outer receipt
+`6b62942bd1fe15fc5a2ee038ddea14800e2885abc88cde4e37dd32e4d189036a`;
+log `7268aea0dc8442e9a52243c8bba05e9503855d6e8307659abca445d3cf681953`.
+The two dependent custody refusal cells were NOT RUN. Exact commands, receipts
+and stops are in [the actual #41 checkpoint](https://github.com/kmosoti/FabricO11y/issues/41#issuecomment-6210556818)
+and `DATA/results/installation-native-custody/readiness-repair-01/native03-actual-results.json`.
+
+Separate prospective control/protocol commit 6c8f1c93 retains the actual trace.
+Implementation 36657085 leaves `Guest.query` unchanged. A local wait retries
+only the exact first-query argv, exit 2, empty stdout and observed refusal stderr;
+every raw attempt is retained. Partial pages and other errors remain fatal.
+Commands and late successful reads are bounded by the original single absolute
+40-second/phase deadline, restored in finally. Final full answers, raw row
+conservation, ACK/process joins and independent oracles are unchanged. Measured
+producer 258/265, caller 465/470, reader 547/550; no product refreeze.
+
+Actual checks through the required launcher:
+
+- Old guard: one method, two assertion failures (drain and reboot), exit 1;
+  outer stop 07:35:58Z. These are mechanism counterexamples, not API absence.
+- Corrected source: 86 installation tests and one production loader test,
+  frozen dependencies, documentation links, 55/55 checker probes and ten hooks
+  all exited 0. Outer stop 07:36:31Z; receipt
+  `dc608d1bd371f720de436029cd8e3a2b1bb5ce5f653eb761134912a8f8a12a86`,
+  log `cdc37f6bee173122e935f99f7e2872b06b5214719fadeb4bd50e8980a5cbe7b0`.
+
+Exact commands and receipts are in `readiness-repair-01/plan.json` and
+`actual-source-results.json`. [Ready PR77](https://github.com/kmosoti/FabricO11y/pull/77)
+hosted checks are pending at this checkpoint. [Fresh native04 bindings](https://github.com/kmosoti/FabricO11y/issues/59#issuecomment-6210551509)
+use separate `DATA/scratch/native-custody-readiness` at 36657085 for Fedora and
+the two original custody refusals. They are NOT RUN until hosted checks, actual
+main ancestry and fresh scheduler clearance. Valid Debian03 is not rerun for
+this readiness correction; its original successful source and observations remain bound.
+
+The coverage audit also confirmed that all three packaging mutations on both
+families remain mandatory and unrun on the replacement candidate. [X240](https://github.com/kmosoti/FabricO11y/issues/59#issuecomment-6210452743)
+registered three RPM repack/manifest prerequisites and six VM controls at
+07:31:40Z, with a new 60-minute window eligible 08:31:40Z absent findings.
+No historical timer waiver is assumed. Required defects remain root-user → A6,
+no-collision-check → A2a+A2b, no-memory-max → A8; unrelated errors cannot count.
+The repack preserves canonical ELF, console and unrelated regular payload bytes,
+without Rust recompilation or product refreeze. Actual RPM hashes and manifests
+must be bound before dependent VM execution. **#41 remains incomplete** pending
+fresh Fedora, custody refusals and all six packaging mutations.
