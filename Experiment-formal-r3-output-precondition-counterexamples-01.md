@@ -27,11 +27,11 @@ Prospective S1-03 has fresh namespace/runtime and exact pins in results/r3-s1-re
 
 ## Exact failed native invocations
 
-S1-01: `python3 -B /run/media/kmosoti/data/FabricO11y/results/r3-s1-replacement-tls-preparation-01/run-measure.py r3-s1-measure-01 5368709120 python3 -B tools/qualification/soak_r3.py --admission /run/media/kmosoti/data/FabricO11y/results/r3-s1-replacement-tls-preparation-01/admission.json --admission-sha256 7ca2d4dbdcbea835941f6a689c1aa9a8fdaf334f69f3f69beab67badafc384aa`
+S1-01: `python3 -B /run/media/kmosoti/data/FabricO11y/results/r3-s1-replacement-tls-preparation-01/run-measure.py r3-s1-measure-01 5368709120 --delegate python3 -B tools/qualification/soak_r3.py --admission /run/media/kmosoti/data/FabricO11y/results/r3-s1-replacement-tls-preparation-01/admission.json --admission-sha256 7ca2d4dbdcbea835941f6a689c1aa9a8fdaf334f69f3f69beab67badafc384aa`
 
 Outer wrapper SHA256 `69ee97d59305617d915720b0f5ddb344b28e223b2f0fe09810991d2d8998577c`; actual command exit `2`, finished `2026-10-16T04:37:23.892980+00:00`. Required launcher and all actual resource references are retained in that exact wrapper.
 
-S1-02: `python3 -B /run/media/kmosoti/data/FabricO11y/results/r3-s1-replacement-tls-preparation-02/run-measure.py r3-s1-measure-02 5368709120 python3 -B tools/qualification/soak_r3.py --admission /run/media/kmosoti/data/FabricO11y/results/r3-s1-replacement-tls-preparation-02/admission.json --admission-sha256 465dcfbf19e603517423cfc92413974ac2fe499daad9da133a581207c1ba6461`
+S1-02: `python3 -B /run/media/kmosoti/data/FabricO11y/results/r3-s1-replacement-tls-preparation-02/run-measure.py r3-s1-measure-02 5368709120 --delegate python3 -B tools/qualification/soak_r3.py --admission /run/media/kmosoti/data/FabricO11y/results/r3-s1-replacement-tls-preparation-02/admission.json --admission-sha256 465dcfbf19e603517423cfc92413974ac2fe499daad9da133a581207c1ba6461`
 
 Outer wrapper SHA256 `9f9f39aa17c75ce97fa1469730fb02cfcb8f14e6e6011289c97a4d43e9391812`; actual command exit `2`, finished `2026-10-16T05:53:44.039592+00:00`. Required launcher and all actual resource references are retained in that exact wrapper.
 
