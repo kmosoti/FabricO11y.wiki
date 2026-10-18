@@ -52,3 +52,14 @@ This merge retains an experimental workflow; changing the canonical required wor
 ## Audit records
 
 DATA directory `results/verification-shards-correction-01` contains full current canonical/pilot logs and downloaded artifacts, complete SHA256 inventories, per-job/per-step timings and `hosted-paired-terminal-01.json`. Earlier failed aggregate, cancellation observations and original source-focused receipts remain in their separate immutable paths. These actual source and run identities govern the comparison; no failed result was relabelled or reused as current success.
+
+
+## Canonical adoption and current-head evidence
+
+[PR80](https://github.com/kmosoti/FabricO11y/pull/80) integrated the native receipt verifier, bounded opt-in light-check scheduling and canonical two-host extended workflow in one review. It merged normally at **2026-10-18 05:11:53 UTC**, main commit `06ccc0c4f3806028e923213e732ee4ed841a4c4a`, after all five current-head checks succeeded: fast, security, both shards and the required `extended` aggregate. The original required check IDs, command vectors, proof bounds, independent Python product oracles and per-host containment remain. Heavy checks remain serial on each host; the original pilot is manual-only.
+
+The consolidated PR head was `3c5c77375c9968c4352b49f0a030378f3c494da5`. Its eight local integration commands completed with exit 0 and whole-cgroup stop at **04:38:56.166114 UTC**, including 65 Rust tests, Clippy, formatting, 23 CI-contract tests and the documentation commands. Those local results belong to that source; wrapper SHA256 `187e3629dd87eb654a6592dabcb2caf90c92dc3590462ddf0c5ad1923db9cec3`.
+
+The [actual canonical extended run](https://github.com/kmosoti/FabricO11y/actions/runs/39097835944) tested GitHub's synthetic merge `c129013378d4bf65497d8af77a138102553b0686`, independently observed in all three checkout logs and all archived receipts. This is distinct from both the PR head and final merge commit. Semantic completed at 05:05:27, remaining checks at 05:08:58 and the final aggregate at **05:09:46 UTC**, all successful. The aggregate collected the exact ten original checks and ran the unchanged Python integrity/completeness validator. Its retained ZIP SHA256 is `96ffb40cc7858e8e5fc8d6a4416e8e8d289863654ed41f2ccfe3432da45275f4`; DATA records under `results/verification-adoption-integration-controls-01` retain the API metadata, full log, archive and `hosted-current-terminal-01.json` with ten shard receipts and their ten combined copies.
+
+This establishes current-source integration and required CI completion, not a new speedup comparison. The earlier same-revision pilot/canonical pair above remains the measured comparison, with its hardware, setup/cache and total-runner-cost limitations. No GPU, product package rebuild, alpha qualification, release or tag is implied by verification-tool adoption.
