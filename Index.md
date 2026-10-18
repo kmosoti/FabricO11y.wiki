@@ -153,3 +153,5 @@ Product documentation and registered procedures remain in the code repository.
 ## Engineering evidence primitives
 
 - [Native Rust preflight primitives: finite correctness and paired measurements](Experiment-formal-engineering-primitives-results-01)
+
+- [Exact-run cleanup census: retained red and scoped full-rescan controls](Experiment-formal-installation-census-race-results-01)
