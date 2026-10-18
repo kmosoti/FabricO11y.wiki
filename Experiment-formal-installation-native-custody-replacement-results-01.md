@@ -232,3 +232,36 @@ The repack preserves canonical ELF, console and unrelated regular payload bytes,
 without Rust recompilation or product refreeze. Actual RPM hashes and manifests
 must be bound before dependent VM execution. **#41 remains incomplete** pending
 fresh Fedora, custody refusals and all six packaging mutations.
+
+## Final actual installation closeout — 2026-10-18
+
+The exact replacement candidate `e078ba23b543126011a2136dd1f7e98ca65370eb`, package source `28bcdf7ac833ab634d3b130b85cb2a0aa47eb7a8`, completed its registered finite Debian 13/Fedora 44 installation/lifecycle cells, two custody producer refusals and all six named package-mutation controls. This is owner-lab VM evidence, not a release/tag or general deployment qualification.
+
+Canonical DEB SHA256 `2a555bec6334fde6774d21c414d7d42e041c39ca170e3a30fd3676e134b9f593`; canonical RPM SHA256 `12c03f92e96c7d1a848a5198f017c21a1e17d485cdfca7feb8464c3a425971c1`. No canonical product package was rebuilt to resolve harness failures. The three separately mutated RPMs retain their original strict payload-verification manifests and stopped build receipts, bound in [the recovered-artifact record](https://github.com/kmosoti/FabricO11y/issues/59#issuecomment-6243567101).
+
+The deterministic actual evidence index is `DATA/results/installation-native-custody/installation-actual-terminal-evidence-01.json`, SHA256 `0df8844154a879e416a3fb1181bb4e350a4c396fbd54262d699945cb30879c20` (168775 bytes). `DATA` is `/run/media/kmosoti/data/FabricO11y`. It records each cell's complete driver/inner argv, execution-plan and source identities, owner/driver/log/raw hashes, expected and actual guest outcomes, actual host/resource exit and whole stop, and cleanup. It is an index of the existing graders and original bytes, not a new acceptance gate.
+
+| Actual cell | Harness | Required outcome | Guest / host exit | Whole outer stop UTC |
+| --- | --- | --- | --- | --- |
+| custody-replacement-deb-life-03 | 5686871 | positive | 0 / 0 | 2026-10-16T07:19:45.908814+00:00 |
+| custody-replacement-rpm-life-04 | 3665708 | positive | 0 / 0 | 2026-10-17T23:36:06.789031+00:00 |
+| custody-replacement-deb-pending-refusal-04 | 3665708 | pending-not-produced | 0 / 0 | 2026-10-18T00:01:42.167930+00:00 |
+| custody-replacement-deb-writer-refusal-04 | 3665708 | live-writer | 0 / 0 | 2026-10-18T00:06:54.256714+00:00 |
+| replacement-deb-mut-root-user-01 | 5686871 | A6 | 1 / 0 | 2026-10-18T00:14:30.433962+00:00 |
+| replacement-rpm-mut-root-user-01 | 5686871 | A6 | 1 / 0 | 2026-10-18T00:23:32.168569+00:00 |
+| replacement-deb-mut-no-collision-check-02 | 5686871 | A2a, A2b | 1 / 0 | 2026-10-18T00:54:18.344821+00:00 |
+| replacement-rpm-mut-no-collision-check-01 | 5686871 | A2a, A2b | 1 / 0 | 2026-10-18T01:03:44.148318+00:00 |
+| replacement-deb-mut-no-memory-max-01 | 5686871 | A8 | 1 / 0 | 2026-10-18T01:09:15.890918+00:00 |
+| replacement-rpm-mut-no-memory-max-01 | 5686871 | A8 | 1 / 0 | 2026-10-18T01:17:39.687293+00:00 |
+
+The retained Debian03 and Fedora04 positives each recorded the 17 installation/removal PASS IDs: A1, A2a, A2b, A3, A3b, A4, A5, A6, A7, A8, A8h, A9, A10, A11, A12, A13a and A13b. L1 recorded the strictly older predecessor-to-candidate upgrade with exact rows, configuration/account and console preservation; L2 recorded an actual changed boot identity and retained state. Debian purge removed its fixture state/configuration. RPM removal preserved state/configuration before the registered explicit guest cleanup. Both strict removal observers accepted with no remaining project process; the candidate server's dedicated Spindle and standalone edge Spindle are also evidenced by original journal/ACK records and complete drain/reboot query answers with both `fabric-server-self` and `spindle-1` freshness. All four stopped custody phases were independently admitted for each positive.
+
+Fedora's original acceptance output records F1–F4 PASS: enforcing SELinux at baseline, after delivery/restart/removal and across reboot, with no Fabric-process AVC observed by the existing audit check. These are the recorded original acceptance observations; separate guest audit files are not claimed independently exported.
+
+Both producer controls ran predecessor baseline setup, then produced their exact named prepare-phase refusal: `missing-committed-pending` and `stop observation: live or unreadable writer`. The independently admitted exports contain only the prepare phase. No candidate upgrade/mutation occurred after those refusals. They are expected negatives, not positive lifecycle trials.
+
+Every package mutation produced guest exit 1, all required named failed checks, no NOT-RUN checks, `error=null` and `mutation_rejection_confirmed=true`; the host grader and outer workload exited 0. Root-user controls also observed the related ownership/denied-log failures; collision controls also observed the related root-identity/account failures. Memory controls failed A8 only. Each intentional package and raw evidence was preserved before successful owned scratch cleanup. Actual QEMU and whole-workload stops are recorded for every accepted cell; no native workload remained at the final terminal boundary.
+
+The original interrupted Debian collision01 remains interrupted exit 2 and receives no acceptance credit: a strict census raced successful owned scratch removal. Its raw named detection and all receipts remain unchanged. The separately registered [exact-owned complete-rescan correction](https://github.com/kmosoti/FabricO11y/issues/59#issuecomment-6243873347), independently exercised against real unlink/root-removal and unknown-path/permission/I/O controls, preceded fresh collision02. The [corrected complete owner argv binding](https://github.com/kmosoti/FabricO11y/issues/59#issuecomment-6243891105) also preserves the earlier malformed administrative plan as NOTRUN. Earlier Debian/Fedora failures remain historical evidence; none was relabeled.
+
+All native jobs retained the original 9 GiB storage reservation, strict full-DATA 95 GB admission/monitoring, 7/8 GiB host memory/no swap, two guest vCPUs, 6 GiB guest memory, 8 GiB guest disk and 1800-second outer bound. Runtime568/366 attribution remains per cell. No independent oracle, expected negative outcome, product/package bytes or original native acceptance requirement was weakened.
