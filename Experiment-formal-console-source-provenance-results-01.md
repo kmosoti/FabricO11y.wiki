@@ -213,3 +213,27 @@ Additional primary records (`DATA/results/console-source-full-gates-01/`):
 | `native-browser-composition-actual-05.json` | `6017c0f764fc6060cf9d24dd7824a86abe17fde5c3cae49da67c3e9671d15cae` |
 | `fetch-failure-fixture-relocation-01.json` | `f8043c9afe9e452c03c9b903729efc4dbd7b0814aa372b363e6058149d58497a` |
 | `fetch-failure-fixture-relocation-04.json` | `b635385a3d0d2a752966f3a6532ceba40c50beddcc09cb0892067fcfe9763fe8` |
+
+
+## Final local verification and retained-failure compatibility (2026-10-18)
+
+X335 removed only the 29 explicitly approved completed private targets and per-worktree documentation dependency directories after complete path/body/source custody and archive readback. Shared caches, frozen product builds and executables, source fixtures, all failure evidence and results were excluded. The complete archive is SHA `4718851ddfcaba1a8c69251b8d93f956de328726960600a151c4afc6ad5e88b1`; custody manifest `2372eb9cf639a2b59fd415c8b3908be248994c0d78ba571f2e0acb9cb07132d7`. Cleanup exited0/stopped08:34:11.571989Z. The subsequent strict namespace census measured77,817,770,532 bytes; no later workload fit was inferred from this earlier observation.
+
+X336 at clean `352cafb09d0b8319fa7793892e3a40db4d014deb` admitted a fresh private target with17,000,000,000-byte reservation against77,817,787,667 bytes. All20 original fast checks completed0/stopped08:43:51.165357Z. Native OpenSSL complete receipt verification and the unchanged Python complete validator each exited0, followed by frozen dependencies, documentation check,55 probes and10 hooks. The final stop was08:44:41.371337Z. The same registered line-tables-only/nonincremental dev/test settings, explicit256 codegen units/opt-level0/debug assertions/overflow checks and default containment remained in force; the8GiB+1 sparse refusal fixture was unchanged. This is engineering verification, not browser or soak acceptance.
+
+The hosted fast run at head352 nevertheless failed its API-cache negative detector. Downloaded artifact12130882499 matched the GitHub digest `d29ac2afbdfbbb548b1da94bb3e9fb2fff0fb34c5ef415e4f70430f48806d9a3`. Its actual tested synthetic checkout `fd09ea5ade7e0f8dbdb4b87cf34fc13a65ddd7e8` has parents main `8a8b53421ce76e92eec65698fbce694035b767ed` and head352. The negative browser receipt contained the exact intended error, both required browser/passkey witnesses and all four unique kernel-empty/reaped process identities with integer exits, no cleanup error and no remaining owned children. Its only unmet predicate was the detector's exact removed-fixture prose: failed fixtures were intentionally retained. The hosted run remains failed; this diagnosis does not retroactively turn it into a pass.
+
+After a separate [prospective protocol correction](https://github.com/kmosoti/FabricO11y/blob/29473c5605f917e94aea56189be03774850dee40/docs/experiments/formal/browser-supervisor-protocol.md), X337 at test-only40fba699 exited1/stopped08:47:16.876806Z: exactly `test_observed_hosted_defect_receipts(disposition='retained')` failed among four tests. X338 at `e1769872790be9aa19586c13e6059aee0fd01a3b` accepted exactly the removed-success and retained-failure dispositions while preserving every process identity, kernel-empty, reap, exit/error and exact-defect predicate. The same four-test suite,24 CI contracts, detector applied to the unchanged actual hosted negative receipt, documentation check,55 probes and10 hooks all exited0/stopped. Corruptions and unrelated errors remained refusals for both dispositions. No browser or Cargo runtime was changed or rerun for this checker-only delta.
+
+The352→e176 diff consists only of the protocol, checker, checker test and two minimized fixture/origin files. Earlier full compiled/runtime and native/Python complete-validator results remain attributed352; they are not relabeled as executions at e176. Current-head hosted checks and tested-checkout custody still gate merge. Alpha acceptance remains owner-paused.
+
+Primary records in `DATA/results/console-source-full-gates-01/`:
+
+| Record | SHA-256 |
+|---|---|
+| `final-local-terminal-01.json` | `7fcd8499f181e25e4fde6f0ce67f219b125174f63fb981d332bd77a6d71c44ee` |
+| `pr82-third-fast-cleanup-mismatch-actual-01.json` | `af588c020b39a38611a7eadc6680480adc11f838bd86fc4c8411abd689911598` |
+| `pr82-third-fast-negative-browser-01.json` | `b12ff444cac0d4f083f0d9d1b411485cbba781d38930b97fd391dacf7e392e37` |
+| `cleanup-disposition-terminal-01.json` | `2749d2a5082553c967967f842fa71bff001cb50cdea1add7f6109c8d09196d2c` |
+
+The last focused local stop was `2026-10-18T08:49:08.326043+00:00`. No end-to-end speedup, qualification or acceptance-completion claim follows from these finite results.
