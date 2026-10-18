@@ -66,7 +66,7 @@ these experiments.
 
 ## Executed hash-comparison defect control
 
-The isolated source `fb9244da384ae942d0fd8150f007b5ab387661f3` changed only
+The isolated [source fb9244da384ae942d0fd8150f007b5ab387661f3](https://github.com/kmosoti/FabricO11y/blob/fb9244da384ae942d0fd8150f007b5ab387661f3/xtask/src/preflight/files.rs) changed only
 ArtifactStore's final digest decision to permit a non-JSON input with a mismatched
 pin: `expected.is_none_or(|pin| actual == pin) || !keep_json`. Full reading,
 path/metadata checks, budgets and JSON checks remained in place. This is a

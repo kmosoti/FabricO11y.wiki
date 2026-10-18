@@ -27,7 +27,7 @@ wall time, not CPU time; per-mode CPU and total memory were not measured.
 
 ## FIFO experiment
 
-Source: `beb00f653bf39542a8ec89d98ec383f9f8e1c58d`.
+Source: [beb00f653bf39542a8ec89d98ec383f9f8e1c58d](https://github.com/kmosoti/FabricO11y/blob/beb00f653bf39542a8ec89d98ec383f9f8e1c58d/xtask/examples/verification_concurrency.rs).
 Command through `python3 tools/resource_group.py --`:
 
 ```
@@ -61,7 +61,7 @@ contention and receipt overhead; it is not a measured universal lower bound.
 
 ## Weighted experiment
 
-Source: `8881e2e543d2268dfb7b0107ed2e7e591e145262`.
+Source: [8881e2e543d2268dfb7b0107ed2e7e591e145262](https://github.com/kmosoti/FabricO11y/blob/8881e2e543d2268dfb7b0107ed2e7e591e145262/xtask/examples/verification_concurrency.rs).
 Actual commands through the original launcher exited 0 and stopped:
 
 ```
@@ -142,3 +142,7 @@ is still pending at this report's publication; it supplies no hosted speedup or
 adoption result here. Its Rust collector performs bounded byte-preserving
 artifact collection; the unchanged Python validator owns stale/modified-evidence
 refusal and final completeness.
+
+The public prototype history preserves the pinned [FIFO protocol](https://github.com/kmosoti/FabricO11y/blob/beb00f653bf39542a8ec89d98ec383f9f8e1c58d/docs/experiments/formal/verification-concurrency-protocol.md)
+and [weighted protocol](https://github.com/kmosoti/FabricO11y/blob/8881e2e543d2268dfb7b0107ed2e7e591e145262/docs/experiments/formal/verification-scheduling-protocol.md).
+The prototype branch is an experiment artifact; it has no production adoption PR.
