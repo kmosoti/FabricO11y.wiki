@@ -90,3 +90,9 @@ Commands: `python3 -B <registered check-deps.py/check-links.py/check-checker.py/
 | fmt-final-02 | d187e9a | 0 | 2026-10-18T00:35:27.811822+00:00 | `700522c90bcbb1c312599d183acb30b4c70a388057310d71a818c4f27d87b6d8` | `3837b51bef7642b5c7b2e1e4a60406e0b50a8d2c4d907c6e2d2deab9351c06d4` |
 
 [PR78](https://github.com/kmosoti/FabricO11y/pull/78) publishes this exact final head. At this report's publication, required hosted checks are **pending**, the PR is not merged, and no alpha acceptance or release completion is claimed. Native acceptance continues independently under its existing frozen main-bound harnesses. The old Python prototype's raw results/frozen tree, both primitive red experiments, initial Clippy failure and all acceptance failures remain preserved.
+
+## Final hosted checks and merge
+
+The exact ready head `d187e9a41a9e7cdc6ad169888bd6cef574a5c3f2` subsequently completed all required hosted checks: [fast](https://github.com/kmosoti/FabricO11y/actions/runs/39083378511), [security regressions](https://github.com/kmosoti/FabricO11y/actions/runs/39083378582) and [extended](https://github.com/kmosoti/FabricO11y/actions/runs/39083441964). The draft extended skip was not counted. [PR #78](https://github.com/kmosoti/FabricO11y/pull/78) merged at 2026-10-18T01:33:37Z as `00fd555d41fae30fd0b34697b5fbf82c6fdf7d1b`.
+
+The exact pre-merge check snapshot, head identity, merge response and actual REST merge record are retained in `DATA/results/engineering-primitives-final-01/`. This supersedes only the earlier hosted-pending status. Local tests and measurements retain their original revision attribution and finite limitations; the tooling does not replace product acceptance or independent oracles. No release or tag was created.
