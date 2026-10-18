@@ -237,3 +237,25 @@ Primary records in `DATA/results/console-source-full-gates-01/`:
 | `cleanup-disposition-terminal-01.json` | `2749d2a5082553c967967f842fa71bff001cb50cdea1add7f6109c8d09196d2c` |
 
 The last focused local stop was `2026-10-18T08:49:08.326043+00:00`. No end-to-end speedup, qualification or acceptance-completion claim follows from these finite results.
+
+
+## Engineering integration completed; alpha resumed separately
+
+The current PR head `e1769872790be9aa19586c13e6059aee0fd01a3b` completed all five required hosted checks: fast13m27s, security1m00s, semantic shard25m43s, remaining shard26m25s and aggregate48s. The fast artifacts contain20 successful receipts with matching output hashes at tested synthetic checkout `5d490494acb3f21aa2daf7512f8d116b19b2dfa9`. Its native handoff fixture completed, actual Chrome positive recorded354 checks and clean process shutdown, and the API-cache negative recorded87 preceding checks before the exact intended failure and successful detector grade. Both browser records retain four kernel-empty/reaped groups and no owned children. These CI observations are not frozen-package acceptance.
+
+The extended aggregate retained exactly the ten original producer receipt/log byte pairs (one semantic and nine remaining), all from that same synthetic checkout. Every producer's original contained outer exited0 and confirmed stop. The Rust collector and unchanged Python complete-profile validator also exited0/stopped. Artifact ZIP hashes were checked against GitHub metadata before inspection. Ordinary match-head merge of [PR82](https://github.com/kmosoti/FabricO11y/pull/82) produced main `1ff56e6b79a03dc6ca7ef50498af988db95dd5e3` at09:22:16Z, with the tested base/head parents and exactly the tested tree `b9288625925339dd1b54a69588465b647caa2c2a`. No release or tag was created.
+
+After full cache-body/source/settings/receipt custody and byte/type/mode/link readback, X340 removed only the two approved completed local target/dependency directories. Actual exit0/stop08:57:35.134643Z and strict all-UID DATA census79,184,952,556 bytes were recorded. The complete preserved archive is1,345,783,203 bytes, SHA `05e4d58f97d38f5d6caa92b6ad6bbe22c9099f2e3d23b0981da6d8a4233ae813`; custody manifest `0020fe54cab93d24c16909be2f810f977abdd968e0c7d14849c3beed0c8ce7f1`. Shared caches, source, product builds and all failed fixtures/results/frozen executables were excluded. Future reservations still require fresh actual censuses.
+
+This completes the bounded engineering prerequisite, without a universal optimization claim or a requirement to rewrite every inventoried program. The owner/root then explicitly resumed alpha acceptance. The separate original70-cell browser union was rebound mechanically to clean main1ff, with seven explicit pinned operand pairs on68 live vectors, unchanged stage/extract vectors and a fresh Chrome baseline-03 output. Stage0 is reused; all engineering probes remain outside acceptance. The first new acceptance cell was running at this publication checkpoint, not yet graded. Its original gates, controlled-clock limits, real expiry durations, process cleanup and independent oracles remain mandatory. #43/#46 and the actual7,200-second FULL soak remain incomplete; no acceptance-completion claim follows from this engineering report.
+
+Additional primary records in `DATA/results/console-source-full-gates-01/`:
+
+| Record | SHA-256 |
+|---|---|
+| `post-final-cache-custody-01/custody-manifest-01.json` | `0020fe54cab93d24c16909be2f810f977abdd968e0c7d14849c3beed0c8ce7f1` |
+| `post-final-cache-cleanup-terminal-01.json` | `92ff48f7af39912527291080e3265ee226f6ad7821f49ecf29d88a727c5b38c6` |
+| `pr82-fourth-fast-custody-actual-01.json` | `d3a288a26ac0fa59a268c5dcda1b25901779b8d1ca27649df6b4035455ae8f76` |
+| `pr82-fourth-producer-shards-custody-01.json` | `e3db72da02ca853df23e7d3a3178006ac8ed575a2b0843134518ebf7f93b54cd` |
+| `pr82-merge-ready-custody-01.json` | `a78a7e862e1effabc18472fbcf2cf943ddc1821f7bd089799f5958098ff76fd5` |
+| `pr82-merged-tree-and-resume-review-01.json` | `ff6973eec6e4d57b945b2ed5c4bc565664d14dbc598834458f7e35b02327debd` |
