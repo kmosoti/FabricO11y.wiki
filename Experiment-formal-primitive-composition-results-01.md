@@ -67,3 +67,45 @@ The integrated Rust command accepts captured metadata version2 through the same 
 At exact source `02f5b6c4de90584a91fa3e26fd1045cd5b6d4380`, `cargo xtask checks --profile fast --light-workers 2` completed all20 checks with exit0. The documentation check then exited0 in the same resource group. Runtime was4m59s; peak memory530.8MiB, swap0; whole-unit stop was confirmed. Guard log SHA-256: `0c10a4f3e028d1b35673d13fe01cb3105495e61e0630ff5803d6a8167039a2b2`; resource receipt SHA-256: `0a5d46e1160232247fed84c596756d67374472ff6f1e3ef5a2014e4f49958631`. Exact commands, paired samples, failed sources and receipts remain on DATA. No package was rebuilt or refrozen, and no alpha acceptance case was executed or credited.
 
 The subsequent owned archive/cleanup run exited0 and confirmed whole-unit stop. It rechecked documentation, verified the engineering Git bundle and copied the tested helper before removing target03 (6,038,070,698 apparent bytes), new documentation dependencies (135,944,246 bytes) and the empty owned run namespace. The preserved helper SHA-256 is `244e0ce0f88c99f95fa2bc243b09322a714f409af6194e0ffb801bb62d7049d7`; source-bundle SHA-256 is `172f5bcf7b5808620e0d335bb249be438372951413c82f1767b5164dec467d15`, requiring published base `f001175ff4006e2f95294458ce36f4f089d3be7d`. Bundle head `9b30a023` changes only current-state documentation after compiled source02f5b6c. The manifest and outer cleanup receipt remain on DATA. Native producer/profile/caller integration is the next admitted engineering work; alpha acceptance remains paused.
+
+## Owner stop checkpoint — 2026-10-18
+
+Engineering branch `milestone/verification-primitives` is pushed at
+`31cf80923ed882b30822618280f5d70ca82fb431`; `docs/CURRENT.md` contains the resume
+handoff. Alpha acceptance remains owner-paused. No release or acceptance credit.
+
+The current static-profile oracle reached its expected semantic refusal in
+`primitives-native-profile-baseline-01` (exit1). Candidate01's cached-view test
+first encountered an import setup failure (cached-view-red-01, exit1, not a
+semantic result). With the import environment corrected, cached-view-red-02
+accepted the valid transition but failed to reject altered raw bytes hidden by a
+forged cached view (exit1). That draft is rejected and retained. Candidate02
+reparses actual retained bytes and checks digest/size/original private metadata;
+its eight focused controls exited0. The independent oracle change is isolated in
+`d81c26b0a19b305a1edddde11bf0d4d700271ee6`; its default static rule and custody,
+source/SHA ACK, query, gap and reboot algorithms remain intact.
+
+The producer now performs pause2/drain/stop/stopped-inspection/resume3 while the
+node remains stopped, and active3/pause4/resume5 across reboot. Operational waits
+are not native attestation. `primitives-native-producer-integrated-01` ran86
+controls, exit0; the distinct reboot effect controls ran in
+`primitives-native-producer-reboot-02`, exit0. Final
+`primitives-stop-checks-cleanup-05` ran all87 affected controls and the Bun
+documentation checker, exit0. Log SHA256:
+`1ed4b5f87ec301fc9a262fa494df6e7f1175b9f4d5465aeed3474a5ce8832d63`.
+Containment receipt SHA256:
+`4ae7baf86284a7d729f8eb8a61310389115c975e7961a6ac7e1b35866b22b1d7`.
+The service stopped with no surviving project unit. Peak162.7MiB, swap0.
+Owned temporary documentation dependencies and the empty test scratch directory
+were identity-checked and removed. The previously archived helper/source bundle,
+failed drafts and frozen package evidence remain on DATA. The owner checkout's
+modified `mutants.txt` remains unchanged.
+
+The full20-check fast result still belongs to `02f5b6c`, not the later Python
+changes. Resume by implementing the explicitly pinned native caller bridge from
+its DATA-only plan, preserving original archive/body joins and helper outputs.
+No bridge candidate code or matching native capture ran. Replay the historical
+Fedora missing116-ACK refusal unchanged, run affected controls and the complete
+fast profile, then register and execute an engineering-only native capture.
+The queue is `results/primitive-composition-01/queue.json` on DATA. No optional
+exploration or alpha acceptance was started after the owner requested this stop.
