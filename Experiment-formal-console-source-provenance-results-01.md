@@ -133,7 +133,7 @@ After fast0, the native command was `cargo run --locked -p xtask --features veri
 
 Documentation then ran the frozen Bun install with DATA cache followed by `bun tools/docs/check.mjs`, `bun tools/docs/check.test.mjs` (55/55) and `python3 -B tools/docs/test_hooks.py` (10/10); all0/stopped. Existing wrappers set the pinned Bun path/cache; exact absolute argv appear in the local plan/outer records. Source remained clean before and after every gate; all temporary launcher directories were removed and no project unit remained active at local closeout.
 
-[PR82](https://github.com/kmosoti/FabricO11y/pull/82) publishes exact head1f6a332. All current-head required hosted checks and tested-checkout/merge receipt custody remain pending. These local results are not browser acceptance or full-soak qualification; alpha remains explicitly owner-paused with no automatic restart after CI/merge. No further optional tuning or 200-program rewrite is a prerequisite.
+The initial [PR82](https://github.com/kmosoti/FabricO11y/pull/82) head was1f6a332. Its later hosted browser failure and the subsequent engineering controls are recorded below; that historical local pass is not a pass at a newer revision. These local results are not browser acceptance or full-soak qualification; alpha remains explicitly owner-paused with no automatic restart after CI/merge. No further optional tuning or 200-program rewrite is a prerequisite.
 
 Additional immutable DATA-local records:
 
@@ -150,3 +150,66 @@ Additional immutable DATA-local records:
 | `results/console-source-full-gates-01/plan-bounded-01.json` | `d21da37f187640b91d118b18808fd440105c066e450a331dcd7b6d40c1cca70d` |
 | `results/console-source-full-gates-01/effective-compiler-samples-02.json` | `af9d02bdbd8097aac1d86ca1bebfe9ebbb06eab1491063297bfa66f6ca156c7e` |
 | `results/console-source-full-gates-01/x320-actual-terminal-01.json` | `e35264eb71162b46acfda5e2f32f13accfef86ef723f60ef4603a618def7c814` |
+
+
+## Hosted browser failure and native process handoff follow-up
+
+These are **engineering observations, not alpha acceptance**. The product source/package freeze and independent delivery/query/rate oracles are unchanged. The final source at this reporting checkpoint is [352cafb](https://github.com/kmosoti/FabricO11y/commit/352cafb09d0b8319fa7793892e3a40db4d014deb); its local full profile/docs and current required hosted checks remain pending. Alpha remains owner-paused. No release, endurance qualification, GPU or universal performance claim follows from these results.
+
+X321 archived203 unique linked ELF bodies and the checked source/settings before the root-reviewed removal of the completed private X320 target and its ordinary docs dependency installation. The ELF archive was995,849,506 bytes, SHA `b9436ab311b90920720d3b7a0d3820261ccec3af40f12bd9653b4878d5fcfe25`; every body was readback-hashed. The post-cleanup strict namespace census was80,632,291,216 bytes. Shared caches, source, all failed fixtures, original results and frozen0500 executables were excluded. This was a historical storage observation, not a guarantee of later admission. The strict census counts hardlinks per path; GNUdu without `--count-links` can deduplicate those paths and must not be substituted for that guard.
+
+The initial hosted fast job at1f6a332 failed in the existing response-header consumer: it indexed `cache_control` in a request row with no HTTP response. Of97 raw rows,96 had HTTP responses; one completed POST `/v1/console/query` had statusnull and no rejection kind recorded. The original failure is not retrospectively classified as a cancellation. Its670,127-byte downloaded artifact ZIP matched GitHub's SHA `fac114e0781f08c7d3bf43bd33952dbcca1f9a0d34e96a3e965e173c23173696`. That revision's security, both extended shards and final extended aggregate subsequently succeeded, but fast failed, so the revision was not mergeable.
+
+An instrumentation-only packaged Chrome probe atb7c4e47 then reproduced the failure with explicit evidence: index62 was a finished fetch-stage `AbortError`, same request signal aborted at rejection, statusnull; the other96 rows were HTTP responses. All five owned process groups stopped, but the unchanged header consumer still exited1. This discriminated an actual non-HTTP terminal state from a missing security header. The correction retains every raw row, requires real HTTP rows with valid integer statuses and all original no-store/CSP/COOP/CORP headers, separately records only narrowly witnessed query cancellations, and refuses other rejection/pending/metadata states. The bounded ledger limit remains512. The registered adversarial control uses actual production consumer/fixture-wrapper source; it does not manufacture a new independent product oracle.
+
+| Run | Revision | Actual outcome and preserved limit |
+|---|---|---|
+| X322 |3691a809|Compiled targeted Rust/legacy-AST regression exited101: witnessed cancellation raised the original KeyError; malformed terminal rows and missing diagnostic guards were also exposed. One test failed;8 filtered. This is a named RED, not a setup failure.|
+| X323 |7f0bba85|Targeted ledger1, primitive9, adapter9, browser-health1, packaging18, cleanup/bridge18 and UI74 tests passed; all-target/all-feature Clippy exited0. Six outer cells stopped by07:31:59.577835Z.|
+| X324 |7f0bba85|Probe02 exited1 before browser launch because the retained prior fixed scratch directory existed. No JS result or browser credit.|
+| X325 |7f0bba85|Probe03 exited0/stopped07:36:42.232540Z with363 browser checks,97 HTTP responses and zero cancellation rows. It did not exercise the actual JS cancellation branch.|
+| X326 |d82efb61|The unchanged targeted ledger control passed. Probe04 then exited1 before browser launch: the fast source-verifier process finished before live process binding; inner cleanup also rejected an unregistered child. Only the outer cgroup's confirmed stop is credited.|
+| X327 |416e3cf0→9d7a8776|Contained rustfmt exited0; only three Rust files were mechanically formatted and committed separately. Formatting is a mutation, not validation.|
+| X328 |9d7a8776|Three native unit tests passed. The delegated real Linux fixture exited101 because a completed positive launch left `browser-0`, which the next attempted launch reused. The append-after-release mutant had not executed; no mutant detection credit.|
+| X329 |c7bdebe5|Monotonic per-domain attempted-launch names removed that collision. The complete delegated Linux fixture, targeted ledger control and Clippy all exited0/stopped08:06:28.214186Z. Its JSON was asserted but not emitted; raw timing metrics are not claimed for this run.|
+| X330 |7508a989|A test-only reporting replay of the same Linux fixture exited0/stopped08:08:09.914659Z and emitted the complete control report. Native ELF/test/source bodies were archived and readback-verified.|
+| X331 |7508a989|Packaged engineering Chrome probe05 exited0/stopped08:12:22.337238Z:367 checks,97 HTTP responses plus two separately witnessed native-fetch cancellations, final identity checks and all nine owned groups cleaned. No acceptance credit.|
+| X332→X333 |4e52cbe7→1caae9d9|The new CI contract failed exactly for the old workflow's absent delegated native fixture/pinned entry operands (23 other tests passed), then all24 tests passed after the separate workflow integration.|
+| X334 |1caae9d9→352cafb0|Hosted fast/remaining/security failed the unformatted metrics print line. A contained rustfmt-only commit changed that line's layout; local format check and24 CI contracts then exited0/stopped08:25:56.754151Z. Earlier runtime observations remain revision-bound.|
+
+Every row's full literal argv, source, storage reservation, stdout/stderr hash, actual exit and resource receipt is in its DATA-local plan/outer record. Project commands used the existing resource launcher; default outer16/20GiB high/max, noSwap and1800s remained enforced. Rust controls used retained Rust1.99, explicit private production-only targets and the already registered line-tables-only/nonincremental dev/test profile. The real Linux fixture separately applied and verified its original stricter3.5/4GB high/max, zeroSwap,200% CPU and512-task limits. No shared target was used across mutant/worktree variants.
+
+Representative literal commands after the launcher/environment prefix were:
+
+```text
+cargo test -p xtask --test console_source_adapter browser_fetch_ledger_consumer_separates_http_responses_from_witnessed_query_cancellation -- --exact --nocapture
+cargo test -p xtask browser_enter::tests -- --nocapture
+cargo test -p xtask --test browser_entry actual_parent_seam_binds_before_releasing_native_short_child -- --ignored --exact --nocapture
+cargo clippy -p xtask --all-targets --all-features -- -D warnings
+python3 -B tools/ci/test_ci_contracts.py
+```
+
+The ignored real Linux fixture command was explicitly launched with resource_group `--delegate`. Its observed positive `/usr/bin/true` exited0. The same release-time guard checked a still-live PID/startticks/pidfd and real subgroup membership before sending RELEASE; the copied append-after-release mutant was rejected by that same guard. Wrong placement, RELEASE EOF/timeout/framing, cleanup fallback and a foreign child were refused, all attempted subgroup paths were unique, and the process domain ended empty. This tests the real parent seam; it is not VM or installation acceptance.
+
+X330's finite report recorded positive interval36,517,989ns and whole fixture260,386,336ns. The262,144-byte cgroup peak is **post-entry charged memory**, not whole helper RSS. `RUSAGE_CHILDREN` maximum50,512KiB spans **all fixture subprocesses**, not an isolated helper. These are one-run observations, not speed/memory comparisons. The current native entry ELF is archived0500 with SHA `7220128d28c8edb609e31d13c0a2b6effa5953e427c78e8a713dd9cef8b1c5dd`; the optimized console-source verifier remains the independent existing `3f629a8a…` artifact. Raw source archives and actual Cargo compilation invocations bind their provenance; no product package was rebuilt.
+
+Probe05 preserved99 raw fetch rows. Its native Request.signal pre-aborted control observed started43.5ms, abort43.59999996423721ms and finished43.89999997615814ms. Its in-flight init.signal control observed started593.5ms, abort594ms and finished594ms. Both produced fetch-stage AbortError with the same signal aborted at rejection, and both controls were accepted; all97 actual HTTP responses still met the security-header oracle. The nine process bindings recorded pinned native helper identity, PID/startticks, release state and entry interval; all nine final group records were kernel-empty and children-reaped. The final immutable executable map covered server, spindle, console-source verifier and native entry helper. Product-source verification matched17 original files. All successful probe fixtures were removed; no project unit remained active.
+
+The failed01 and04 fixed scratch trees were **not deleted**: root-reviewed same-filesystem atomic renames moved them intact into their original outer failure evidence directories, preserving device/inode/mode and54,517,445/26,942,016 bytes respectively. Probe02's setup failure and X328's failed native fixture remain preserved. The old1c hosted failures remain failures; any superseded/cancelled job is not a pass on the new head. Current local fullfast/docs, current required hosted results and tested-checkout custody still gate merge. A separate conservative cache-custody/cleanup plan is pending and provides no acceptance credit.
+
+Additional primary records (`DATA/results/console-source-full-gates-01/`):
+
+| Record | SHA-256 |
+|---|---|
+| `pr82-fast-failure-actual-01.json` | `8189806fb90e711da18189ff0af936114b9a369b45a7eaa13a9c30f82080e8f5` |
+| `chrome-fetch-diagnostic-actual-01.json` | `542e3253ab8a51d86768d5b589a10d6efde733f214f5b71e4591f6fbea3c0bf7` |
+| `fetch-green-terminal-01.json` | `26db9ce89d0b8a1fdb0f34c2b95daa1af23bc5e653fac8800fa852a1cf6c0a49` |
+| `chrome-fetch-diagnostic-actual-03.json` | `21f86caa3bec75a5aec2da617c9a9baae4b3ff7125771d69d88f27c91ca1bddd` |
+| `fetch-composition-actual-01.json` | `9589ee6b28149caaf99ad50f2160aea429d9f4dda49e8d6991dc34017895eeb9` |
+| `browser-entry-controls-actual-01.json` | `a317a32035fca23ea4416eaedd142484d99a9aa155a133cd08aad1eaf48d9069` |
+| `browser-entry-controls-actual-02.json` | `0e7caf4cf1d5ca5036478c7cf0da0812d77fcd4d0031d4af3be2d3528d0f7833` |
+| `browser-entry-real-report-01.json` | `96a9365d3cf14ea7c51da0c526f9635f6895599b2813b7ec2b4ae2b00b843bef` |
+| `native-entry-artifacts-02/manifest.json` | `56eef075b694da758c0d20f3460ce12cff2c30741356e9028432d33c3b638d88` |
+| `native-browser-composition-actual-05.json` | `6017c0f764fc6060cf9d24dd7824a86abe17fde5c3cae49da67c3e9671d15cae` |
+| `fetch-failure-fixture-relocation-01.json` | `f8043c9afe9e452c03c9b903729efc4dbd7b0814aa372b363e6058149d58497a` |
+| `fetch-failure-fixture-relocation-04.json` | `b635385a3d0d2a752966f3a6532ceba40c50beddcc09cb0892067fcfe9763fe8` |
