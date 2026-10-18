@@ -259,3 +259,47 @@ Additional primary records in `DATA/results/console-source-full-gates-01/`:
 | `pr82-fourth-producer-shards-custody-01.json` | `e3db72da02ca853df23e7d3a3178006ac8ed575a2b0843134518ebf7f93b54cd` |
 | `pr82-merge-ready-custody-01.json` | `a78a7e862e1effabc18472fbcf2cf943ddc1821f7bd089799f5958098ff76fd5` |
 | `pr82-merged-tree-and-resume-review-01.json` | `ff6973eec6e4d57b945b2ed5c4bc565664d14dbc598834458f7e35b02327debd` |
+
+
+## Native BiDi viewport and confirmation controls
+
+The separate exact-package Chrome baseline at main `1ff56e6` completed 367 checks. The next Firefox baseline failed its existing injected pagination-overflow assertion: the CSS mutation applied, but Firefox 157.0.1 returned an actual 500-CSS-pixel viewport after a classic 390-pixel window request. The mutated button's right edge was approximately 489.47 pixels, so the unchanged overflow predicate correctly remained false. This is a failed harness stimulus, not evidence that the product violated the viewport contract. The original stopped receipt and 130,098,017-byte failed fixture remain preserved.
+
+A [prospectively registered calibration](https://github.com/kmosoti/FabricO11y/blob/b3d5d905a0a7c46f7a87dc8d77c14d93daa5be8e/docs/experiments/formal/browser-supervisor-protocol.md#native-webdriver-bidi-viewport-calibration) used Bun's native WebSocket implementation as an independent experimental client, without product server or authentication. Classic outer390×844 produced outer500×844/inner500×758; BiDi390×844 produced Classic JavaScript inner390×844 at DPR1. CSS zoom200% and font18px were retained. `viewport:null` restored inner500, and classic desktop1440×1100 restored inner1440×1014. Window-handle/root-context equality was observed, not assumed.
+
+The bounded Rust `xtask browser-bidi-viewport --ws-url LOOPBACK_URL --context CLASSIC_HANDLE --mode narrow|restore` primitive uses pinned Tungstenite0.30.0, one absolute five-second deadline, 64KiB frame/message bounds, a cumulative2MiB input budget and strict context/JSON checks. Its ACK explicitly does not verify geometry. Twelve focused controls and scoped Clippy exited0 at `ba323f0fcb96b14c981ae04427d48117659a3eb3`; earlier E0639 compilation and test-only Clippy failures remain failed, with no tests credited to compilation failure. The archived executable is SHA `4335ad0166025dc48fce82bc244075b312dfdcaa02d2d0e74f6ca8c3ae61d38a` (mode0500). Its actual ignored Linux entry fixture also exited0 at `12e36cc`, using that exact executable and the original stricter delegated memory/CPU/task/no-swap limits.
+
+The independent Bun/Rust comparison completed0/stopped10:13:52.391664Z. Bun measured390 and null restoration, then closed its socket before Rust connected. Classic WebDriver JavaScript independently measured Rust390 and restoration to500 with unchanged DPR and zoom/font settings. A valid-shaped no-op ACK stub exited0 but left500 and was rejected by the actual390 geometry oracle. All three child exits and two owned groups were recorded and cleaned. No transport or timing performance ranking follows from this comparison.
+
+The thin caller keeps the existing pagination font, zoom and overflow predicate. It also records the console-source verifier in the existing process-exit inventory: the original Chrome receipt had nine stopped groups but only eight listed exits. This producer correction leaves the strict negative grader unchanged. Early structural fixtures failed because of incomplete AST traversal, missing injected namespace and missing closure scope; those failures remain recorded. Source-derived controls include the missing-append mutant, repeated restoration with unique launch labels and preservation of an earlier cleanup error.
+
+Two actual packaged positive attempts then found distinct harness defects. At `f936097`, missing `nonlocal viewport_websocket_url` left the outer endpoint empty; exit1/stopped10:30:07.186996Z retained the sticky restoration error and five cleaned groups. At `5b8ce3c`, viewport390 and the unchanged injected overflow rejection succeeded, but the existing explicit `POST /alert/accept` returned404 after reader revocation; exit1/stopped10:37:51.863297Z retained seven cleaned groups. Neither attempt is credited as a successful packaged trial.
+
+A separate blank-page causal probe completed0/stopped10:48:17.991361Z: three sessions, five real confirmations and four native viewport calls. Classic-default preserved the exact confirmation for explicit acceptance. BiDi-default dismissed it both before any WebSocket connection and after the native pair closed; `unhandledPromptBehavior: {"confirm":"ignore"}` preserved it for the same explicit accept before and after. No event subscription, auto-accept or fallback was used. The Firefox-only capability correction and its omitted/auto-accept mutants are recorded in [source31e27b9](https://github.com/kmosoti/FabricO11y/tree/31e27b9a55ec5c96dcaed8ff38d448634baff387). Raw capabilities/session URLs remain private DATA evidence.
+
+At clean31e27b9, two adapter controls, scoped Clippy, 18 bridge/cleanup controls and74 UI controls all exited0. The final two packaged Firefox engineering diagnostics used the unchanged frozen product source `e078ba23b543126011a2136dd1f7e98ca65370eb`, console receipt `5fd251faa4c5145a4813bdb8e3c8a56812d5e52887c8e040101440aa891d0c13`, provenance helper3f629a8a and native helper4335ad01. The original baseline retained `--recovery` only; the negative retained `--inject-api-cache-defect`.
+
+| Actual command/cell | Exit and whole-stop | Observation |
+|---|---|---|
+| `live_browser_check.py --browser firefox ... --recovery` positive03 | 0;10:53:43.030009Z | 344 checks;390×844 at zoom200%/18px; original injected overflow detected; offline recovery reached; eight groups/eight integer exit0 records; fixture removed |
+| `live_browser_check.py --browser firefox ... --inject-api-cache-defect` negative03 | 1;10:54:52.937993Z | 78 preceding checks; exact `worker caches only public shell paths` error; seven groups/seven integer exit0 records; failed fixture retained |
+| unchanged `check-browser-defect.py 1 negative-03/browser.json` | 0;10:55:07.826789Z | Original exact-cause, browser/passkey and complete identity/reap/exit predicates accepted the intended negative |
+
+All groups were kernel-empty and reaped, with no cleanup errors or owned children remaining. The expected-negative133,119,667-byte fixture was then moved atomically, without deletion or byte changes, into its exact stopped outer evidence directory; exit0/stopped10:56:32.302003Z. Earlier failed fixtures likewise remain preserved. Every workload used the resource launcher, strict all-UID95GB DATA census, fresh reservations and default16/20GiB/no-swap/1800s outer containment. Browser domains retained approximately3.5/4GB memory, CPU200% and512-task limits. Focused Rust steps reserved2GiB and these browser/admin steps1GiB; no full-profile admission is inferred from those smaller reservations.
+
+These are finite engineering controls on the observed Linux/Firefox configuration. They grant no #45 acceptance, elapsed endurance, FULL-soak or product qualification credit. Independent product oracles and frozen product packages are unchanged. Final full20 local checks, documentation checks and current-head hosted required gates remain pending at this publication checkpoint; acceptance remains held for this internal harness repair.
+
+Primary raw records below are under the private DATA root; hashes bind the exact archived JSON, whose commands, source/artifact pins, log/resource hashes, exits, stops and cleanup remain available:
+
+| DATA-relative record | SHA-256 |
+|---|---|
+| `results/browser-viewport-primitive-01/source-controls-terminal-01.json` | `eab701573624247f639765afcb036774d9cfbbf736674855580d9de1b7212cb5` |
+| `results/firefox-viewport-calibration-01/actual-terminal-01.json` | `a0738f4c191ed298d2ff9f7a9e36e9ab7f21b967913ab821bfa02472b28292f3` |
+| `results/firefox-viewport-native-comparison-01/actual-terminal-03.json` | `fa7b481afd5035150dd1d61cd4b7d87b8682a65a197e49f4a5ae54fc427f2936` |
+| `results/browser-viewport-primitive-01/current-native-entry-terminal-01.json` | `1142e0ef5ba81e9af07a036e751d5eccc210e4f88d99ba1444487ddbbebbb1a6` |
+| `results/browser-viewport-primitive-01/adapter-source-terminal-01.json` | `8acc199367181e870ad8f049ed058910070b07fade3b42cea8f5b150ba80c276` |
+| `results/firefox-viewport-packaged-diagnostics-01/positive-failed-terminal-01.json` | `a45bed51e7ba45549d4d742d5867eb3791f38d11e9c2e3b4a8c11dd8b60bed2a` |
+| `results/firefox-viewport-packaged-diagnostics-01/positive-failed-terminal-02.json` | `92ee83de0963c20efda0dd8b2c5601eb7ef4ec9d1347d72fa32a08712f9bf0d5` |
+| `results/firefox-prompt-lifecycle-diagnostic-01/actual-terminal-01.json` | `400a62aec3cdf3e5e36d0b2cad2830763e0fb3e96ff6665d03752431d2abfee0` |
+| `results/firefox-viewport-packaged-diagnostics-01/actual-terminal-03.json` | `73756a7aae41a64afda2ee3e1298c19b2e5a87a18b6a766c5a0e63d5d59d1b39` |
+| `results/browser-viewport-primitive-01/packaged-negative-fixture-relocation-03.json` | `49f18267ebf52d685bd796c589bd0c36186b2ddfe984c8ba3a69b163d8c61180` |
