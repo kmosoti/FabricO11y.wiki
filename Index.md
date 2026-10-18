@@ -149,3 +149,7 @@ Product documentation and registered procedures remain in the code repository.
 - [Experiment-formal-installation-release-run-01](Experiment-formal-installation-release-run-01)
 - [Experiment-benchmarks-scoped-evidence-cache-run-01](Experiment-benchmarks-scoped-evidence-cache-run-01)
 - [Experiment-benchmarks-production-access-campaign-run-01](Experiment-benchmarks-production-access-campaign-run-01)
+
+## Engineering evidence primitives
+
+- [Native Rust preflight primitives: finite correctness and paired measurements](Experiment-formal-engineering-primitives-results-01)
