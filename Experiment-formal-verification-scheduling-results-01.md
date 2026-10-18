@@ -146,3 +146,41 @@ refusal and final completeness.
 The public prototype history preserves the pinned [FIFO protocol](https://github.com/kmosoti/FabricO11y/blob/beb00f653bf39542a8ec89d98ec383f9f8e1c58d/docs/experiments/formal/verification-concurrency-protocol.md)
 and [weighted protocol](https://github.com/kmosoti/FabricO11y/blob/8881e2e543d2268dfb7b0107ed2e7e591e145262/docs/experiments/formal/verification-scheduling-protocol.md).
 The prototype branch is an experiment artifact; it has no production adoption PR.
+
+
+## Full-profile finite integration, 18 October 2026
+
+This later check belongs to clean [implementation source 7fc4723](https://github.com/kmosoti/FabricO11y/tree/7fc47230bc730c5ddddf32afd391874520e2b652), rather than the earlier prototype revisions. The same full 20-check fast registry ran once serially and once with the explicit two-worker light cohort. Each profile exited 0, followed by separate Rust and unchanged Python complete-receipt validation, each exiting 0 with confirmed whole-cgroup stop. The final positive validator stopped at 03:32:12.997122 UTC. All 20 IDs, literal command vectors, property IDs and contract fields match, and every output log hash was inspected.
+
+The original serial receipts were copied into four fresh owned directories. Modified log, missing receipt, stale commit and running marker each produced actual exit 1 in both validators for the named defect. The real public `cargo xtask mutants --light-workers 2` command exited 2 at its flag guard, before `run_all`. The last control stopped at 03:34:59.775300 UTC. Actual negative exits remain recorded as 1/2; all 80 canonical source files remained unchanged.
+
+The following are individual receipt durations in milliseconds, not a controlled end-to-end speed comparison:
+
+| Check | Serial ms | Two light workers ms |
+|---|---:|---:|
+| check | 11270 | 195 |
+| clippy | 7629 | 245 |
+| core-purity | 254 | 255 |
+| counterexamples | 123 | 119 |
+| delivery-oracle | 310 | 309 |
+| fmt | 534 | 550 |
+| fuzz-corpus | 11400 | 166 |
+| kernel-properties | 23309 | 19724 |
+| layers | 306 | 290 |
+| network-simulation | 12701 | 2035 |
+| package-contracts | 4018 | 3971 |
+| qualification-runner | 4261 | 4172 |
+| query-oracle | 330 | 324 |
+| soak-decision-rule | 89 | 92 |
+| telemetry-cli | 2276 | 2295 |
+| telemetry-contract | 144 | 135 |
+| test | 335800 | 278375 |
+| ui-palette | 44 | 45 |
+| wasm-check | 11762 | 127 |
+| workload-rate-oracle | 881 | 913 |
+
+Serial workspace tests alone took 335800 ms out of 427441 ms summed check time (78.56%). The seven light checks summed to 4074 ms, only 0.953% of that serial total. Their prototype improvement therefore does not imply a comparable full-profile improvement.
+
+Outer elapsed time was 429.523 s serially and 312.973 s for the later opt-in run; cgroup memory peaks were 11261132800 and 413929472 bytes respectively. **These differences are confounded by serial-first compilation, cache and runtime conditions and are not attributed to scheduling.** This is one integration pair, without alternating order or end-to-end speedup statistics. Both retained zero swap, default 16/20 GiB high/max and the 1800-second limit, with whole-DATA admission plus a 10 GiB logical reservation covering the existing sparse-file test.
+
+Exact DATA records: `results/verification-dispatch-integration-01/{plan-01.json,actual-results-01.json,actual-control-plan-01.json,actual-control-results-01.json,actual-control-diagnostics-01.json,paired-duration-cost-model-01.json}`. Terminal `integration-terminal-01.json` SHA256 `49f9229c043c7a7dff39dac1490615ece686653377fab14695059c72cd4d6d0c`; [board readback](https://github.com/kmosoti/FabricO11y/issues/59#issuecomment-6245252011). The caller adoption [PR #80](https://github.com/kmosoti/FabricO11y/pull/80) has separate required hosted checks and is not reported merged here. Alpha acceptance remains owner-paused; this is engineering evidence, not qualification.
