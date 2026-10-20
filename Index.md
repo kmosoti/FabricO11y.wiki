@@ -2,6 +2,7 @@
 
 ## New investigations
 
+- [Rust engineering integration — run 01](Experiment-formal-rust-engineering-integration-results-01): combined custody/tooling verification, failure correction, preserved histories and remaining Python work.
 - [Coordination prompt screen — run 01](Experiment-formal-coordination-prompt-screen-01): inconclusive comparison, unedited generated code and executable counterexample.
 - [Rust CI tooling migration — run 01](Experiment-formal-rust-ci-tooling-migration-results-01): pinned tool installation and receipt validation, contract fixtures, deliberately broken checks and Python migration limits.
 - [Custody primitives and coordination continuation](Experiment-formal-primitive-composition-results-01): actual pinned caller, original capture joins, preserved regressions and named-agent coordination.

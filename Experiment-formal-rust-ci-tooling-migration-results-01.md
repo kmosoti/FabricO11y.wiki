@@ -217,3 +217,7 @@ SHA-256 is
 `e2f9b82988f515801e365ba6a033c97ce7f33409e75e69e049dcb93474e881ec`.
 Source worktrees, failed cases, generated candidates and raw receipts remain
 on DATA. Repository-wide Python removal remains incomplete.
+
+## Combined engineering integration — 2026-10-20
+
+These historical drafts are included in [PR105](https://github.com/kmosoti/FabricO11y/pull/105), merged at `4da3cb711a4ec4e1f25cc422a948ea9bb309fde1` after combined verification. The [integration record](Experiment-formal-rust-engineering-integration-results-01) retains final source-specific checks, the coverage failure and correction, cleanup and remaining Python migration. Alpha/package acceptance remains paused.

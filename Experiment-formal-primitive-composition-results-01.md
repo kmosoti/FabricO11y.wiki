@@ -235,3 +235,7 @@ and [security job](https://github.com/kmosoti/FabricO11y/actions/runs/3944555149
 successfully. Extended/sharded jobs were skipped for this draft; they are not
 counted as passed. These CI results do not lift the native-capture ancestry gate
 or the owner's acceptance pause.
+
+## Combined engineering integration — 2026-10-20
+
+These historical drafts are included in [PR105](https://github.com/kmosoti/FabricO11y/pull/105), merged at `4da3cb711a4ec4e1f25cc422a948ea9bb309fde1` after combined verification. The [integration record](Experiment-formal-rust-engineering-integration-results-01) retains final source-specific checks, the coverage failure and correction, cleanup and remaining Python migration. Alpha/package acceptance remains paused.

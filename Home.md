@@ -4,6 +4,7 @@ Research, experiment results and engineering observations for FabricO11y, a Rust
 telemetry system that collects, durably forwards, retains and queries Linux logs,
 metrics and traces.
 
+- [Rust engineering integration — run 01](Experiment-formal-rust-engineering-integration-results-01): combined custody/tooling verification, failure correction, preserved histories and remaining Python work.
 - [Rust CI tooling migration](Experiment-formal-rust-ci-tooling-migration-results-01): Cargo installation, receipt validation and browser defect grading, with preserved contracts and deliberate defect controls.
 - [Coordination prompt screen](Experiment-formal-coordination-prompt-screen-01): an inconclusive two-generation screen, retained instruction failure and generated defect.
 - [Custody and coordination continuation](Experiment-formal-primitive-composition-results-01#coordination-and-rust-continuation-2026-10-20): pinned native caller, original evidence joins, named-agent work and limits.
