@@ -218,3 +218,20 @@ then removed the exact owned compiler target, test scratch and both temporary
 documentation dependency directories. Source worktrees and meaningful failure
 evidence remain on DATA. The cleanup log SHA-256 is
 `ee4bc64f039c0353f7c5e34d0eadd1d78710d2cd4f2daab29e6516cc8cc3f99b`.
+
+The subsequent [browser grader migration](Experiment-formal-rust-ci-tooling-migration-results-01#browser-defect-grader-continuation)
+reused Rowan, Theo and Vera with distinct implementation, test and review
+ownership. Two fresh Luna-low agents, Aster and Briar, brought the total to
+nine agents for a [bounded prompt screen](Experiment-formal-coordination-prompt-screen-01).
+That screen was inconclusive: one arm produced no eligible implementation and
+the other's unedited function failed positive controls. No emotional-framing
+accuracy benefit was established. Project updates now check full PR identity
+and newer human fields before posting a snapshot, then recheck before writing
+fields and verify the result by direct item identity when collection reads lag.
+
+The published custody draft also completed its
+[hosted fast job](https://github.com/kmosoti/FabricO11y/actions/runs/39445551627/job/118706374158)
+and [security job](https://github.com/kmosoti/FabricO11y/actions/runs/39445551490/job/118706368419)
+successfully. Extended/sharded jobs were skipped for this draft; they are not
+counted as passed. These CI results do not lift the native-capture ancestry gate
+or the owner's acceptance pause.
