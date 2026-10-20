@@ -109,3 +109,112 @@ Fedora missing116-ACK refusal unchanged, run affected controls and the complete
 fast profile, then register and execute an engineering-only native capture.
 The queue is `results/primitive-composition-01/queue.json` on DATA. No optional
 exploration or alpha acceptance was started after the owner requested this stop.
+
+## Coordination and Rust continuation, 2026-10-20
+
+The owner subsequently authorized implementation, named Luna-low workers and
+Sol-high batch review, coordination repairs, and repository-wide Python removal
+where behavior can be preserved. The active queue is still
+`results/primitive-composition-01/queue.json` on DATA. Product acceptance remains
+paused. The current native-capture admission requires ordinary merged-source
+ancestry; an engineering branch does not satisfy it.
+
+Iris owns migration inventory and the Rust tool installer; Rowan owns the Rust
+capture reader and receipt-verifier adoption; Theo owns actual-caller controls;
+Mira owns documentation; Leo owns dependency inventory; Nora owns coordination
+drafts; Vera independently reviews batches. Workers use GPT-6 Luna low and Vera
+uses GPT-6.1 Sol high. The runtime allows three active workers plus the
+coordinator, so seven named agents are reused instead of ten simultaneous agents.
+Model review supplies defect hypotheses; executable checks decide acceptance.
+
+The coordinator reconciled Project 10 against live `origin/main` at
+`f001175ff4006e2f95294458ce36f4f089d3be7d`, retained historical issue states,
+added the existing draft PR102 without a duplicate, and verified 32 project
+items by direct and later collection readback. The current work remains distinct
+from the frozen product and packaged snapshot. Automatic workflow settings were
+observed and left unchanged. The desktop and 390-pixel Now view were inspected.
+The [issue59 checkpoint](https://github.com/kmosoti/FabricO11y/issues/59#issuecomment-6292459501)
+links the coordination record.
+
+Observed coordination failures included a stale local-main baseline, a stale
+claim that the native lifecycle was missing, fixtures that stopped at a newly
+introduced API boundary before reaching their intended negative, loss of failure
+diagnostics during fixture cleanup, and a historical-deletion inventory that
+missed extensionless Python imports and directory-level reproduction promises.
+The historical selective deletion was rejected; its original proposal is retained
+beside the corrected `NOT_ADMITTED` inventory. Contributor guidance now requires
+source revisions, owned paths, explicit test boundaries and retained failures.
+
+Calm encouragement and explicit permission to report defects were used, without
+pressure or claims about an agent's feelings. There was no randomized prompt
+comparison. [EmotionPrompt](https://arxiv.org/abs/2307.11760v7) reports gains on
+its older-model task set; [PromptSE](https://arxiv.org/abs/2509.13680v1) studies
+emotion/style sensitivity in code generation across Llama, Qwen and DeepSeek
+models. Neither establishes a benefit for this GPT-6 Luna/Sol Rust workflow.
+The decision to retain calm, precise task cards is a coordination practice,
+not a measured accuracy improvement attributable to emotion.
+
+### Custody caller execution
+
+The native host transport now freezes an explicit helper path and SHA-256,
+copies admitted original archive members into private DATA scratch, invokes the
+Rust `custody-cutoff --capture-manifest` reader with that manifest's hash, and
+retains its bounded output and binding report. Independent archive, source,
+query and custody checks still precede the helper. The Rust reader composes the
+existing projection and cutoff contracts; a structural result is not native
+attestation. The host transport and independent product oracles remain Python.
+
+| Run label under `results/service-query-query-gap-01/` | Source and observed result |
+| --- | --- |
+| `custody-capture-raw-red-01` | Exit101: valid original capture arrays exposed an object-only JSON-reader assumption. |
+| `custody-capture-controls-01` | `681fcc5`, exit0: 4 capture, 4 cutoff and 8 projection controls. |
+| `custody-caller-historical-replay-01` | `bf1efa9`, exit0: replay script confirmed the unchanged Fedora bundle still fails for its missing exact-byte ACK; this exit does not mean native acceptance. |
+| `custody-caller-adapter-controls-01` and `-02` | Exit101: old fixtures did not supply the new frozen-helper invocation, then positive fixtures had inconsistent inspection identity and diagnostics were initially lost during cleanup. |
+| `custody-caller-adapter-diagnostic-03` | `9830a3a`, exit101: retained helper output identifies inspection node/generation mismatch. Synthetic fixture metadata was repaired; the original native inspection and historical bundle were not rewritten. |
+| `custody-caller-adapter-controls-04` | `75a4bba`, exit0: all147 adapter tests, including actual Rust helper invocation. |
+| `custody-caller-fast-profile-01` | `5af154e`, exit0: all20 fast checks and the three documentation commands. |
+| `custody-report-overflow-red-01` | Exit1: missing helper environment, setup failure only. |
+| `custody-report-overflow-red-02` | `508052f`, exit1: pinned synthetic helper's `1e999` report was erroneously accepted; the deterministic regression records that failure. |
+| `custody-caller-fast-profile-02` | `c033613`, exit0 after finite-float correction: all20 fast checks and the three documentation commands. |
+
+The final command sequence was `cargo xtask checks --profile fast
+--light-workers 2 --receipts …/fast-receipts-02`, `bun tools/docs/check.mjs`,
+`bun tools/docs/check.test.mjs`, and `python3 -B tools/docs/test_hooks.py`.
+It ran through the immutable `f001175` resource launcher and the serialized
+DATA95GB admission driver, with Rust1.99.0, offline Cargo, two build jobs,
+line-table debug information, incremental compilation disabled, and the owned
+target `scratch/custody-caller-target-01`. The full invocation is retained in
+the outer JSON receipt. The final unit reported5min37.842s, memory peak526.9M,
+swap0 and confirmed stop. These are resource observations, not a performance
+comparison. No product package was rebuilt.
+
+The reused admission driver's raw `scope` field contains historical X212
+acceptance boilerplate. For every custody/tooling continuation run listed here,
+the actual authorized scope is verification engineering only, with **no release,
+qualification or alpha acceptance credit**. Raw receipts are preserved unchanged
+and this interpretation corrects their inherited label.
+
+Final custody log SHA-256:
+`cf2ecb5adc40edb41b1fb6e0a0cca778676fc7e44e7b2bde0cf7e606970ce006`.
+Resource receipt SHA-256:
+`efd11f29daa2cbe95e053774bf8db1fe17ea76602723abf14666ca04e9778d62`.
+The verified helper at
+`results/coordination-custody-integration-01/artifacts-c033613/xtask` has SHA-256
+`029fce37cea35fd7b10e45f6238bc23f06991f6f3a85db243d1d86000b233702`;
+its verified incremental Git bundle requires the published `31cf809` base.
+These DATA artifacts are private, not attached to the wiki.
+
+The [Rust CI tooling migration](Experiment-formal-rust-ci-tooling-migration-results-01)
+is a separate branch and evidence record. Repository-wide Python removal is
+incomplete; independent product oracles, containment bootstrap and the remaining
+qualification/browser/telemetry/docs consumers need validated replacements.
+
+The published [custody draft PR102](https://github.com/kmosoti/FabricO11y/pull/102)
+now points to `d3b23881ed61f9298c20f54c6eca344598159f51`; its final
+documentation-only change passed the documentation checker in tooling run03.
+After verifying both helper/source archives, `coordination-rust-cleanup-01`
+exited 0 with confirmed stop. It archived and compared the owned test scratch,
+then removed the exact owned compiler target, test scratch and both temporary
+documentation dependency directories. Source worktrees and meaningful failure
+evidence remain on DATA. The cleanup log SHA-256 is
+`ee4bc64f039c0353f7c5e34d0eadd1d78710d2cd4f2daab29e6516cc8cc3f99b`.
