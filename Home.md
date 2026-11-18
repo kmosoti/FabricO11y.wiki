@@ -4,6 +4,9 @@ Research, experiment results and engineering observations for FabricO11y, a Rust
 telemetry system that collects, durably forwards, retains and queries Linux logs,
 metrics and traces.
 
+For versioned product documentation, executable checks, and roadmap links, see
+[Features and verification](Features-and-verification).
+
 - [Release effort and hallucination safeguards](Release-engineering-retrospective): published alpha outcome, retained product/harness failures, evidence boundaries and proposed improvements for the next release.
 
 - [Rust engineering integration — run 01](Experiment-formal-rust-engineering-integration-results-01): combined custody/tooling verification, failure correction, preserved histories and remaining Python work.
@@ -32,7 +35,7 @@ or new deployment qualification is implied by moving a report to this wiki.
 - [Experiment-benchmarks-scoped-evidence-cache-run-01](Experiment-benchmarks-scoped-evidence-cache-run-01)
 - [Experiment-benchmarks-production-access-campaign-run-01](Experiment-benchmarks-production-access-campaign-run-01)
 
-- [Current release readiness progress](Release-readiness-progress): exact candidate checks, active campaigns and remaining work.
+- [October 2026 release readiness progress](Release-readiness-progress): exact candidate checks, active campaigns and remaining work.
 - [Firefox virtual passkey diagnostics](Firefox-virtual-passkey-diagnostics-2026-10-10): retained failures and finite CTAP2.1 discrimination.
 
 ## Frozen candidate checkpoint — 2026-10-12
@@ -61,6 +64,6 @@ or new deployment qualification is implied by moving a report to this wiki.
 
 ## Fresh artifact and harness checkpoint — 2026-10-13
 
-[Current readiness progress](Release-readiness-progress) records completed reproducible8fb6f41 artifacts, bounded harness source evidence and the still-open native acceptance queue. [Custody source results](Experiment-formal-custody-reader-source-results-03), [browser oracle source results](Experiment-formal-browser-session-source-results-01), and [transition source results](Experiment-formal-soak-transition-source-results-03) retain exact commands, failures and cleanup. None is native release qualification; no tag or publication occurred.
+[October 2026 readiness progress](Release-readiness-progress) records completed reproducible8fb6f41 artifacts, bounded harness source evidence and the still-open native acceptance queue. [Custody source results](Experiment-formal-custody-reader-source-results-03), [browser oracle source results](Experiment-formal-browser-session-source-results-01), and [transition source results](Experiment-formal-soak-transition-source-results-03) retain exact commands, failures and cleanup. None is native release qualification; no tag or publication occurred.
 
 - [Delegated browser source counterexamples](Experiment-formal-browser-delegated-registration-source-results-01): thirteen registered methods, real finite child cleanup, mocked cgroups and preserved failures; production and native acceptance remain pending.

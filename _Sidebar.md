@@ -1,5 +1,7 @@
 [Home](Home)
 
+[Features and verification](Features-and-verification)
+
 [Research overview](Research-overview)
 
 [All investigations](Index)
